@@ -4,7 +4,7 @@
     "version": "V4 review-context discovery",
     "note": "尝鲜榜不设价格或好评率硬门槛；查看近期简中差评关键词，区别争议类型。分析是辅助证据，不代表玩家差评全部属实或无效。",
     "last_key_enrichment_utc": "2026-11-29T03:41:57.102879+00:00",
-    "last_enrichment_utc": "2026-11-28T23:47:07.272374+00:00"
+    "last_enrichment_utc": "2026-11-29T07:43:45.625894+00:00"
   },
   "counts": {
     "deal": 30,
@@ -1961,8 +1961,8 @@
       "enrichment_status": {
         "reviews": {
           "status": "no_data",
-          "checked_at": "2026-11-23T13:16:00.734865+00:00",
-          "next_retry_at": "2026-11-25T13:16:00.734865+00:00",
+          "checked_at": "2026-11-29T07:43:45.625894+00:00",
+          "next_retry_at": "2026-12-01T07:43:45.625894+00:00",
           "details": "negative reviews unavailable"
         },
         "deck": {
@@ -2200,8 +2200,8 @@
         },
         "reviews": {
           "status": "no_data",
-          "checked_at": "2026-11-27T01:49:15.353136+00:00",
-          "next_retry_at": "2026-11-29T01:49:15.353136+00:00",
+          "checked_at": "2026-11-29T07:43:45.625894+00:00",
+          "next_retry_at": "2026-12-01T07:43:45.625894+00:00",
           "details": "negative reviews unavailable"
         },
         "history": {
@@ -2814,8 +2814,8 @@
         },
         "reviews": {
           "status": "no_data",
-          "checked_at": "2026-11-27T01:49:15.353136+00:00",
-          "next_retry_at": "2026-11-29T01:49:15.353136+00:00",
+          "checked_at": "2026-11-29T07:43:45.625894+00:00",
+          "next_retry_at": "2026-12-01T07:43:45.625894+00:00",
           "details": "negative reviews unavailable"
         },
         "deck": {
@@ -5959,8 +5959,8 @@
         },
         "reviews": {
           "status": "no_data",
-          "checked_at": "2026-11-27T01:49:15.353136+00:00",
-          "next_retry_at": "2026-11-29T01:49:15.353136+00:00",
+          "checked_at": "2026-11-29T07:43:45.625894+00:00",
+          "next_retry_at": "2026-12-01T07:43:45.625894+00:00",
           "details": "negative reviews unavailable"
         },
         "deck": {
@@ -6435,6 +6435,12 @@
           "status": "success",
           "checked_at": "2026-11-28T16:48:47.772311+00:00",
           "next_retry_at": "2026-12-01T16:48:47.772311+00:00"
+        },
+        "reviews": {
+          "status": "no_data",
+          "checked_at": "2026-11-29T07:43:45.625894+00:00",
+          "next_retry_at": "2026-12-01T07:43:45.625894+00:00",
+          "details": "negative reviews unavailable"
         }
       }
     },
