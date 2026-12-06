@@ -3,7 +3,8 @@
     "updated_at_cn": "2026-12-06 23:46",
     "version": "V4 review-context discovery",
     "note": "尝鲜榜不设价格或好评率硬门槛；查看近期简中差评关键词，区别争议类型。分析是辅助证据，不代表玩家差评全部属实或无效。",
-    "last_enrichment_utc": "2026-12-06T20:47:31.471340+00:00"
+    "last_enrichment_utc": "2026-12-06T20:47:31.471340+00:00",
+    "last_key_enrichment_utc": "2026-12-06T21:48:16.923552+00:00"
   },
   "counts": {
     "deal": 30,
@@ -689,7 +690,7 @@
           "url": "https://steampy.com/cdkDetail?name=cn&gameId=9001009263693971316736",
           "kind": "reference",
           "subid": 1386440,
-          "checked_at": "2026-12-06T15:44:33.747500+00:00"
+          "checked_at": "2026-12-06T21:48:16.923552+00:00"
         },
         {
           "platform": "SteamCiCi",
@@ -723,8 +724,8 @@
         },
         "keys": {
           "status": "success",
-          "checked_at": "2026-11-29T21:41:35.933175+00:00",
-          "next_retry_at": "2026-12-02T21:41:35.933175+00:00"
+          "checked_at": "2026-12-06T21:48:16.923552+00:00",
+          "next_retry_at": "2026-12-09T21:48:16.923552+00:00"
         },
         "epic": {
           "status": "unverified",
@@ -745,7 +746,7 @@
           "details": "0 DLC IDs"
         }
       },
-      "key_status": "未核实实时在售",
+      "key_status": "参考报价，不代表实时库存",
       "key_reference_min": 19.99,
       "tracked_low": 29.25,
       "region_history_low": null,
@@ -922,18 +923,7 @@
       "steam_historical_low": null,
       "steam_historical_low_source": null,
       "steam_deck": null,
-      "key_offers": [
-        {
-          "platform": "SteamCiCi",
-          "price": 39.0,
-          "status": "历史挂售最低参考价｜非实时库存",
-          "last_hanging_time": null,
-          "url": "https://steamcici.com/index",
-          "kind": "historical_listing",
-          "subid": "1309674",
-          "checked_at": "2026-12-02T02:47:19.093318+00:00"
-        }
-      ],
+      "key_offers": [],
       "enrichment_status": {
         "reviews": {
           "status": "no_data",
@@ -955,8 +945,8 @@
         },
         "keys": {
           "status": "no_quote",
-          "checked_at": "2026-11-30T03:22:06.635212+00:00",
-          "next_retry_at": "2026-12-01T03:22:06.635212+00:00"
+          "checked_at": "2026-12-06T21:48:16.923552+00:00",
+          "next_retry_at": "2026-12-07T21:48:16.923552+00:00"
         },
         "epic": {
           "status": "unverified",
@@ -977,8 +967,8 @@
           "details": "1 DLC IDs"
         }
       },
-      "key_status": "未核实实时在售",
-      "key_reference_min": 39.0,
+      "key_status": "暂无有效散 Key 参考价",
+      "key_reference_min": null,
       "tracked_low": 38.4,
       "region_history_low": null,
       "dlc_count": 1,
@@ -1046,14 +1036,14 @@
           "url": "https://steampy.com/cdkDetail?name=cn&gameId=9000927002213954961409",
           "kind": "reference",
           "subid": 661914,
-          "checked_at": "2026-12-06T15:44:38.193208+00:00"
+          "checked_at": "2026-12-06T21:48:16.923552+00:00"
         }
       ],
       "enrichment_status": {
         "keys": {
           "status": "success",
-          "checked_at": "2026-11-30T03:22:06.635212+00:00",
-          "next_retry_at": "2026-12-03T03:22:06.635212+00:00"
+          "checked_at": "2026-12-06T21:48:16.923552+00:00",
+          "next_retry_at": "2026-12-09T21:48:16.923552+00:00"
         },
         "reviews": {
           "status": "no_data",
@@ -1092,7 +1082,7 @@
           "details": "1 DLC IDs"
         }
       },
-      "key_status": "未核实实时在售",
+      "key_status": "参考报价，不代表实时库存",
       "key_reference_min": 59.99,
       "tracked_low": 51.0,
       "region_history_low": null,
@@ -1385,7 +1375,7 @@
           "url": "https://steampy.com/cdkDetail?name=cn&gameId=267262806590492672",
           "kind": "reference",
           "subid": 30674,
-          "checked_at": "2026-12-06T15:44:43.628088+00:00"
+          "checked_at": "2026-12-06T21:48:16.923552+00:00"
         },
         {
           "platform": "SteamCiCi",
@@ -1398,15 +1388,15 @@
           "checked_at": "2026-12-04T14:57:37.042243+00:00"
         }
       ],
-      "key_status": "未核实实时在售",
+      "key_status": "参考报价，不代表实时库存",
       "key_reference_min": 1.99,
       "tracked_low": 13.25,
       "region_history_low": null,
       "enrichment_status": {
         "keys": {
           "status": "success",
-          "checked_at": "2026-11-29T21:41:35.933175+00:00",
-          "next_retry_at": "2026-12-02T21:41:35.933175+00:00"
+          "checked_at": "2026-12-06T21:48:16.923552+00:00",
+          "next_retry_at": "2026-12-09T21:48:16.923552+00:00"
         },
         "reviews": {
           "status": "no_data",
@@ -5585,7 +5575,7 @@
       "steam_deck": null,
       "key_offers": [],
       "key_reference_min": null,
-      "key_status": "未核实实时在售",
+      "key_status": "暂无有效散 Key 参考价",
       "tracked_low": 19.99,
       "region_history_low": null,
       "enrichment_status": {
@@ -5606,6 +5596,11 @@
           "checked_at": "2026-11-29T20:46:55.404526+00:00",
           "next_retry_at": "2026-11-30T20:46:55.404526+00:00",
           "details": "official grade unavailable"
+        },
+        "keys": {
+          "status": "no_quote",
+          "checked_at": "2026-12-06T21:48:16.923552+00:00",
+          "next_retry_at": "2026-12-07T21:48:16.923552+00:00"
         }
       }
     },
