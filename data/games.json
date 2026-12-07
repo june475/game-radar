@@ -3,7 +3,7 @@
     "updated_at_cn": "2026-12-06 23:46",
     "version": "V4 review-context discovery",
     "note": "尝鲜榜不设价格或好评率硬门槛；查看近期简中差评关键词，区别争议类型。分析是辅助证据，不代表玩家差评全部属实或无效。",
-    "last_enrichment_utc": "2026-12-06T20:47:31.471340+00:00",
+    "last_enrichment_utc": "2026-12-07T00:24:40.478479+00:00",
     "last_key_enrichment_utc": "2026-12-06T21:48:16.923552+00:00"
   },
   "counts": {
@@ -1400,8 +1400,8 @@
         },
         "reviews": {
           "status": "no_data",
-          "checked_at": "2026-12-04T22:37:36.216908+00:00",
-          "next_retry_at": "2026-12-06T22:37:36.216908+00:00",
+          "checked_at": "2026-12-07T00:24:40.478479+00:00",
+          "next_retry_at": "2026-12-09T00:24:40.478479+00:00",
           "details": "negative reviews unavailable"
         },
         "deck": {
@@ -2400,8 +2400,8 @@
         },
         "reviews": {
           "status": "no_data",
-          "checked_at": "2026-12-04T15:05:36.835297+00:00",
-          "next_retry_at": "2026-12-06T15:05:36.835297+00:00",
+          "checked_at": "2026-12-07T00:24:40.478479+00:00",
+          "next_retry_at": "2026-12-09T00:24:40.478479+00:00",
           "details": "negative reviews unavailable"
         },
         "history": {
@@ -2921,8 +2921,8 @@
         },
         "reviews": {
           "status": "no_data",
-          "checked_at": "2026-12-04T22:37:36.216908+00:00",
-          "next_retry_at": "2026-12-06T22:37:36.216908+00:00",
+          "checked_at": "2026-12-07T00:24:40.478479+00:00",
+          "next_retry_at": "2026-12-09T00:24:40.478479+00:00",
           "details": "negative reviews unavailable"
         },
         "deck": {
@@ -3035,8 +3035,8 @@
         },
         "reviews": {
           "status": "no_data",
-          "checked_at": "2026-12-04T22:37:36.216908+00:00",
-          "next_retry_at": "2026-12-06T22:37:36.216908+00:00",
+          "checked_at": "2026-12-07T00:24:40.478479+00:00",
+          "next_retry_at": "2026-12-09T00:24:40.478479+00:00",
           "details": "negative reviews unavailable"
         },
         "deck": {
@@ -7095,7 +7095,15 @@
       "key_reference_min": 5.5,
       "key_status": "未核实实时在售",
       "tracked_low": 6.2,
-      "region_history_low": null
+      "region_history_low": null,
+      "enrichment_status": {
+        "reviews": {
+          "status": "no_data",
+          "checked_at": "2026-12-07T00:24:40.478479+00:00",
+          "next_retry_at": "2026-12-09T00:24:40.478479+00:00",
+          "details": "negative reviews unavailable"
+        }
+      }
     }
   ]
 }
