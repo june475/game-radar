@@ -1,9 +1,9 @@
 {
   "meta": {
-    "updated_at_cn": "2026-12-09 03:26",
+    "updated_at_cn": "2026-12-10 06:17",
     "rank_source": "Steam 商店热销特惠筛选（热度代理，不是实时销量榜）",
     "checked": 31,
-    "last_key_enrichment_utc": "2026-12-09T16:27:33.074790+00:00"
+    "last_key_enrichment_utc": "2026-12-09T22:18:17.896827+00:00"
   },
   "games": [
     {
@@ -130,9 +130,81 @@
       "why": "来自 Steam 热销特惠列表，不按个人喜好筛选",
       "popularity_rank": 3,
       "review": "Steam 评价未在本榜单单独核实",
-      "negative_review_analysis": null,
-      "key_reference_min": 88.88,
-      "key_status": "参考报价，不代表实时库存"
+      "negative_review_analysis": null
+    },
+    {
+      "appid": 1091500,
+      "name": "赛博朋克 2077",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1091500/33086f30470a5f4921c913561a0a5c05b583e292/header_alt_assets_9_schinese.jpg?t=1794474878",
+      "url": "https://store.steampowered.com/app/1091500/?cc=cn&l=schinese",
+      "category": "hot",
+      "price": 89.4,
+      "steam_subids": [
+        367653
+      ],
+      "key_offers": [
+        {
+          "platform": "SteamCiCi",
+          "price": 127.9,
+          "status": "历史挂售最低参考价｜非实时库存",
+          "last_hanging_time": null,
+          "url": "https://steamcici.com/index",
+          "kind": "historical_listing",
+          "subid": "367653",
+          "checked_at": "2026-12-09T16:27:33.074790+00:00"
+        }
+      ],
+      "enrichment_status": {
+        "keys": {
+          "status": "success",
+          "checked_at": "2026-12-09T16:27:33.074790+00:00",
+          "next_retry_at": "2026-12-12T16:27:33.074790+00:00"
+        }
+      },
+      "original_price": 298.0,
+      "discount": 70,
+      "release_date": "2020 年 12 月 9 日",
+      "genres": [
+        "角色扮演"
+      ],
+      "tags": [
+        "Steam 热门特惠"
+      ],
+      "why": "来自 Steam 热销特惠列表，不按个人喜好筛选",
+      "popularity_rank": 4,
+      "review": "Steam 评价未在本榜单单独核实",
+      "negative_review_analysis": null
+    },
+    {
+      "appid": 2399830,
+      "name": "方舟: 生存飞升",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2399830/d934813ca531af0fce69fe36bc972f1c90d1aa19/header.jpg?t=1793226168",
+      "url": "https://store.steampowered.com/app/2399830/?cc=cn&l=schinese",
+      "category": "hot",
+      "price": 62.0,
+      "steam_subids": [
+        863377
+      ],
+      "key_offers": [],
+      "enrichment_status": {},
+      "original_price": 248.0,
+      "discount": 75,
+      "release_date": "2023 年 10 月 25 日",
+      "genres": [
+        "动作",
+        "冒险",
+        "独立",
+        "大型多人在线",
+        "角色扮演",
+        "抢先体验"
+      ],
+      "tags": [
+        "Steam 热门特惠"
+      ],
+      "why": "来自 Steam 热销特惠列表，不按个人喜好筛选",
+      "popularity_rank": 5,
+      "review": "Steam 评价未在本榜单单独核实",
+      "negative_review_analysis": null
     },
     {
       "appid": 367520,
@@ -184,51 +256,14 @@
         "Steam 热门特惠"
       ],
       "why": "来自 Steam 热销特惠列表，不按个人喜好筛选",
-      "popularity_rank": 4,
-      "review": "Steam 评价未在本榜单单独核实",
-      "negative_review_analysis": null,
-      "key_reference_min": 15.0,
-      "key_status": "参考报价，不代表实时库存"
-    },
-    {
-      "appid": 1361210,
-      "name": "战锤40K：暗潮",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1361210/ac845891f8918f8e8aade533c5f26cd5d2e3cdf9/header_alt_assets_22.jpg?t=1796672718",
-      "url": "https://store.steampowered.com/app/1361210/?cc=cn&l=schinese",
-      "category": "hot",
-      "price": 47.0,
-      "steam_subids": [
-        807591,
-        938125
-      ],
-      "key_offers": [],
-      "enrichment_status": {
-        "keys": {
-          "status": "no_quote",
-          "checked_at": "2026-12-07T20:41:44.585083+00:00",
-          "next_retry_at": "2026-12-08T20:41:44.585083+00:00"
-        }
-      },
-      "original_price": 188.0,
-      "discount": 75,
-      "release_date": "2022 年 11 月 30 日",
-      "genres": [
-        "动作",
-        "冒险",
-        "角色扮演"
-      ],
-      "tags": [
-        "Steam 热门特惠"
-      ],
-      "why": "来自 Steam 热销特惠列表，不按个人喜好筛选",
-      "popularity_rank": 5,
+      "popularity_rank": 6,
       "review": "Steam 评价未在本榜单单独核实",
       "negative_review_analysis": null
     },
     {
       "appid": 594650,
       "name": "猎杀：对决 1896",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/594650/1e6f264ef2f81aa8c323cb9deba1cc4764a52488/header_alt_assets_30.jpg?t=1796729300",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/594650/1e6f264ef2f81aa8c323cb9deba1cc4764a52488/header_alt_assets_30.jpg?t=1796824871",
       "url": "https://store.steampowered.com/app/594650/?cc=cn&l=schinese",
       "category": "hot",
       "price": 51.2,
@@ -267,89 +302,7 @@
         "Steam 热门特惠"
       ],
       "why": "来自 Steam 热销特惠列表，不按个人喜好筛选",
-      "popularity_rank": 6,
-      "review": "Steam 评价未在本榜单单独核实",
-      "negative_review_analysis": null,
-      "key_reference_min": 49.79,
-      "key_status": "参考报价，不代表实时库存"
-    },
-    {
-      "appid": 1091500,
-      "name": "赛博朋克 2077",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1091500/33086f30470a5f4921c913561a0a5c05b583e292/header_alt_assets_9_schinese.jpg?t=1794474878",
-      "url": "https://store.steampowered.com/app/1091500/?cc=cn&l=schinese",
-      "category": "hot",
-      "price": 89.4,
-      "steam_subids": [
-        367653
-      ],
-      "key_offers": [
-        {
-          "platform": "SteamCiCi",
-          "price": 127.9,
-          "status": "历史挂售最低参考价｜非实时库存",
-          "last_hanging_time": null,
-          "url": "https://steamcici.com/index",
-          "kind": "historical_listing",
-          "subid": "367653",
-          "checked_at": "2026-12-09T16:27:33.074790+00:00"
-        }
-      ],
-      "enrichment_status": {
-        "keys": {
-          "status": "success",
-          "checked_at": "2026-12-09T16:27:33.074790+00:00",
-          "next_retry_at": "2026-12-12T16:27:33.074790+00:00"
-        }
-      },
-      "original_price": 298.0,
-      "discount": 70,
-      "release_date": "2020 年 12 月 9 日",
-      "genres": [
-        "角色扮演"
-      ],
-      "tags": [
-        "Steam 热门特惠"
-      ],
-      "why": "来自 Steam 热销特惠列表，不按个人喜好筛选",
       "popularity_rank": 7,
-      "review": "Steam 评价未在本榜单单独核实",
-      "negative_review_analysis": null,
-      "key_reference_min": 127.9,
-      "key_status": "参考报价，不代表实时库存"
-    },
-    {
-      "appid": 2246340,
-      "name": "Monster Hunter Wilds",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2246340/header.jpg?t=1796260696",
-      "url": "https://store.steampowered.com/app/2246340/?cc=cn&l=schinese",
-      "category": "hot",
-      "price": 148.5,
-      "steam_subids": [
-        805461,
-        1723312
-      ],
-      "key_offers": [],
-      "enrichment_status": {
-        "keys": {
-          "status": "no_quote",
-          "checked_at": "2026-12-04T15:50:43.148852+00:00",
-          "next_retry_at": "2026-12-05T15:50:43.148852+00:00"
-        }
-      },
-      "original_price": 198.0,
-      "discount": 25,
-      "release_date": "2025 年 2 月 27 日",
-      "genres": [
-        "动作",
-        "冒险",
-        "角色扮演"
-      ],
-      "tags": [
-        "Steam 热门特惠"
-      ],
-      "why": "来自 Steam 热销特惠列表，不按个人喜好筛选",
-      "popularity_rank": 8,
       "review": "Steam 评价未在本榜单单独核实",
       "negative_review_analysis": null
     },
@@ -383,251 +336,44 @@
         "Steam 热门特惠"
       ],
       "why": "来自 Steam 热销特惠列表，不按个人喜好筛选",
-      "popularity_rank": 9,
+      "popularity_rank": 8,
       "review": "Steam 评价未在本榜单单独核实",
       "negative_review_analysis": null
     },
     {
-      "appid": 1217060,
-      "name": "枪火重生",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1217060/8cb47665490c2f0e73971c2ea2ba71ae4b8a36a6/header_alt_assets_1_schinese.jpg?t=1796718463",
-      "url": "https://store.steampowered.com/app/1217060/?cc=cn&l=schinese",
+      "appid": 2246340,
+      "name": "Monster Hunter Wilds",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2246340/header.jpg?t=1796260696",
+      "url": "https://store.steampowered.com/app/2246340/?cc=cn&l=schinese",
       "category": "hot",
-      "price": 37.4,
+      "price": 148.5,
       "steam_subids": [
-        421276
+        805461,
+        1723312
       ],
-      "key_offers": [
-        {
-          "platform": "SteamPY",
-          "price": 35.0,
-          "status": "CDKey接口参考价｜库存、地区及版本需打开商品页确认",
-          "url": "https://steampy.com/cdkDetail?name=cn&gameId=308707734713274368",
-          "kind": "reference",
-          "subid": 421276,
-          "checked_at": "2026-12-08T19:27:32.388498+00:00"
-        }
-      ],
+      "key_offers": [],
       "enrichment_status": {
         "keys": {
-          "status": "success",
-          "checked_at": "2026-12-08T19:27:32.388498+00:00",
-          "next_retry_at": "2026-12-11T19:27:32.388498+00:00"
+          "status": "no_quote",
+          "checked_at": "2026-12-04T15:50:43.148852+00:00",
+          "next_retry_at": "2026-12-05T15:50:43.148852+00:00"
         }
       },
-      "original_price": 68.0,
-      "discount": 45,
-      "release_date": "2021 年 11 月 17 日",
+      "original_price": 198.0,
+      "discount": 25,
+      "release_date": "2025 年 2 月 27 日",
       "genres": [
         "动作",
         "冒险",
-        "独立",
         "角色扮演"
       ],
       "tags": [
         "Steam 热门特惠"
       ],
       "why": "来自 Steam 热销特惠列表，不按个人喜好筛选",
-      "popularity_rank": 10,
-      "review": "Steam 评价未在本榜单单独核实",
-      "negative_review_analysis": null,
-      "key_reference_min": 35.0,
-      "key_status": "参考报价，不代表实时库存"
-    },
-    {
-      "appid": 3764200,
-      "name": "Resident Evil Requiem",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3764200/ce5437442768e38eb575f205ab9397d0264017b0/header.jpg?t=1779840172",
-      "url": "https://store.steampowered.com/app/3764200/?cc=cn&l=schinese",
-      "category": "hot",
-      "price": 198.36,
-      "steam_subids": [
-        1324561,
-        1424518
-      ],
-      "key_offers": [],
-      "enrichment_status": {
-        "keys": {
-          "status": "no_quote",
-          "checked_at": "2026-12-05T04:15:32.623748+00:00",
-          "next_retry_at": "2026-12-06T04:15:32.623748+00:00"
-        }
-      },
-      "original_price": 348.0,
-      "discount": 43,
-      "release_date": "2026 年 2 月 26 日",
-      "genres": [
-        "动作",
-        "冒险"
-      ],
-      "tags": [
-        "Steam 热门特惠"
-      ],
-      "why": "来自 Steam 热销特惠列表，不按个人喜好筛选",
-      "popularity_rank": 11,
+      "popularity_rank": 9,
       "review": "Steam 评价未在本榜单单独核实",
       "negative_review_analysis": null
-    },
-    {
-      "appid": 2947440,
-      "name": "SILENT HILL f",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2947440/7e5d923ac622bd1775ebc9b5d4b5b0a24bf5ed40/header.jpg?t=1770169624",
-      "url": "https://store.steampowered.com/app/2947440/?cc=cn&l=schinese",
-      "category": "hot",
-      "price": 83.44,
-      "steam_subids": [
-        1049570,
-        1210492,
-        1412913,
-        1412918
-      ],
-      "key_offers": [],
-      "enrichment_status": {
-        "keys": {
-          "status": "no_quote",
-          "checked_at": "2026-12-07T03:23:53.009201+00:00",
-          "next_retry_at": "2026-12-08T03:23:53.009201+00:00"
-        }
-      },
-      "original_price": 298.0,
-      "discount": 72,
-      "release_date": "2025 年 9 月 24 日",
-      "genres": [
-        "动作",
-        "冒险"
-      ],
-      "tags": [
-        "Steam 热门特惠"
-      ],
-      "why": "来自 Steam 热销特惠列表，不按个人喜好筛选",
-      "popularity_rank": 12,
-      "review": "Steam 评价未在本榜单单独核实",
-      "negative_review_analysis": null
-    },
-    {
-      "appid": 2870790,
-      "name": "浣熊模拟器 / Dumpster Gang",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2870790/28cbe474eba1030e8b59c9801a98f81518ecd050/header_schinese.jpg?t=1796397053",
-      "url": "https://store.steampowered.com/app/2870790/?cc=cn&l=schinese",
-      "category": "hot",
-      "price": 29.75,
-      "steam_subids": [
-        1023805
-      ],
-      "key_offers": [
-        {
-          "platform": "SteamPY",
-          "price": 21.99,
-          "status": "CDKey接口参考价｜库存、地区及版本需打开商品页确认",
-          "url": "https://steampy.com/cdkDetail?name=cn&gameId=9001140975863804076032",
-          "kind": "reference",
-          "subid": 1023805,
-          "checked_at": "2026-12-04T15:50:43.148852+00:00"
-        }
-      ],
-      "enrichment_status": {
-        "keys": {
-          "status": "success",
-          "checked_at": "2026-12-04T15:50:43.148852+00:00",
-          "next_retry_at": "2026-12-07T15:50:43.148852+00:00"
-        }
-      },
-      "original_price": 35.0,
-      "discount": 15,
-      "release_date": "2026 年 12 月 3 日",
-      "genres": [
-        "动作",
-        "休闲",
-        "独立",
-        "模拟"
-      ],
-      "tags": [
-        "Steam 热门特惠"
-      ],
-      "why": "来自 Steam 热销特惠列表，不按个人喜好筛选",
-      "popularity_rank": 13,
-      "review": "Steam 评价未在本榜单单独核实",
-      "negative_review_analysis": null
-    },
-    {
-      "appid": 2050650,
-      "name": "Resident Evil 4",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2050650/header.jpg?t=1772502922",
-      "url": "https://store.steampowered.com/app/2050650/?cc=cn&l=schinese",
-      "category": "hot",
-      "price": 49.5,
-      "steam_subids": [
-        794618,
-        994065,
-        1142889
-      ],
-      "key_offers": [],
-      "enrichment_status": {
-        "keys": {
-          "status": "no_quote",
-          "checked_at": "2026-12-05T04:15:32.623748+00:00",
-          "next_retry_at": "2026-12-06T04:15:32.623748+00:00"
-        }
-      },
-      "original_price": 198.0,
-      "discount": 75,
-      "release_date": "2023 年 3 月 23 日",
-      "genres": [
-        "动作",
-        "冒险"
-      ],
-      "tags": [
-        "Steam 热门特惠"
-      ],
-      "why": "来自 Steam 热销特惠列表，不按个人喜好筛选",
-      "popularity_rank": 14,
-      "review": "Steam 评价未在本榜单单独核实",
-      "negative_review_analysis": null
-    },
-    {
-      "appid": 2668510,
-      "name": "Red Dead Redemption",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2668510/header_schinese.jpg?t=1781132266",
-      "url": "https://store.steampowered.com/app/2668510/?cc=cn&l=schinese",
-      "category": "hot",
-      "price": 99.6,
-      "steam_subids": [
-        956124,
-        1229928
-      ],
-      "key_offers": [
-        {
-          "platform": "SteamPY",
-          "price": 164.14,
-          "status": "CDKey接口参考价｜库存、地区及版本需打开商品页确认",
-          "url": "https://steampy.com/cdkDetail?name=cn&gameId=862476818697949184",
-          "kind": "reference",
-          "subid": 956124,
-          "checked_at": "2026-12-08T19:27:32.388498+00:00"
-        }
-      ],
-      "enrichment_status": {
-        "keys": {
-          "status": "success",
-          "checked_at": "2026-12-08T19:27:32.388498+00:00",
-          "next_retry_at": "2026-12-11T19:27:32.388498+00:00"
-        }
-      },
-      "original_price": 249.0,
-      "discount": 60,
-      "release_date": "2024 年 10 月 29 日",
-      "genres": [
-        "动作"
-      ],
-      "tags": [
-        "Steam 热门特惠"
-      ],
-      "why": "来自 Steam 热销特惠列表，不按个人喜好筛选",
-      "popularity_rank": 15,
-      "review": "Steam 评价未在本榜单单独核实",
-      "negative_review_analysis": null,
-      "key_reference_min": 164.14,
-      "key_status": "参考报价，不代表实时库存"
     },
     {
       "appid": 2186680,
@@ -681,83 +427,67 @@
         "Steam 热门特惠"
       ],
       "why": "来自 Steam 热销特惠列表，不按个人喜好筛选",
-      "popularity_rank": 16,
+      "popularity_rank": 10,
       "review": "Steam 评价未在本榜单单独核实",
-      "negative_review_analysis": null,
-      "key_reference_min": 5.0,
-      "key_status": "参考报价，不代表实时库存"
+      "negative_review_analysis": null
     },
     {
-      "appid": 1588550,
-      "name": "孤山独影",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1588550/header_schinese.jpg?t=1796726745",
-      "url": "https://store.steampowered.com/app/1588550/?cc=cn&l=schinese",
+      "appid": 1361210,
+      "name": "战锤40K：暗潮",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1361210/ac845891f8918f8e8aade533c5f26cd5d2e3cdf9/header_alt_assets_22.jpg?t=1796672718",
+      "url": "https://store.steampowered.com/app/1361210/?cc=cn&l=schinese",
       "category": "hot",
-      "price": 71.28,
+      "price": 47.0,
       "steam_subids": [
-        562442
-      ],
-      "key_offers": [
-        {
-          "platform": "SteamCiCi",
-          "price": 64.99,
-          "status": "历史挂售最低参考价｜非实时库存",
-          "last_hanging_time": null,
-          "url": "https://steamcici.com/index",
-          "kind": "historical_listing",
-          "subid": "562442",
-          "checked_at": "2026-12-09T02:31:48.322288+00:00"
-        }
-      ],
-      "enrichment_status": {
-        "keys": {
-          "status": "success",
-          "checked_at": "2026-12-09T02:31:48.322288+00:00",
-          "next_retry_at": "2026-12-12T02:31:48.322288+00:00"
-        }
-      },
-      "original_price": 108.0,
-      "discount": 34,
-      "release_date": "2026 年 1 月 29 日",
-      "genres": [
-        "动作",
-        "冒险",
-        "独立",
-        "模拟",
-        "体育"
-      ],
-      "tags": [
-        "Steam 热门特惠"
-      ],
-      "why": "来自 Steam 热销特惠列表，不按个人喜好筛选",
-      "popularity_rank": 18,
-      "review": "Steam 评价未在本榜单单独核实",
-      "negative_review_analysis": null,
-      "key_reference_min": 64.99,
-      "key_status": "参考报价，不代表实时库存"
-    },
-    {
-      "appid": 1364780,
-      "name": "Street Fighter 6",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1364780/header.jpg?t=1796690763",
-      "url": "https://store.steampowered.com/app/1364780/?cc=cn&l=schinese",
-      "category": "hot",
-      "price": 99.0,
-      "steam_subids": [
-        820656,
-        1313468
+        807591,
+        938125
       ],
       "key_offers": [],
       "enrichment_status": {
         "keys": {
           "status": "no_quote",
-          "checked_at": "2026-12-04T15:50:43.148852+00:00",
-          "next_retry_at": "2026-12-05T15:50:43.148852+00:00"
+          "checked_at": "2026-12-07T20:41:44.585083+00:00",
+          "next_retry_at": "2026-12-08T20:41:44.585083+00:00"
         }
       },
-      "original_price": 198.0,
-      "discount": 50,
-      "release_date": "2023 年 6 月 1 日",
+      "original_price": 188.0,
+      "discount": 75,
+      "release_date": "2022 年 11 月 30 日",
+      "genres": [
+        "动作",
+        "冒险",
+        "角色扮演"
+      ],
+      "tags": [
+        "Steam 热门特惠"
+      ],
+      "why": "来自 Steam 热销特惠列表，不按个人喜好筛选",
+      "popularity_rank": 11,
+      "review": "Steam 评价未在本榜单单独核实",
+      "negative_review_analysis": null
+    },
+    {
+      "appid": 3764200,
+      "name": "Resident Evil Requiem",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3764200/ce5437442768e38eb575f205ab9397d0264017b0/header.jpg?t=1779840172",
+      "url": "https://store.steampowered.com/app/3764200/?cc=cn&l=schinese",
+      "category": "hot",
+      "price": 198.36,
+      "steam_subids": [
+        1324561,
+        1424518
+      ],
+      "key_offers": [],
+      "enrichment_status": {
+        "keys": {
+          "status": "no_quote",
+          "checked_at": "2026-12-05T04:15:32.623748+00:00",
+          "next_retry_at": "2026-12-06T04:15:32.623748+00:00"
+        }
+      },
+      "original_price": 348.0,
+      "discount": 43,
+      "release_date": "2026 年 2 月 26 日",
       "genres": [
         "动作",
         "冒险"
@@ -766,7 +496,240 @@
         "Steam 热门特惠"
       ],
       "why": "来自 Steam 热销特惠列表，不按个人喜好筛选",
-      "popularity_rank": 19,
+      "popularity_rank": 12,
+      "review": "Steam 评价未在本榜单单独核实",
+      "negative_review_analysis": null
+    },
+    {
+      "appid": 2835570,
+      "name": "恶魔轮盘",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2835570/header_schinese.jpg?t=1783085442",
+      "url": "https://store.steampowered.com/app/2835570/?cc=cn&l=schinese",
+      "category": "hot",
+      "price": 6.0,
+      "steam_subids": [
+        1011957
+      ],
+      "key_offers": [],
+      "enrichment_status": {
+        "keys": {
+          "status": "no_quote",
+          "checked_at": "2026-12-07T20:41:44.585083+00:00",
+          "next_retry_at": "2026-12-08T20:41:44.585083+00:00"
+        }
+      },
+      "original_price": 12.0,
+      "discount": 50,
+      "release_date": "2024 年 4 月 4 日",
+      "genres": [
+        "动作",
+        "独立",
+        "模拟"
+      ],
+      "tags": [
+        "Steam 热门特惠"
+      ],
+      "why": "来自 Steam 热销特惠列表，不按个人喜好筛选",
+      "popularity_rank": 13,
+      "review": "Steam 评价未在本榜单单独核实",
+      "negative_review_analysis": null
+    },
+    {
+      "appid": 2870790,
+      "name": "浣熊模拟器 / Dumpster Gang",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2870790/28cbe474eba1030e8b59c9801a98f81518ecd050/header_schinese.jpg?t=1796397053",
+      "url": "https://store.steampowered.com/app/2870790/?cc=cn&l=schinese",
+      "category": "hot",
+      "price": 29.75,
+      "steam_subids": [
+        1023805
+      ],
+      "key_offers": [
+        {
+          "platform": "SteamPY",
+          "price": 21.99,
+          "status": "CDKey接口参考价｜库存、地区及版本需打开商品页确认",
+          "url": "https://steampy.com/cdkDetail?name=cn&gameId=9001140975863804076032",
+          "kind": "reference",
+          "subid": 1023805,
+          "checked_at": "2026-12-04T15:50:43.148852+00:00"
+        }
+      ],
+      "enrichment_status": {
+        "keys": {
+          "status": "success",
+          "checked_at": "2026-12-04T15:50:43.148852+00:00",
+          "next_retry_at": "2026-12-07T15:50:43.148852+00:00"
+        }
+      },
+      "original_price": 35.0,
+      "discount": 15,
+      "release_date": "2026 年 12 月 3 日",
+      "genres": [
+        "动作",
+        "休闲",
+        "独立",
+        "模拟"
+      ],
+      "tags": [
+        "Steam 热门特惠"
+      ],
+      "why": "来自 Steam 热销特惠列表，不按个人喜好筛选",
+      "popularity_rank": 14,
+      "review": "Steam 评价未在本榜单单独核实",
+      "negative_review_analysis": null
+    },
+    {
+      "appid": 1304930,
+      "name": "The Outlast Trials",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1304930/5db73c4b8d5c7095b112804e20ed08bfb070adfd/header_alt_assets_5.jpg?t=1796657607",
+      "url": "https://store.steampowered.com/app/1304930/?cc=cn&l=schinese",
+      "category": "hot",
+      "price": 40.8,
+      "steam_subids": [
+        984895,
+        1003243
+      ],
+      "key_offers": [],
+      "enrichment_status": {},
+      "original_price": 136.0,
+      "discount": 70,
+      "release_date": "2024 年 3 月 5 日",
+      "genres": [
+        "动作",
+        "冒险",
+        "独立"
+      ],
+      "tags": [
+        "Steam 热门特惠"
+      ],
+      "why": "来自 Steam 热销特惠列表，不按个人喜好筛选",
+      "popularity_rank": 15,
+      "review": "Steam 评价未在本榜单单独核实",
+      "negative_review_analysis": null
+    },
+    {
+      "appid": 3065800,
+      "name": "失落星船：马拉松",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3065800/92573851937e1b2bd3085a1c38ac3a65d72977b5/header_schinese.jpg?t=1796761588",
+      "url": "https://store.steampowered.com/app/3065800/?cc=cn&l=schinese",
+      "category": "hot",
+      "price": 84.0,
+      "steam_subids": [
+        1501379,
+        1501378
+      ],
+      "key_offers": [
+        {
+          "platform": "SteamPY",
+          "price": 55.0,
+          "status": "CDKey接口参考价｜库存、地区及版本需打开商品页确认",
+          "url": "https://steampy.com/cdkDetail?name=cn&gameId=9001025743194561867776",
+          "kind": "reference",
+          "subid": 1501379,
+          "checked_at": "2026-12-09T22:18:17.896827+00:00"
+        }
+      ],
+      "enrichment_status": {
+        "keys": {
+          "status": "success",
+          "checked_at": "2026-12-09T22:18:17.896827+00:00",
+          "next_retry_at": "2026-12-12T22:18:17.896827+00:00"
+        }
+      },
+      "original_price": 168.0,
+      "discount": 50,
+      "release_date": "2026 年 3 月 5 日",
+      "genres": [
+        "动作"
+      ],
+      "tags": [
+        "Steam 热门特惠"
+      ],
+      "why": "来自 Steam 热销特惠列表，不按个人喜好筛选",
+      "popularity_rank": 16,
+      "review": "Steam 评价未在本榜单单独核实",
+      "negative_review_analysis": null,
+      "key_reference_min": 55.0,
+      "key_status": "参考报价，不代表实时库存"
+    },
+    {
+      "appid": 1217060,
+      "name": "枪火重生",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1217060/8cb47665490c2f0e73971c2ea2ba71ae4b8a36a6/header_alt_assets_1_schinese.jpg?t=1796718463",
+      "url": "https://store.steampowered.com/app/1217060/?cc=cn&l=schinese",
+      "category": "hot",
+      "price": 37.4,
+      "steam_subids": [
+        421276
+      ],
+      "key_offers": [
+        {
+          "platform": "SteamPY",
+          "price": 35.0,
+          "status": "CDKey接口参考价｜库存、地区及版本需打开商品页确认",
+          "url": "https://steampy.com/cdkDetail?name=cn&gameId=308707734713274368",
+          "kind": "reference",
+          "subid": 421276,
+          "checked_at": "2026-12-08T19:27:32.388498+00:00"
+        }
+      ],
+      "enrichment_status": {
+        "keys": {
+          "status": "success",
+          "checked_at": "2026-12-08T19:27:32.388498+00:00",
+          "next_retry_at": "2026-12-11T19:27:32.388498+00:00"
+        }
+      },
+      "original_price": 68.0,
+      "discount": 45,
+      "release_date": "2021 年 11 月 17 日",
+      "genres": [
+        "动作",
+        "冒险",
+        "独立",
+        "角色扮演"
+      ],
+      "tags": [
+        "Steam 热门特惠"
+      ],
+      "why": "来自 Steam 热销特惠列表，不按个人喜好筛选",
+      "popularity_rank": 17,
+      "review": "Steam 评价未在本榜单单独核实",
+      "negative_review_analysis": null
+    },
+    {
+      "appid": 2050650,
+      "name": "Resident Evil 4",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2050650/header.jpg?t=1772502922",
+      "url": "https://store.steampowered.com/app/2050650/?cc=cn&l=schinese",
+      "category": "hot",
+      "price": 49.5,
+      "steam_subids": [
+        794618,
+        994065,
+        1142889
+      ],
+      "key_offers": [],
+      "enrichment_status": {
+        "keys": {
+          "status": "no_quote",
+          "checked_at": "2026-12-05T04:15:32.623748+00:00",
+          "next_retry_at": "2026-12-06T04:15:32.623748+00:00"
+        }
+      },
+      "original_price": 198.0,
+      "discount": 75,
+      "release_date": "2023 年 3 月 23 日",
+      "genres": [
+        "动作",
+        "冒险"
+      ],
+      "tags": [
+        "Steam 热门特惠"
+      ],
+      "why": "来自 Steam 热销特惠列表，不按个人喜好筛选",
+      "popularity_rank": 18,
       "review": "Steam 评价未在本榜单单独核实",
       "negative_review_analysis": null
     },
@@ -817,32 +780,30 @@
       "negative_review_analysis": null
     },
     {
-      "appid": 2124490,
-      "name": "SILENT HILL 2",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2124490/header.jpg?t=1744248682",
-      "url": "https://store.steampowered.com/app/2124490/?cc=cn&l=schinese",
+      "appid": 4080220,
+      "name": "EA SPORTS FC™ 27",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4080220/ff6a3779f1ca83aae8ad3878454f6c11008ea24d/header.jpg?t=1796407205",
+      "url": "https://store.steampowered.com/app/4080220/?cc=cn&l=schinese",
       "category": "hot",
-      "price": 83.44,
+      "price": 179.2,
       "steam_subids": [
-        921851,
-        921852,
-        1412913,
-        1412918
+        1614928,
+        1430460,
+        1508824,
+        1508795,
+        1508804,
+        1508799,
+        1508797,
+        1508801
       ],
       "key_offers": [],
-      "enrichment_status": {
-        "keys": {
-          "status": "no_quote",
-          "checked_at": "2026-12-07T15:06:23.293191+00:00",
-          "next_retry_at": "2026-12-08T15:06:23.293191+00:00"
-        }
-      },
-      "original_price": 298.0,
-      "discount": 72,
-      "release_date": "2024 年 10 月 7 日",
+      "enrichment_status": {},
+      "original_price": 448.0,
+      "discount": 60,
+      "release_date": "2026 年 9 月 24 日",
       "genres": [
-        "动作",
-        "冒险"
+        "模拟",
+        "体育"
       ],
       "tags": [
         "Steam 热门特惠"
@@ -853,30 +814,23 @@
       "negative_review_analysis": null
     },
     {
-      "appid": 2835570,
-      "name": "恶魔轮盘",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2835570/header_schinese.jpg?t=1783085442",
-      "url": "https://store.steampowered.com/app/2835570/?cc=cn&l=schinese",
+      "appid": 1144400,
+      "name": "千恋＊万花",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1144400/header_schinese.jpg?t=1752128014",
+      "url": "https://store.steampowered.com/app/1144400/?cc=cn&l=schinese",
       "category": "hot",
-      "price": 6.0,
+      "price": 44.88,
       "steam_subids": [
-        1011957
+        389543
       ],
       "key_offers": [],
-      "enrichment_status": {
-        "keys": {
-          "status": "no_quote",
-          "checked_at": "2026-12-07T20:41:44.585083+00:00",
-          "next_retry_at": "2026-12-08T20:41:44.585083+00:00"
-        }
-      },
-      "original_price": 12.0,
-      "discount": 50,
-      "release_date": "2024 年 4 月 4 日",
+      "enrichment_status": {},
+      "original_price": 88.0,
+      "discount": 49,
+      "release_date": "2020 年 2 月 14 日",
       "genres": [
-        "动作",
-        "独立",
-        "模拟"
+        "冒险",
+        "休闲"
       ],
       "tags": [
         "Steam 热门特惠"
@@ -887,39 +841,30 @@
       "negative_review_analysis": null
     },
     {
-      "appid": 3734220,
-      "name": "末世神枪",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3734220/5a60319590f92352f3598879ffe10f0d98b79a36/header_schinese.jpg?t=1796735503",
-      "url": "https://store.steampowered.com/app/3734220/?cc=cn&l=schinese",
+      "appid": 1364780,
+      "name": "Street Fighter 6",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1364780/header.jpg?t=1796690763",
+      "url": "https://store.steampowered.com/app/1364780/?cc=cn&l=schinese",
       "category": "hot",
-      "price": 143.1,
+      "price": 99.0,
       "steam_subids": [
-        1314542
+        820656,
+        1313468
       ],
-      "key_offers": [
-        {
-          "platform": "SteamPY",
-          "price": 115.0,
-          "status": "CDKey接口参考价｜库存、地区及版本需打开商品页确认",
-          "url": "https://steampy.com/cdkDetail?name=cn&gameId=9001142534996210675712",
-          "kind": "reference",
-          "subid": 1314542,
-          "checked_at": "2026-12-09T02:31:48.322288+00:00"
-        }
-      ],
+      "key_offers": [],
       "enrichment_status": {
         "keys": {
-          "status": "success",
-          "checked_at": "2026-12-09T02:31:48.322288+00:00",
-          "next_retry_at": "2026-12-12T02:31:48.322288+00:00"
+          "status": "no_quote",
+          "checked_at": "2026-12-04T15:50:43.148852+00:00",
+          "next_retry_at": "2026-12-05T15:50:43.148852+00:00"
         }
       },
-      "original_price": 159.0,
-      "discount": 10,
-      "release_date": "2026 年 12 月 7 日",
+      "original_price": 198.0,
+      "discount": 50,
+      "release_date": "2023 年 6 月 1 日",
       "genres": [
         "动作",
-        "角色扮演"
+        "冒险"
       ],
       "tags": [
         "Steam 热门特惠"
@@ -927,46 +872,40 @@
       "why": "来自 Steam 热销特惠列表，不按个人喜好筛选",
       "popularity_rank": 23,
       "review": "Steam 评价未在本榜单单独核实",
-      "negative_review_analysis": null,
-      "key_reference_min": 115.0,
-      "key_status": "参考报价，不代表实时库存"
+      "negative_review_analysis": null
     },
     {
-      "appid": 582010,
-      "name": "Monster Hunter: World",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/582010/header.jpg?t=1791439347",
-      "url": "https://store.steampowered.com/app/582010/?cc=cn&l=schinese",
+      "appid": 2668510,
+      "name": "Red Dead Redemption",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2668510/header_schinese.jpg?t=1781132266",
+      "url": "https://store.steampowered.com/app/2668510/?cc=cn&l=schinese",
       "category": "hot",
-      "price": 38.48,
+      "price": 99.6,
       "steam_subids": [
-        405536,
-        281619,
-        967779,
-        1194316,
-        1194317,
-        1194318
+        956124,
+        1229928
       ],
       "key_offers": [
         {
           "platform": "SteamPY",
-          "price": 2.0,
+          "price": 164.14,
           "status": "CDKey接口参考价｜库存、地区及版本需打开商品页确认",
-          "url": "https://steampy.com/cdkDetail?name=cn&gameId=496138616573972",
+          "url": "https://steampy.com/cdkDetail?name=cn&gameId=862476818697949184",
           "kind": "reference",
-          "subid": 281619,
-          "checked_at": "2026-12-04T22:28:10.387664+00:00"
+          "subid": 956124,
+          "checked_at": "2026-12-08T19:27:32.388498+00:00"
         }
       ],
       "enrichment_status": {
         "keys": {
           "status": "success",
-          "checked_at": "2026-12-04T22:28:10.387664+00:00",
-          "next_retry_at": "2026-12-07T22:28:10.387664+00:00"
+          "checked_at": "2026-12-08T19:27:32.388498+00:00",
+          "next_retry_at": "2026-12-11T19:27:32.388498+00:00"
         }
       },
-      "original_price": 148.0,
-      "discount": 74,
-      "release_date": "2018 年 8 月 8 日",
+      "original_price": 249.0,
+      "discount": 60,
+      "release_date": "2024 年 10 月 29 日",
       "genres": [
         "动作"
       ],
@@ -975,51 +914,6 @@
       ],
       "why": "来自 Steam 热销特惠列表，不按个人喜好筛选",
       "popularity_rank": 24,
-      "review": "Steam 评价未在本榜单单独核实",
-      "negative_review_analysis": null
-    },
-    {
-      "appid": 1799840,
-      "name": "Queen’s Domain | 女王魔域",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1799840/acc69afafb9d75c2f3b38b177c16a4b4b5a734c0/header_schinese.jpg?t=1796296483",
-      "url": "https://store.steampowered.com/app/1799840/?cc=cn&l=schinese",
-      "category": "hot",
-      "price": 56.0,
-      "steam_subids": [
-        646610
-      ],
-      "key_offers": [
-        {
-          "platform": "SteamPY",
-          "price": 60.0,
-          "status": "CDKey接口参考价｜库存、地区及版本需打开商品页确认",
-          "url": "https://steampy.com/cdkDetail?name=cn&gameId=9001128771764487999488",
-          "kind": "reference",
-          "subid": 646610,
-          "checked_at": "2026-12-08T04:18:31.574667+00:00"
-        }
-      ],
-      "enrichment_status": {
-        "keys": {
-          "status": "success",
-          "checked_at": "2026-12-08T04:18:31.574667+00:00",
-          "next_retry_at": "2026-12-11T04:18:31.574667+00:00"
-        }
-      },
-      "original_price": 70.0,
-      "discount": 20,
-      "release_date": "2026 年 10 月 30 日",
-      "genres": [
-        "动作",
-        "冒险",
-        "独立",
-        "角色扮演"
-      ],
-      "tags": [
-        "Steam 热门特惠"
-      ],
-      "why": "来自 Steam 热销特惠列表，不按个人喜好筛选",
-      "popularity_rank": 25,
       "review": "Steam 评价未在本榜单单独核实",
       "negative_review_analysis": null
     },
@@ -1074,49 +968,91 @@
         "Steam 热门特惠"
       ],
       "why": "来自 Steam 热销特惠列表，不按个人喜好筛选",
-      "popularity_rank": 26,
+      "popularity_rank": 25,
       "review": "Steam 评价未在本榜单单独核实",
-      "negative_review_analysis": null,
-      "key_reference_min": 8.0,
-      "key_status": "参考报价，不代表实时库存"
+      "negative_review_analysis": null
     },
     {
-      "appid": 1446780,
-      "name": "MONSTER HUNTER RISE",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1446780/header.jpg?t=1792548454",
-      "url": "https://store.steampowered.com/app/1446780/?cc=cn&l=schinese",
+      "appid": 2567870,
+      "name": "Chained Together",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2567870/9989d3793429ffa481cc3228bb66d65565b9ce2b/header.jpg?t=1793107565",
+      "url": "https://store.steampowered.com/app/2567870/?cc=cn&l=schinese",
       "category": "hot",
-      "price": 39.6,
+      "price": 17.6,
       "steam_subids": [
-        626191,
-        692569,
-        692570,
-        1194319,
-        1194320,
-        1194321
+        922271
       ],
       "key_offers": [
         {
-          "platform": "SteamCiCi",
-          "price": 19.36,
-          "status": "历史挂售最低参考价｜非实时库存",
-          "last_hanging_time": null,
-          "url": "https://steamcici.com/index",
-          "kind": "historical_listing",
-          "subid": "626191",
-          "checked_at": "2026-12-08T04:18:31.574667+00:00"
+          "platform": "SteamPY",
+          "price": 6.0,
+          "status": "CDKey接口参考价｜库存、地区及版本需打开商品页确认",
+          "url": "https://steampy.com/cdkDetail?name=cn&gameId=816046120600866816",
+          "kind": "reference",
+          "subid": 922271,
+          "checked_at": "2026-12-04T22:28:10.387664+00:00"
         }
       ],
       "enrichment_status": {
         "keys": {
           "status": "success",
-          "checked_at": "2026-12-08T04:18:31.574667+00:00",
-          "next_retry_at": "2026-12-11T04:18:31.574667+00:00"
+          "checked_at": "2026-12-04T22:28:10.387664+00:00",
+          "next_retry_at": "2026-12-07T22:28:10.387664+00:00"
         }
       },
-      "original_price": 198.0,
-      "discount": 80,
-      "release_date": "2022 年 1 月 12 日",
+      "original_price": 22.0,
+      "discount": 20,
+      "release_date": "2024 年 6 月 19 日",
+      "genres": [
+        "冒险",
+        "休闲",
+        "独立",
+        "模拟"
+      ],
+      "tags": [
+        "Steam 热门特惠"
+      ],
+      "why": "来自 Steam 热销特惠列表，不按个人喜好筛选",
+      "popularity_rank": 26,
+      "review": "Steam 评价未在本榜单单独核实",
+      "negative_review_analysis": null
+    },
+    {
+      "appid": 582010,
+      "name": "Monster Hunter: World",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/582010/header.jpg?t=1791439347",
+      "url": "https://store.steampowered.com/app/582010/?cc=cn&l=schinese",
+      "category": "hot",
+      "price": 38.48,
+      "steam_subids": [
+        405536,
+        281619,
+        967779,
+        1194316,
+        1194317,
+        1194318
+      ],
+      "key_offers": [
+        {
+          "platform": "SteamPY",
+          "price": 2.0,
+          "status": "CDKey接口参考价｜库存、地区及版本需打开商品页确认",
+          "url": "https://steampy.com/cdkDetail?name=cn&gameId=496138616573972",
+          "kind": "reference",
+          "subid": 281619,
+          "checked_at": "2026-12-04T22:28:10.387664+00:00"
+        }
+      ],
+      "enrichment_status": {
+        "keys": {
+          "status": "success",
+          "checked_at": "2026-12-04T22:28:10.387664+00:00",
+          "next_retry_at": "2026-12-07T22:28:10.387664+00:00"
+        }
+      },
+      "original_price": 148.0,
+      "discount": 74,
+      "release_date": "2018 年 8 月 8 日",
       "genres": [
         "动作"
       ],
@@ -1125,50 +1061,6 @@
       ],
       "why": "来自 Steam 热销特惠列表，不按个人喜好筛选",
       "popularity_rank": 27,
-      "review": "Steam 评价未在本榜单单独核实",
-      "negative_review_analysis": null
-    },
-    {
-      "appid": 3357650,
-      "name": "PRAGMATA",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3357650/e32e168b25ed68a0cf6264c220c07e96c2abfb56/header.jpg?t=1791454600",
-      "url": "https://store.steampowered.com/app/3357650/?cc=cn&l=schinese",
-      "category": "hot",
-      "price": 176.88,
-      "steam_subids": [
-        1188354,
-        1480252
-      ],
-      "key_offers": [
-        {
-          "platform": "SteamPY",
-          "price": 130.88,
-          "status": "CDKey接口参考价｜库存、地区及版本需打开商品页确认",
-          "url": "https://steampy.com/cdkDetail?name=cn&gameId=9001011761094099476480",
-          "kind": "reference",
-          "subid": 1188354,
-          "checked_at": "2026-12-04T15:50:43.148852+00:00"
-        }
-      ],
-      "enrichment_status": {
-        "keys": {
-          "status": "success",
-          "checked_at": "2026-12-04T15:50:43.148852+00:00",
-          "next_retry_at": "2026-12-07T15:50:43.148852+00:00"
-        }
-      },
-      "original_price": 268.0,
-      "discount": 34,
-      "release_date": "2026 年 4 月 16 日",
-      "genres": [
-        "动作",
-        "冒险"
-      ],
-      "tags": [
-        "Steam 热门特惠"
-      ],
-      "why": "来自 Steam 热销特惠列表，不按个人喜好筛选",
-      "popularity_rank": 28,
       "review": "Steam 评价未在本榜单单独核实",
       "negative_review_analysis": null
     },
@@ -1215,37 +1107,76 @@
         "Steam 热门特惠"
       ],
       "why": "来自 Steam 热销特惠列表，不按个人喜好筛选",
+      "popularity_rank": 28,
+      "review": "Steam 评价未在本榜单单独核实",
+      "negative_review_analysis": null
+    },
+    {
+      "appid": 588650,
+      "name": "Dead Cells",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/588650/header.jpg?t=1779086887",
+      "url": "https://store.steampowered.com/app/588650/?cc=cn&l=schinese",
+      "category": "hot",
+      "price": 40.0,
+      "steam_subids": [
+        152266
+      ],
+      "key_offers": [],
+      "enrichment_status": {},
+      "original_price": 80.0,
+      "discount": 50,
+      "release_date": "2018 年 8 月 6 日",
+      "genres": [
+        "动作",
+        "冒险",
+        "独立"
+      ],
+      "tags": [
+        "Steam 热门特惠"
+      ],
+      "why": "来自 Steam 热销特惠列表，不按个人喜好筛选",
       "popularity_rank": 29,
       "review": "Steam 评价未在本榜单单独核实",
       "negative_review_analysis": null
     },
     {
-      "appid": 686060,
-      "name": "喵喵的结合",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/686060/aa8075d11165fef4d4d0d09c156f0da0623b5da1/header.jpg?t=1788661023",
-      "url": "https://store.steampowered.com/app/686060/?cc=cn&l=schinese",
+      "appid": 1588550,
+      "name": "孤山独影",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1588550/header_schinese.jpg?t=1796726745",
+      "url": "https://store.steampowered.com/app/1588550/?cc=cn&l=schinese",
       "category": "hot",
-      "price": 75.6,
+      "price": 71.28,
       "steam_subids": [
-        196380
+        562442
       ],
-      "key_offers": [],
+      "key_offers": [
+        {
+          "platform": "SteamCiCi",
+          "price": 64.99,
+          "status": "历史挂售最低参考价｜非实时库存",
+          "last_hanging_time": null,
+          "url": "https://steamcici.com/index",
+          "kind": "historical_listing",
+          "subid": "562442",
+          "checked_at": "2026-12-09T02:31:48.322288+00:00"
+        }
+      ],
       "enrichment_status": {
         "keys": {
-          "status": "no_quote",
-          "checked_at": "2026-12-06T16:18:17.525085+00:00",
-          "next_retry_at": "2026-12-07T16:18:17.525085+00:00"
+          "status": "success",
+          "checked_at": "2026-12-09T02:31:48.322288+00:00",
+          "next_retry_at": "2026-12-12T02:31:48.322288+00:00"
         }
       },
       "original_price": 108.0,
-      "discount": 30,
-      "release_date": "2026 年 2 月 10 日",
+      "discount": 34,
+      "release_date": "2026 年 1 月 29 日",
       "genres": [
+        "动作",
         "冒险",
         "独立",
-        "角色扮演",
         "模拟",
-        "策略"
+        "体育"
       ],
       "tags": [
         "Steam 热门特惠"
@@ -1256,41 +1187,41 @@
       "negative_review_analysis": null
     },
     {
-      "appid": 2567870,
-      "name": "Chained Together",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2567870/9989d3793429ffa481cc3228bb66d65565b9ce2b/header.jpg?t=1793107565",
-      "url": "https://store.steampowered.com/app/2567870/?cc=cn&l=schinese",
+      "appid": 1799840,
+      "name": "Queen’s Domain | 女王魔域",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1799840/acc69afafb9d75c2f3b38b177c16a4b4b5a734c0/header_schinese.jpg?t=1796296483",
+      "url": "https://store.steampowered.com/app/1799840/?cc=cn&l=schinese",
       "category": "hot",
-      "price": 17.6,
+      "price": 56.0,
       "steam_subids": [
-        922271
+        646610
       ],
       "key_offers": [
         {
           "platform": "SteamPY",
-          "price": 6.0,
+          "price": 60.0,
           "status": "CDKey接口参考价｜库存、地区及版本需打开商品页确认",
-          "url": "https://steampy.com/cdkDetail?name=cn&gameId=816046120600866816",
+          "url": "https://steampy.com/cdkDetail?name=cn&gameId=9001128771764487999488",
           "kind": "reference",
-          "subid": 922271,
-          "checked_at": "2026-12-04T22:28:10.387664+00:00"
+          "subid": 646610,
+          "checked_at": "2026-12-08T04:18:31.574667+00:00"
         }
       ],
       "enrichment_status": {
         "keys": {
           "status": "success",
-          "checked_at": "2026-12-04T22:28:10.387664+00:00",
-          "next_retry_at": "2026-12-07T22:28:10.387664+00:00"
+          "checked_at": "2026-12-08T04:18:31.574667+00:00",
+          "next_retry_at": "2026-12-11T04:18:31.574667+00:00"
         }
       },
-      "original_price": 22.0,
+      "original_price": 70.0,
       "discount": 20,
-      "release_date": "2024 年 6 月 19 日",
+      "release_date": "2026 年 10 月 30 日",
       "genres": [
+        "动作",
         "冒险",
-        "休闲",
         "独立",
-        "模拟"
+        "角色扮演"
       ],
       "tags": [
         "Steam 热门特惠"
