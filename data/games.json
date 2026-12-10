@@ -3,7 +3,7 @@
     "updated_at_cn": "2026-12-10 05:13",
     "version": "V4 review-context discovery",
     "note": "尝鲜榜不设价格或好评率硬门槛；查看近期简中差评关键词，区别争议类型。分析是辅助证据，不代表玩家差评全部属实或无效。",
-    "last_enrichment_utc": "2026-12-10T06:21:35.586277+00:00",
+    "last_enrichment_utc": "2026-12-10T14:37:40.999799+00:00",
     "last_key_enrichment_utc": "2026-12-10T06:48:33.119891+00:00"
   },
   "counts": {
@@ -4199,7 +4199,15 @@
       "steam_deck": null,
       "key_offers": [],
       "key_reference_min": null,
-      "tracked_low": 21.0
+      "tracked_low": 21.0,
+      "enrichment_status": {
+        "reviews": {
+          "status": "no_data",
+          "checked_at": "2026-12-10T14:37:40.999799+00:00",
+          "next_retry_at": "2026-12-12T14:37:40.999799+00:00",
+          "details": "negative reviews unavailable"
+        }
+      }
     },
     {
       "appid": 5500000,
@@ -4734,7 +4742,15 @@
       "steam_deck": null,
       "key_offers": [],
       "key_reference_min": null,
-      "tracked_low": 11.7
+      "tracked_low": 11.7,
+      "enrichment_status": {
+        "reviews": {
+          "status": "no_data",
+          "checked_at": "2026-12-10T14:37:40.999799+00:00",
+          "next_retry_at": "2026-12-12T14:37:40.999799+00:00",
+          "details": "negative reviews unavailable"
+        }
+      }
     },
     {
       "appid": 5236680,
@@ -5967,8 +5983,8 @@
         },
         "reviews": {
           "status": "no_data",
-          "checked_at": "2026-12-07T13:52:13.560973+00:00",
-          "next_retry_at": "2026-12-09T13:52:13.560973+00:00",
+          "checked_at": "2026-12-10T14:37:40.999799+00:00",
+          "next_retry_at": "2026-12-12T14:37:40.999799+00:00",
           "details": "negative reviews unavailable"
         },
         "deck": {
@@ -6205,6 +6221,12 @@
           "status": "success",
           "checked_at": "2026-12-10T06:48:33.119891+00:00",
           "next_retry_at": "2026-12-13T06:48:33.119891+00:00"
+        },
+        "reviews": {
+          "status": "no_data",
+          "checked_at": "2026-12-10T14:37:40.999799+00:00",
+          "next_retry_at": "2026-12-12T14:37:40.999799+00:00",
+          "details": "negative reviews unavailable"
         }
       }
     },
@@ -6270,7 +6292,15 @@
       },
       "key_offers": [],
       "key_reference_min": null,
-      "tracked_low": 2.5
+      "tracked_low": 2.5,
+      "enrichment_status": {
+        "reviews": {
+          "status": "no_data",
+          "checked_at": "2026-12-10T14:37:40.999799+00:00",
+          "next_retry_at": "2026-12-12T14:37:40.999799+00:00",
+          "details": "negative reviews unavailable"
+        }
+      }
     },
     {
       "appid": 555750,
