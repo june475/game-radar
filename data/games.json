@@ -4,7 +4,7 @@
     "version": "V4 review-context discovery",
     "note": "尝鲜榜不设价格或好评率硬门槛；查看近期简中差评关键词，区别争议类型。分析是辅助证据，不代表玩家差评全部属实或无效。",
     "last_key_enrichment_utc": "2026-12-12T23:59:41.322802+00:00",
-    "last_enrichment_utc": "2026-12-13T04:47:03.583815+00:00"
+    "last_enrichment_utc": "2026-12-13T09:10:40.840429+00:00"
   },
   "counts": {
     "deal": 30,
@@ -2347,6 +2347,12 @@
           "checked_at": "2026-12-13T04:47:03.583815+00:00",
           "next_retry_at": "2026-12-14T04:47:03.583815+00:00",
           "details": "official grade unavailable"
+        },
+        "reviews": {
+          "status": "no_data",
+          "checked_at": "2026-12-13T09:10:40.840429+00:00",
+          "next_retry_at": "2026-12-15T09:10:40.840429+00:00",
+          "details": "negative reviews unavailable"
         }
       }
     },
@@ -5242,6 +5248,12 @@
           "checked_at": "2026-12-13T04:47:03.583815+00:00",
           "next_retry_at": "2026-12-14T04:47:03.583815+00:00",
           "details": "official grade unavailable"
+        },
+        "reviews": {
+          "status": "no_data",
+          "checked_at": "2026-12-13T09:10:40.840429+00:00",
+          "next_retry_at": "2026-12-15T09:10:40.840429+00:00",
+          "details": "negative reviews unavailable"
         }
       }
     },
@@ -6194,6 +6206,12 @@
           "checked_at": "2026-12-13T04:47:03.583815+00:00",
           "next_retry_at": "2026-12-14T04:47:03.583815+00:00",
           "details": "official grade unavailable"
+        },
+        "reviews": {
+          "status": "no_data",
+          "checked_at": "2026-12-13T09:10:40.840429+00:00",
+          "next_retry_at": "2026-12-15T09:10:40.840429+00:00",
+          "details": "negative reviews unavailable"
         }
       }
     },
@@ -6394,6 +6412,12 @@
           "checked_at": "2026-12-13T04:47:03.583815+00:00",
           "next_retry_at": "2026-12-14T04:47:03.583815+00:00",
           "details": "official grade unavailable"
+        },
+        "reviews": {
+          "status": "no_data",
+          "checked_at": "2026-12-13T09:10:40.840429+00:00",
+          "next_retry_at": "2026-12-15T09:10:40.840429+00:00",
+          "details": "negative reviews unavailable"
         }
       }
     },
@@ -6719,6 +6743,12 @@
           "status": "success",
           "checked_at": "2026-12-12T23:59:41.322802+00:00",
           "next_retry_at": "2026-12-15T23:59:41.322802+00:00"
+        },
+        "reviews": {
+          "status": "no_data",
+          "checked_at": "2026-12-13T09:10:40.840429+00:00",
+          "next_retry_at": "2026-12-15T09:10:40.840429+00:00",
+          "details": "negative reviews unavailable"
         }
       }
     },
