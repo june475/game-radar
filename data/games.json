@@ -2,7 +2,8 @@
   "meta": {
     "updated_at_cn": "2026-12-17 01:22",
     "version": "V4 review-context discovery",
-    "note": "尝鲜榜不设价格或好评率硬门槛；查看近期简中差评关键词，区别争议类型。分析是辅助证据，不代表玩家差评全部属实或无效。"
+    "note": "尝鲜榜不设价格或好评率硬门槛；查看近期简中差评关键词，区别争议类型。分析是辅助证据，不代表玩家差评全部属实或无效。",
+    "last_key_enrichment_utc": "2026-12-16T18:53:56.493875+00:00"
   },
   "counts": {
     "deal": 30,
@@ -501,7 +502,7 @@
       "steam_deck": null,
       "key_offers": [],
       "key_reference_min": null,
-      "key_status": "未核实实时在售",
+      "key_status": "暂无有效散 Key 参考价",
       "tracked_low": 4.4,
       "region_history_low": null,
       "enrichment_status": {
@@ -540,6 +541,11 @@
           "checked_at": "2026-12-10T17:20:43.645051+00:00",
           "next_retry_at": "2026-12-24T17:20:43.645051+00:00",
           "details": "0 DLC IDs"
+        },
+        "keys": {
+          "status": "no_quote",
+          "checked_at": "2026-12-16T18:53:56.493875+00:00",
+          "next_retry_at": "2026-12-17T18:53:56.493875+00:00"
         }
       },
       "dlc_count": 0,
@@ -4022,7 +4028,7 @@
       "steam_deck": null,
       "key_offers": [],
       "key_reference_min": null,
-      "key_status": "未核实实时在售",
+      "key_status": "暂无有效散 Key 参考价",
       "tracked_low": 14.25,
       "region_history_low": null,
       "enrichment_status": {
@@ -4046,8 +4052,8 @@
         },
         "keys": {
           "status": "no_quote",
-          "checked_at": "2026-12-09T16:27:33.074790+00:00",
-          "next_retry_at": "2026-12-10T16:27:33.074790+00:00"
+          "checked_at": "2026-12-16T18:53:56.493875+00:00",
+          "next_retry_at": "2026-12-17T18:53:56.493875+00:00"
         }
       }
     },
@@ -4301,9 +4307,14 @@
           "checked_at": "2026-12-13T00:25:16.277787+00:00",
           "next_retry_at": "2026-12-14T00:25:16.277787+00:00",
           "details": "no verified CNY historical record"
+        },
+        "keys": {
+          "status": "no_quote",
+          "checked_at": "2026-12-16T18:53:56.493875+00:00",
+          "next_retry_at": "2026-12-17T18:53:56.493875+00:00"
         }
       },
-      "key_status": "未核实实时在售",
+      "key_status": "暂无有效散 Key 参考价",
       "region_history_low": null
     },
     {
@@ -4876,9 +4887,14 @@
           "checked_at": "2026-12-12T17:26:01.064497+00:00",
           "next_retry_at": "2026-12-26T17:26:01.064497+00:00",
           "details": "0 DLC IDs"
+        },
+        "keys": {
+          "status": "no_quote",
+          "checked_at": "2026-12-16T18:53:56.493875+00:00",
+          "next_retry_at": "2026-12-17T18:53:56.493875+00:00"
         }
       },
-      "key_status": "未核实实时在售",
+      "key_status": "暂无有效散 Key 参考价",
       "region_history_low": null,
       "dlc_count": 0,
       "dlc_appids": []
@@ -4938,7 +4954,7 @@
       "steam_deck": null,
       "key_offers": [],
       "key_reference_min": null,
-      "key_status": "未核实实时在售",
+      "key_status": "暂无有效散 Key 参考价",
       "tracked_low": 11.85,
       "region_history_low": null,
       "enrichment_status": {
@@ -4962,8 +4978,8 @@
         },
         "keys": {
           "status": "no_quote",
-          "checked_at": "2026-12-09T16:27:33.074790+00:00",
-          "next_retry_at": "2026-12-10T16:27:33.074790+00:00"
+          "checked_at": "2026-12-16T18:53:56.493875+00:00",
+          "next_retry_at": "2026-12-17T18:53:56.493875+00:00"
         }
       }
     },
@@ -5782,11 +5798,16 @@
           "checked_at": "2026-12-10T17:20:43.645051+00:00",
           "next_retry_at": "2026-12-24T17:20:43.645051+00:00",
           "details": "0 DLC IDs"
+        },
+        "keys": {
+          "status": "no_quote",
+          "checked_at": "2026-12-16T18:53:56.493875+00:00",
+          "next_retry_at": "2026-12-17T18:53:56.493875+00:00"
         }
       },
       "dlc_count": 0,
       "dlc_appids": [],
-      "key_status": "未核实实时在售",
+      "key_status": "暂无有效散 Key 参考价",
       "region_history_low": null
     },
     {
@@ -6174,7 +6195,15 @@
       },
       "key_offers": [],
       "key_reference_min": null,
-      "tracked_low": 2.5
+      "tracked_low": 2.5,
+      "key_status": "暂无有效散 Key 参考价",
+      "enrichment_status": {
+        "keys": {
+          "status": "no_quote",
+          "checked_at": "2026-12-16T18:53:56.493875+00:00",
+          "next_retry_at": "2026-12-17T18:53:56.493875+00:00"
+        }
+      }
     },
     {
       "appid": 1034160,
