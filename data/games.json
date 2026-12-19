@@ -3,7 +3,7 @@
     "updated_at_cn": "2026-12-19 20:22",
     "version": "V4 review-context discovery",
     "note": "尝鲜榜不设价格或好评率硬门槛；查看近期简中差评关键词，区别争议类型。分析是辅助证据，不代表玩家差评全部属实或无效。",
-    "last_enrichment_utc": "2026-12-19T14:28:06.130539+00:00",
+    "last_enrichment_utc": "2026-12-19T17:12:28.929538+00:00",
     "last_key_enrichment_utc": "2026-12-19T14:04:21.036156+00:00"
   },
   "counts": {
@@ -1198,6 +1198,12 @@
           "checked_at": "2026-12-19T14:28:06.130539+00:00",
           "next_retry_at": "2026-12-20T14:28:06.130539+00:00",
           "details": "no verified CNY historical record"
+        },
+        "reviews": {
+          "status": "no_data",
+          "checked_at": "2026-12-19T17:12:28.929538+00:00",
+          "next_retry_at": "2026-12-21T17:12:28.929538+00:00",
+          "details": "negative reviews unavailable"
         }
       }
     },
@@ -2028,6 +2034,12 @@
           "checked_at": "2026-12-19T14:28:06.130539+00:00",
           "next_retry_at": "2026-12-20T14:28:06.130539+00:00",
           "details": "no verified CNY historical record"
+        },
+        "reviews": {
+          "status": "no_data",
+          "checked_at": "2026-12-19T17:12:28.929538+00:00",
+          "next_retry_at": "2026-12-21T17:12:28.929538+00:00",
+          "details": "negative reviews unavailable"
         }
       }
     },
@@ -5627,6 +5639,12 @@
           "checked_at": "2026-12-19T14:28:06.130539+00:00",
           "next_retry_at": "2026-12-20T14:28:06.130539+00:00",
           "details": "no verified CNY historical record"
+        },
+        "reviews": {
+          "status": "no_data",
+          "checked_at": "2026-12-19T17:12:28.929538+00:00",
+          "next_retry_at": "2026-12-21T17:12:28.929538+00:00",
+          "details": "negative reviews unavailable"
         }
       }
     },
@@ -6336,6 +6354,12 @@
           "status": "success",
           "checked_at": "2026-12-19T14:04:21.036156+00:00",
           "next_retry_at": "2026-12-22T14:04:21.036156+00:00"
+        },
+        "reviews": {
+          "status": "no_data",
+          "checked_at": "2026-12-19T17:12:28.929538+00:00",
+          "next_retry_at": "2026-12-21T17:12:28.929538+00:00",
+          "details": "negative reviews unavailable"
         }
       }
     },
@@ -6940,6 +6964,12 @@
           "checked_at": "2026-12-19T14:28:06.130539+00:00",
           "next_retry_at": "2026-12-20T14:28:06.130539+00:00",
           "details": "no verified CNY historical record"
+        },
+        "reviews": {
+          "status": "no_data",
+          "checked_at": "2026-12-19T17:12:28.929538+00:00",
+          "next_retry_at": "2026-12-21T17:12:28.929538+00:00",
+          "details": "negative reviews unavailable"
         }
       }
     },
