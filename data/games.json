@@ -4,7 +4,7 @@
     "version": "V4 review-context discovery",
     "note": "尝鲜榜不设价格或好评率硬门槛；查看近期简中差评关键词，区别争议类型。分析是辅助证据，不代表玩家差评全部属实或无效。",
     "last_enrichment_utc": "2026-12-19T00:42:46.115467+00:00",
-    "last_key_enrichment_utc": "2026-12-18T21:53:19.603486+00:00"
+    "last_key_enrichment_utc": "2026-12-19T01:14:07.471411+00:00"
   },
   "counts": {
     "deal": 30,
@@ -6488,8 +6488,18 @@
         "confidence": "限流或预算不足",
         "note": "未获取新差评"
       },
-      "key_offers": [],
-      "key_reference_min": null,
+      "key_offers": [
+        {
+          "platform": "SteamPY",
+          "price": 4.12,
+          "status": "CDKey接口参考价｜库存、地区及版本需打开商品页确认",
+          "url": "https://steampy.com/cdkDetail?name=cn&gameId=362082569887420416",
+          "kind": "reference",
+          "subid": 67035,
+          "checked_at": "2026-12-19T01:14:07.471411+00:00"
+        }
+      ],
+      "key_reference_min": 4.12,
       "tracked_low": 2.5,
       "enrichment_status": {
         "reviews": {
@@ -6509,8 +6519,14 @@
           "checked_at": "2026-12-18T22:16:37.879048+00:00",
           "next_retry_at": "2026-12-19T22:16:37.879048+00:00",
           "details": "official grade unavailable"
+        },
+        "keys": {
+          "status": "success",
+          "checked_at": "2026-12-19T01:14:07.471411+00:00",
+          "next_retry_at": "2026-12-22T01:14:07.471411+00:00"
         }
-      }
+      },
+      "key_status": "参考报价，不代表实时库存"
     },
     {
       "appid": 470450,
@@ -6571,8 +6587,18 @@
         "confidence": "限流或预算不足",
         "note": "未获取新差评"
       },
-      "key_offers": [],
-      "key_reference_min": null,
+      "key_offers": [
+        {
+          "platform": "SteamPY",
+          "price": 1.5,
+          "status": "CDKey接口参考价｜库存、地区及版本需打开商品页确认",
+          "url": "https://steampy.com/cdkDetail?name=cn&gameId=362087670463074304",
+          "kind": "reference",
+          "subid": 104029,
+          "checked_at": "2026-12-19T01:14:07.471411+00:00"
+        }
+      ],
+      "key_reference_min": 1.5,
       "tracked_low": 2.5,
       "enrichment_status": {
         "reviews": {
@@ -6592,8 +6618,14 @@
           "checked_at": "2026-12-18T22:16:37.879048+00:00",
           "next_retry_at": "2026-12-19T22:16:37.879048+00:00",
           "details": "official grade unavailable"
+        },
+        "keys": {
+          "status": "success",
+          "checked_at": "2026-12-19T01:14:07.471411+00:00",
+          "next_retry_at": "2026-12-22T01:14:07.471411+00:00"
         }
-      }
+      },
+      "key_status": "参考报价，不代表实时库存"
     },
     {
       "appid": 569940,
@@ -6656,7 +6688,15 @@
       },
       "key_offers": [],
       "key_reference_min": null,
-      "tracked_low": 2.5
+      "tracked_low": 2.5,
+      "key_status": "暂无有效散 Key 参考价",
+      "enrichment_status": {
+        "keys": {
+          "status": "no_quote",
+          "checked_at": "2026-12-19T01:14:07.471411+00:00",
+          "next_retry_at": "2026-12-20T01:14:07.471411+00:00"
+        }
+      }
     },
     {
       "appid": 555750,
