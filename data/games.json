@@ -4,7 +4,7 @@
     "version": "V4 review-context discovery",
     "note": "尝鲜榜不设价格或好评率硬门槛；查看近期简中差评关键词，区别争议类型。分析是辅助证据，不代表玩家差评全部属实或无效。",
     "last_enrichment_utc": "2026-12-20T14:43:59.042578+00:00",
-    "last_key_enrichment_utc": "2026-12-20T13:13:42.389565+00:00"
+    "last_key_enrichment_utc": "2026-12-20T18:18:32.200055+00:00"
   },
   "counts": {
     "deal": 30,
@@ -3614,7 +3614,7 @@
       "key_offers": [],
       "key_reference_min": null,
       "tracked_low": 3.0,
-      "key_status": "未核实实时在售",
+      "key_status": "暂无有效散 Key 参考价",
       "region_history_low": null,
       "enrichment_status": {
         "reviews": {
@@ -3637,8 +3637,8 @@
         },
         "keys": {
           "status": "no_quote",
-          "checked_at": "2026-12-18T05:10:03.582969+00:00",
-          "next_retry_at": "2026-12-19T05:10:03.582969+00:00"
+          "checked_at": "2026-12-20T18:18:32.200055+00:00",
+          "next_retry_at": "2026-12-21T18:18:32.200055+00:00"
         }
       }
     },
@@ -4395,11 +4395,11 @@
         },
         "keys": {
           "status": "no_quote",
-          "checked_at": "2026-12-18T11:16:20.128095+00:00",
-          "next_retry_at": "2026-12-19T11:16:20.128095+00:00"
+          "checked_at": "2026-12-20T18:18:32.200055+00:00",
+          "next_retry_at": "2026-12-21T18:18:32.200055+00:00"
         }
       },
-      "key_status": "未核实实时在售",
+      "key_status": "暂无有效散 Key 参考价",
       "region_history_low": null
     },
     {
@@ -4627,7 +4627,7 @@
       "steam_deck": null,
       "key_offers": [],
       "key_reference_min": null,
-      "key_status": "未核实实时在售",
+      "key_status": "暂无有效散 Key 参考价",
       "tracked_low": 27.3,
       "region_history_low": null,
       "enrichment_status": {
@@ -4651,8 +4651,8 @@
         },
         "keys": {
           "status": "no_quote",
-          "checked_at": "2026-12-18T11:16:20.128095+00:00",
-          "next_retry_at": "2026-12-19T11:16:20.128095+00:00"
+          "checked_at": "2026-12-20T18:18:32.200055+00:00",
+          "next_retry_at": "2026-12-21T18:18:32.200055+00:00"
         },
         "epic": {
           "status": "unverified",
@@ -5451,11 +5451,11 @@
         },
         "keys": {
           "status": "no_quote",
-          "checked_at": "2026-12-18T11:16:20.128095+00:00",
-          "next_retry_at": "2026-12-19T11:16:20.128095+00:00"
+          "checked_at": "2026-12-20T18:18:32.200055+00:00",
+          "next_retry_at": "2026-12-21T18:18:32.200055+00:00"
         }
       },
-      "key_status": "未核实实时在售",
+      "key_status": "暂无有效散 Key 参考价",
       "region_history_low": null
     },
     {
@@ -6630,7 +6630,7 @@
       },
       "key_offers": [],
       "key_reference_min": null,
-      "key_status": "未核实实时在售",
+      "key_status": "暂无有效散 Key 参考价",
       "tracked_low": 2.5,
       "region_history_low": null,
       "enrichment_status": {
@@ -6651,6 +6651,11 @@
           "checked_at": "2026-12-20T14:43:59.042578+00:00",
           "next_retry_at": "2026-12-21T14:43:59.042578+00:00",
           "details": "no verified CNY historical record"
+        },
+        "keys": {
+          "status": "no_quote",
+          "checked_at": "2026-12-20T18:18:32.200055+00:00",
+          "next_retry_at": "2026-12-21T18:18:32.200055+00:00"
         }
       }
     },
