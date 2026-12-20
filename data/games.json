@@ -3,7 +3,7 @@
     "updated_at_cn": "2026-12-19 20:22",
     "version": "V4 review-context discovery",
     "note": "尝鲜榜不设价格或好评率硬门槛；查看近期简中差评关键词，区别争议类型。分析是辅助证据，不代表玩家差评全部属实或无效。",
-    "last_enrichment_utc": "2026-12-20T05:28:40.714943+00:00",
+    "last_enrichment_utc": "2026-12-20T05:29:29.189371+00:00",
     "last_key_enrichment_utc": "2026-12-20T00:53:07.726963+00:00"
   },
   "counts": {
@@ -1613,8 +1613,8 @@
       "enrichment_status": {
         "history": {
           "status": "unverified",
-          "checked_at": "2026-12-18T05:45:55.116712+00:00",
-          "next_retry_at": "2026-12-19T05:45:55.116712+00:00",
+          "checked_at": "2026-12-20T05:29:29.189371+00:00",
+          "next_retry_at": "2026-12-21T05:29:29.189371+00:00",
           "details": "no verified CNY historical record"
         },
         "reviews": {
@@ -1941,8 +1941,8 @@
         },
         "history": {
           "status": "unverified",
-          "checked_at": "2026-12-18T20:43:10.250051+00:00",
-          "next_retry_at": "2026-12-19T20:43:10.250051+00:00",
+          "checked_at": "2026-12-20T05:29:29.189371+00:00",
+          "next_retry_at": "2026-12-21T05:29:29.189371+00:00",
           "details": "no verified CNY historical record"
         },
         "epic": {
@@ -3144,8 +3144,8 @@
         },
         "history": {
           "status": "unverified",
-          "checked_at": "2026-12-18T20:43:10.250051+00:00",
-          "next_retry_at": "2026-12-19T20:43:10.250051+00:00",
+          "checked_at": "2026-12-20T05:29:29.189371+00:00",
+          "next_retry_at": "2026-12-21T05:29:29.189371+00:00",
           "details": "no verified CNY historical record"
         },
         "epic": {
@@ -6020,8 +6020,8 @@
         },
         "history": {
           "status": "unverified",
-          "checked_at": "2026-12-18T05:45:55.116712+00:00",
-          "next_retry_at": "2026-12-19T05:45:55.116712+00:00",
+          "checked_at": "2026-12-20T05:29:29.189371+00:00",
+          "next_retry_at": "2026-12-21T05:29:29.189371+00:00",
           "details": "no verified CNY historical record"
         },
         "epic": {
@@ -7123,6 +7123,12 @@
           "checked_at": "2026-12-20T05:28:40.714943+00:00",
           "next_retry_at": "2026-12-21T05:28:40.714943+00:00",
           "details": "official grade unavailable"
+        },
+        "history": {
+          "status": "unverified",
+          "checked_at": "2026-12-20T05:29:29.189371+00:00",
+          "next_retry_at": "2026-12-21T05:29:29.189371+00:00",
+          "details": "no verified CNY historical record"
         }
       }
     },
