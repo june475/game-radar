@@ -3,7 +3,7 @@
     "updated_at_cn": "2026-12-19 20:22",
     "version": "V4 review-context discovery",
     "note": "尝鲜榜不设价格或好评率硬门槛；查看近期简中差评关键词，区别争议类型。分析是辅助证据，不代表玩家差评全部属实或无效。",
-    "last_enrichment_utc": "2026-12-20T05:29:29.189371+00:00",
+    "last_enrichment_utc": "2026-12-20T05:38:18.435586+00:00",
     "last_key_enrichment_utc": "2026-12-20T00:53:07.726963+00:00"
   },
   "counts": {
@@ -1167,7 +1167,7 @@
       "watchlisted": false,
       "why": "匹配你的偏好：冒险 / 角色扮演 / 策略 / 单人",
       "mobile": null,
-      "epic_status": "未核实（历史库未匹配）",
+      "epic_status": "历史库未匹配（未核实）",
       "epic_giveaway": null,
       "epic_source": "https://github.com/renshuki/efgtracker",
       "dlc_status": "未自动核实",
@@ -1209,6 +1209,12 @@
           "checked_at": "2026-12-19T17:12:28.929538+00:00",
           "next_retry_at": "2026-12-21T17:12:28.929538+00:00",
           "details": "negative reviews unavailable"
+        },
+        "epic": {
+          "status": "unverified",
+          "checked_at": "2026-12-20T05:38:18.435586+00:00",
+          "next_retry_at": "2026-12-21T05:38:18.435586+00:00",
+          "details": "incomplete third-party archive"
         }
       }
     },
@@ -2013,7 +2019,7 @@
       "watchlisted": false,
       "why": "匹配你的偏好：角色扮演 / 策略 / 单人",
       "mobile": null,
-      "epic_status": "未核实（历史库未匹配）",
+      "epic_status": "历史库未匹配（未核实）",
       "epic_giveaway": null,
       "epic_source": "https://github.com/renshuki/efgtracker",
       "dlc_status": "未自动核实",
@@ -2045,6 +2051,12 @@
           "checked_at": "2026-12-19T17:12:28.929538+00:00",
           "next_retry_at": "2026-12-21T17:12:28.929538+00:00",
           "details": "negative reviews unavailable"
+        },
+        "epic": {
+          "status": "unverified",
+          "checked_at": "2026-12-20T05:38:18.435586+00:00",
+          "next_retry_at": "2026-12-21T05:38:18.435586+00:00",
+          "details": "incomplete third-party archive"
         }
       }
     },
@@ -3347,7 +3359,7 @@
       "watchlisted": false,
       "why": "匹配你的偏好：策略 / 单人 / 类魂 / Souls-like",
       "mobile": null,
-      "epic_status": "未核实（历史库未匹配）",
+      "epic_status": "历史库未匹配（未核实）",
       "epic_giveaway": null,
       "epic_source": "https://github.com/renshuki/efgtracker",
       "dlc_status": "未自动核实",
@@ -3384,6 +3396,12 @@
           "status": "no_quote",
           "checked_at": "2026-12-19T18:20:57.100750+00:00",
           "next_retry_at": "2026-12-20T18:20:57.100750+00:00"
+        },
+        "epic": {
+          "status": "unverified",
+          "checked_at": "2026-12-20T05:38:18.435586+00:00",
+          "next_retry_at": "2026-12-21T05:38:18.435586+00:00",
+          "details": "incomplete third-party archive"
         }
       }
     },
@@ -6862,7 +6880,7 @@
       "watchlisted": false,
       "why": "跨类型发现：结合价格、玩家评价及差评样本综合考虑",
       "mobile": null,
-      "epic_status": "未核实（历史库未匹配）",
+      "epic_status": "历史库未匹配（未核实）",
       "epic_giveaway": null,
       "epic_source": "https://github.com/renshuki/efgtracker",
       "dlc_status": "未自动核实",
@@ -6887,6 +6905,12 @@
           "status": "no_quote",
           "checked_at": "2026-12-19T14:04:21.036156+00:00",
           "next_retry_at": "2026-12-20T14:04:21.036156+00:00"
+        },
+        "epic": {
+          "status": "unverified",
+          "checked_at": "2026-12-20T05:38:18.435586+00:00",
+          "next_retry_at": "2026-12-21T05:38:18.435586+00:00",
+          "details": "incomplete third-party archive"
         }
       }
     },
@@ -7009,7 +7033,7 @@
       "watchlisted": false,
       "why": "跨类型发现：结合价格、玩家评价及差评样本综合考虑",
       "mobile": null,
-      "epic_status": "未核实（历史库未匹配）",
+      "epic_status": "历史库未匹配（未核实）",
       "epic_giveaway": null,
       "epic_source": "https://github.com/renshuki/efgtracker",
       "dlc_status": "未自动核实",
@@ -7046,6 +7070,12 @@
           "checked_at": "2026-12-19T17:12:28.929538+00:00",
           "next_retry_at": "2026-12-21T17:12:28.929538+00:00",
           "details": "negative reviews unavailable"
+        },
+        "epic": {
+          "status": "unverified",
+          "checked_at": "2026-12-20T05:38:18.435586+00:00",
+          "next_retry_at": "2026-12-21T05:38:18.435586+00:00",
+          "details": "incomplete third-party archive"
         }
       }
     },
