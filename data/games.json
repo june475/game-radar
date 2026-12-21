@@ -3,7 +3,7 @@
     "updated_at_cn": "2026-12-20 20:29",
     "version": "V4 review-context discovery",
     "note": "尝鲜榜不设价格或好评率硬门槛；查看近期简中差评关键词，区别争议类型。分析是辅助证据，不代表玩家差评全部属实或无效。",
-    "last_enrichment_utc": "2026-12-20T21:50:38.703503+00:00",
+    "last_enrichment_utc": "2026-12-21T00:31:31.033315+00:00",
     "last_key_enrichment_utc": "2026-12-20T22:18:59.125213+00:00"
   },
   "counts": {
@@ -1541,8 +1541,8 @@
         },
         "reviews": {
           "status": "no_data",
-          "checked_at": "2026-12-13T09:10:40.840429+00:00",
-          "next_retry_at": "2026-12-15T09:10:40.840429+00:00",
+          "checked_at": "2026-12-21T00:31:31.033315+00:00",
+          "next_retry_at": "2026-12-23T00:31:31.033315+00:00",
           "details": "negative reviews unavailable"
         },
         "epic": {
@@ -6443,6 +6443,12 @@
           "status": "no_quote",
           "checked_at": "2026-12-20T22:18:59.125213+00:00",
           "next_retry_at": "2026-12-21T22:18:59.125213+00:00"
+        },
+        "reviews": {
+          "status": "no_data",
+          "checked_at": "2026-12-21T00:31:31.033315+00:00",
+          "next_retry_at": "2026-12-23T00:31:31.033315+00:00",
+          "details": "negative reviews unavailable"
         }
       }
     },
@@ -6770,7 +6776,15 @@
       "key_reference_min": null,
       "key_status": "未核实实时在售",
       "tracked_low": 2.5,
-      "region_history_low": null
+      "region_history_low": null,
+      "enrichment_status": {
+        "reviews": {
+          "status": "no_data",
+          "checked_at": "2026-12-21T00:31:31.033315+00:00",
+          "next_retry_at": "2026-12-23T00:31:31.033315+00:00",
+          "details": "negative reviews unavailable"
+        }
+      }
     },
     {
       "appid": 498660,
@@ -7081,7 +7095,15 @@
       "key_reference_min": null,
       "key_status": "未核实实时在售",
       "tracked_low": 2.5,
-      "region_history_low": null
+      "region_history_low": null,
+      "enrichment_status": {
+        "reviews": {
+          "status": "no_data",
+          "checked_at": "2026-12-21T00:31:31.033315+00:00",
+          "next_retry_at": "2026-12-23T00:31:31.033315+00:00",
+          "details": "negative reviews unavailable"
+        }
+      }
     },
     {
       "appid": 3028290,
@@ -7369,6 +7391,12 @@
           "status": "no_quote",
           "checked_at": "2026-12-19T14:04:21.036156+00:00",
           "next_retry_at": "2026-12-20T14:04:21.036156+00:00"
+        },
+        "reviews": {
+          "status": "no_data",
+          "checked_at": "2026-12-21T00:31:31.033315+00:00",
+          "next_retry_at": "2026-12-23T00:31:31.033315+00:00",
+          "details": "negative reviews unavailable"
         }
       },
       "key_status": "未核实实时在售",
