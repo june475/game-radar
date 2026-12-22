@@ -3,7 +3,7 @@
     "updated_at_cn": "2026-12-21 23:36",
     "version": "V4 review-context discovery",
     "note": "尝鲜榜不设价格或好评率硬门槛；查看近期简中差评关键词，区别争议类型。分析是辅助证据，不代表玩家差评全部属实或无效。",
-    "last_enrichment_utc": "2026-12-22T07:59:29.631890+00:00",
+    "last_enrichment_utc": "2026-12-22T09:36:38.834629+00:00",
     "last_key_enrichment_utc": "2026-12-21T18:52:42.615548+00:00"
   },
   "counts": {
@@ -3608,7 +3608,7 @@
       "epic_status": "历史库未匹配（未核实）",
       "epic_giveaway": null,
       "epic_source": "https://github.com/renshuki/efgtracker",
-      "dlc_status": "未自动核实",
+      "dlc_status": "Steam 商店关联 DLC 数量；不代表值得购买",
       "key_price": null,
       "key_source": null,
       "steam_historical_low": null,
@@ -3654,8 +3654,16 @@
           "checked_at": "2026-12-22T07:59:29.631890+00:00",
           "next_retry_at": "2026-12-23T07:59:29.631890+00:00",
           "details": "no verified official port record"
+        },
+        "dlc": {
+          "status": "success",
+          "checked_at": "2026-12-22T09:36:38.834629+00:00",
+          "next_retry_at": "2027-01-05T09:36:38.834629+00:00",
+          "details": "0 DLC IDs"
         }
-      }
+      },
+      "dlc_count": 0,
+      "dlc_appids": []
     },
     {
       "appid": 5452110,
@@ -3705,7 +3713,7 @@
       "epic_status": "历史库未匹配（未核实）",
       "epic_giveaway": null,
       "epic_source": "https://github.com/renshuki/efgtracker",
-      "dlc_status": "未自动核实",
+      "dlc_status": "Steam 商店关联 DLC 数量；不代表值得购买",
       "key_price": null,
       "key_source": null,
       "steam_historical_low": null,
@@ -3761,8 +3769,16 @@
           "checked_at": "2026-12-22T07:59:29.631890+00:00",
           "next_retry_at": "2026-12-23T07:59:29.631890+00:00",
           "details": "no verified official port record"
+        },
+        "dlc": {
+          "status": "success",
+          "checked_at": "2026-12-22T09:36:38.834629+00:00",
+          "next_retry_at": "2027-01-05T09:36:38.834629+00:00",
+          "details": "0 DLC IDs"
         }
-      }
+      },
+      "dlc_count": 0,
+      "dlc_appids": []
     },
     {
       "appid": 5517700,
@@ -5698,7 +5714,7 @@
       "epic_status": "历史库未匹配（未核实）",
       "epic_giveaway": null,
       "epic_source": "https://github.com/renshuki/efgtracker",
-      "dlc_status": "未自动核实",
+      "dlc_status": "Steam 商店关联 DLC 数量；不代表值得购买",
       "key_price": null,
       "key_source": null,
       "steam_historical_low": null,
@@ -5740,12 +5756,20 @@
           "checked_at": "2026-12-22T07:59:29.631890+00:00",
           "next_retry_at": "2026-12-23T07:59:29.631890+00:00",
           "details": "no verified official port record"
+        },
+        "dlc": {
+          "status": "success",
+          "checked_at": "2026-12-22T09:36:38.834629+00:00",
+          "next_retry_at": "2027-01-05T09:36:38.834629+00:00",
+          "details": "0 DLC IDs"
         }
       },
       "key_reference_min": null,
       "tracked_low": 15.0,
       "key_status": "暂无有效散 Key 参考价",
-      "region_history_low": null
+      "region_history_low": null,
+      "dlc_count": 0,
+      "dlc_appids": []
     },
     {
       "appid": 5529430,
@@ -5992,7 +6016,7 @@
       "epic_status": "历史库未匹配（未核实）",
       "epic_giveaway": null,
       "epic_source": "https://github.com/renshuki/efgtracker",
-      "dlc_status": "未自动核实",
+      "dlc_status": "Steam 商店关联 DLC 数量；不代表值得购买",
       "key_price": null,
       "key_source": null,
       "steam_historical_low": null,
@@ -6036,10 +6060,18 @@
           "checked_at": "2026-12-22T07:59:29.631890+00:00",
           "next_retry_at": "2026-12-23T07:59:29.631890+00:00",
           "details": "no verified official port record"
+        },
+        "dlc": {
+          "status": "success",
+          "checked_at": "2026-12-22T09:36:38.834629+00:00",
+          "next_retry_at": "2027-01-05T09:36:38.834629+00:00",
+          "details": "0 DLC IDs"
         }
       },
       "key_status": "未核实实时在售",
-      "region_history_low": null
+      "region_history_low": null,
+      "dlc_count": 0,
+      "dlc_appids": []
     },
     {
       "appid": 5287810,
@@ -6959,7 +6991,7 @@
       "epic_status": "历史库未匹配（未核实）",
       "epic_giveaway": null,
       "epic_source": "https://github.com/renshuki/efgtracker",
-      "dlc_status": "未自动核实",
+      "dlc_status": "Steam 商店关联 DLC 数量；不代表值得购买",
       "key_price": null,
       "key_source": null,
       "steam_historical_low": null,
@@ -7005,8 +7037,16 @@
           "checked_at": "2026-12-22T07:59:29.631890+00:00",
           "next_retry_at": "2026-12-23T07:59:29.631890+00:00",
           "details": "no verified official port record"
+        },
+        "dlc": {
+          "status": "success",
+          "checked_at": "2026-12-22T09:36:38.834629+00:00",
+          "next_retry_at": "2027-01-05T09:36:38.834629+00:00",
+          "details": "0 DLC IDs"
         }
-      }
+      },
+      "dlc_count": 0,
+      "dlc_appids": []
     },
     {
       "appid": 4230350,
