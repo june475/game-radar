@@ -1,9 +1,9 @@
 {
   "meta": {
-    "updated_at_cn": "2026-12-22 22:53",
+    "updated_at_cn": "2026-12-23 22:46",
     "rank_source": "Steam 商店热销特惠筛选（热度代理，不是实时销量榜）",
     "checked": 30,
-    "last_key_enrichment_utc": "2026-12-23T09:51:14.995797+00:00"
+    "last_key_enrichment_utc": "2026-12-23T14:46:43.473975+00:00"
   },
   "games": [
     {
@@ -227,53 +227,84 @@
       "why": "来自 Steam 热销特惠列表，不按个人喜好筛选",
       "popularity_rank": 5,
       "review": "Steam 评价未在本榜单单独核实",
-      "negative_review_analysis": null,
-      "key_reference_min": 155.0,
-      "key_status": "参考报价，不代表实时库存"
+      "negative_review_analysis": null
     },
     {
-      "appid": 3240220,
-      "name": "Grand Theft Auto V 增强版",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3240220/header_schinese.jpg?t=1781187782",
-      "url": "https://store.steampowered.com/app/3240220/?cc=cn&l=schinese",
+      "appid": 1245620,
+      "name": "艾尔登法环",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1245620/header.jpg?t=1790290043",
+      "url": "https://store.steampowered.com/app/1245620/?cc=cn&l=schinese",
       "category": "hot",
-      "price": 74.5,
+      "price": 193.7,
       "steam_subids": [
-        1148516,
-        1251933,
-        1229928
+        440408,
+        1010505,
+        1010506
       ],
       "key_offers": [
         {
-          "platform": "SteamPY",
-          "price": 60.0,
-          "status": "CDKey接口参考价｜库存、地区及版本需打开商品页确认",
-          "url": "https://steampy.com/cdkDetail?name=cn&gameId=9000909501917057966080",
-          "kind": "reference",
-          "subid": 1148516,
-          "checked_at": "2026-12-21T08:47:18.296306+00:00"
+          "platform": "SteamCiCi",
+          "price": 180.5,
+          "status": "历史挂售最低参考价｜非实时库存",
+          "last_hanging_time": null,
+          "url": "https://steamcici.com/index",
+          "kind": "historical_listing",
+          "subid": "440408",
+          "checked_at": "2026-12-22T01:20:53.411252+00:00"
         }
       ],
       "enrichment_status": {
         "keys": {
           "status": "success",
-          "checked_at": "2026-12-21T08:47:18.296306+00:00",
-          "next_retry_at": "2026-12-24T08:47:18.296306+00:00"
+          "checked_at": "2026-12-22T01:20:53.411252+00:00",
+          "next_retry_at": "2026-12-25T01:20:53.411252+00:00"
         }
       },
-      "original_price": 149.0,
-      "discount": 50,
-      "release_date": "2025 年 3 月 4 日",
+      "original_price": 298.0,
+      "discount": 35,
+      "release_date": "2022 年 2 月 24 日",
       "genres": [
         "动作",
-        "冒险",
-        "竞速"
+        "角色扮演"
       ],
       "tags": [
         "Steam 热门特惠"
       ],
       "why": "来自 Steam 热销特惠列表，不按个人喜好筛选",
       "popularity_rank": 6,
+      "review": "Steam 评价未在本榜单单独核实",
+      "negative_review_analysis": null
+    },
+    {
+      "appid": 5589670,
+      "name": "Stuck On Me",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5589670/7246f6674aac48d5b848a9df9bcf38dfc376ccac/header.jpg?t=1797528386",
+      "url": "https://store.steampowered.com/app/5589670/?cc=cn&l=schinese",
+      "category": "hot",
+      "price": 15.2,
+      "steam_subids": [
+        1926934
+      ],
+      "key_offers": [],
+      "enrichment_status": {
+        "keys": {
+          "status": "no_quote",
+          "checked_at": "2026-12-23T09:51:14.995797+00:00",
+          "next_retry_at": "2026-12-24T09:51:14.995797+00:00"
+        }
+      },
+      "original_price": 19.0,
+      "discount": 20,
+      "release_date": "2026 年 12 月 10 日",
+      "genres": [
+        "休闲",
+        "独立"
+      ],
+      "tags": [
+        "Steam 热门特惠"
+      ],
+      "why": "来自 Steam 热销特惠列表，不按个人喜好筛选",
+      "popularity_rank": 7,
       "review": "Steam 评价未在本榜单单独核实",
       "negative_review_analysis": null
     },
@@ -319,96 +350,47 @@
         "Steam 热门特惠"
       ],
       "why": "来自 Steam 热销特惠列表，不按个人喜好筛选",
-      "popularity_rank": 7,
+      "popularity_rank": 8,
       "review": "Steam 评价未在本榜单单独核实",
       "negative_review_analysis": null
     },
     {
-      "appid": 1091500,
-      "name": "赛博朋克 2077",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1091500/4e88035f3a75e69e0ef2005fc611a7fafcb227e1/header_schinese.jpg?t=1794474878",
-      "url": "https://store.steampowered.com/app/1091500/?cc=cn&l=schinese",
+      "appid": 3240220,
+      "name": "Grand Theft Auto V 增强版",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3240220/header_schinese.jpg?t=1781187782",
+      "url": "https://store.steampowered.com/app/3240220/?cc=cn&l=schinese",
       "category": "hot",
-      "price": 89.4,
+      "price": 74.5,
       "steam_subids": [
-        367653
+        1148516,
+        1251933,
+        1229928
       ],
       "key_offers": [
         {
-          "platform": "SteamCiCi",
-          "price": 127.9,
-          "status": "历史挂售最低参考价｜非实时库存",
-          "last_hanging_time": null,
-          "url": "https://steamcici.com/index",
-          "kind": "historical_listing",
-          "subid": "367653",
-          "checked_at": "2026-12-22T14:54:24.010239+00:00"
+          "platform": "SteamPY",
+          "price": 60.0,
+          "status": "CDKey接口参考价｜库存、地区及版本需打开商品页确认",
+          "url": "https://steampy.com/cdkDetail?name=cn&gameId=9000909501917057966080",
+          "kind": "reference",
+          "subid": 1148516,
+          "checked_at": "2026-12-21T08:47:18.296306+00:00"
         }
       ],
       "enrichment_status": {
         "keys": {
           "status": "success",
-          "checked_at": "2026-12-22T14:54:24.010239+00:00",
-          "next_retry_at": "2026-12-25T14:54:24.010239+00:00"
+          "checked_at": "2026-12-21T08:47:18.296306+00:00",
+          "next_retry_at": "2026-12-24T08:47:18.296306+00:00"
         }
       },
-      "original_price": 298.0,
-      "discount": 70,
-      "release_date": "2020 年 12 月 9 日",
+      "original_price": 149.0,
+      "discount": 50,
+      "release_date": "2025 年 3 月 4 日",
       "genres": [
-        "角色扮演"
-      ],
-      "tags": [
-        "Steam 热门特惠"
-      ],
-      "why": "来自 Steam 热销特惠列表，不按个人喜好筛选",
-      "popularity_rank": 8,
-      "review": "Steam 评价未在本榜单单独核实",
-      "negative_review_analysis": null,
-      "key_reference_min": 127.9,
-      "key_status": "参考报价，不代表实时库存"
-    },
-    {
-      "appid": 4435490,
-      "name": "Call of Duty®: Modern Warfare® 4",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4435490/79d905167ca63114aea0e52cf12111c3c3f5b81e/header_schinese.jpg?t=1797360964",
-      "url": "https://store.steampowered.com/app/4435490/?cc=cn&l=schinese",
-      "category": "hot",
-      "price": 208.6,
-      "steam_subids": [
-        1743482,
-        1641553,
-        1743485,
-        777136,
-        777139,
-        777142,
-        777145,
-        777148
-      ],
-      "key_offers": [
-        {
-          "platform": "SteamCiCi",
-          "price": 329.0,
-          "status": "历史挂售最低参考价｜非实时库存",
-          "last_hanging_time": null,
-          "url": "https://steamcici.com/index",
-          "kind": "historical_listing",
-          "subid": "1641553",
-          "checked_at": "2026-12-22T08:46:38.923420+00:00"
-        }
-      ],
-      "enrichment_status": {
-        "keys": {
-          "status": "success",
-          "checked_at": "2026-12-22T08:46:38.923420+00:00",
-          "next_retry_at": "2026-12-25T08:46:38.923420+00:00"
-        }
-      },
-      "original_price": 298.0,
-      "discount": 30,
-      "release_date": "2026 年 10 月 22 日",
-      "genres": [
-        "动作"
+        "动作",
+        "冒险",
+        "竞速"
       ],
       "tags": [
         "Steam 热门特惠"
@@ -471,41 +453,38 @@
       "negative_review_analysis": null
     },
     {
-      "appid": 1245620,
-      "name": "艾尔登法环",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1245620/header.jpg?t=1790290043",
-      "url": "https://store.steampowered.com/app/1245620/?cc=cn&l=schinese",
+      "appid": 1091500,
+      "name": "赛博朋克 2077",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1091500/4e88035f3a75e69e0ef2005fc611a7fafcb227e1/header_schinese.jpg?t=1794474878",
+      "url": "https://store.steampowered.com/app/1091500/?cc=cn&l=schinese",
       "category": "hot",
-      "price": 193.7,
+      "price": 89.4,
       "steam_subids": [
-        440408,
-        1010505,
-        1010506
+        367653
       ],
       "key_offers": [
         {
           "platform": "SteamCiCi",
-          "price": 180.5,
+          "price": 127.9,
           "status": "历史挂售最低参考价｜非实时库存",
           "last_hanging_time": null,
           "url": "https://steamcici.com/index",
           "kind": "historical_listing",
-          "subid": "440408",
-          "checked_at": "2026-12-22T01:20:53.411252+00:00"
+          "subid": "367653",
+          "checked_at": "2026-12-22T14:54:24.010239+00:00"
         }
       ],
       "enrichment_status": {
         "keys": {
           "status": "success",
-          "checked_at": "2026-12-22T01:20:53.411252+00:00",
-          "next_retry_at": "2026-12-25T01:20:53.411252+00:00"
+          "checked_at": "2026-12-22T14:54:24.010239+00:00",
+          "next_retry_at": "2026-12-25T14:54:24.010239+00:00"
         }
       },
       "original_price": 298.0,
-      "discount": 35,
-      "release_date": "2022 年 2 月 24 日",
+      "discount": 70,
+      "release_date": "2020 年 12 月 9 日",
       "genres": [
-        "动作",
         "角色扮演"
       ],
       "tags": [
@@ -563,41 +542,6 @@
       "negative_review_analysis": null
     },
     {
-      "appid": 5589670,
-      "name": "Stuck On Me",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5589670/7246f6674aac48d5b848a9df9bcf38dfc376ccac/header.jpg?t=1797528386",
-      "url": "https://store.steampowered.com/app/5589670/?cc=cn&l=schinese",
-      "category": "hot",
-      "price": 15.2,
-      "steam_subids": [
-        1926934
-      ],
-      "key_offers": [],
-      "enrichment_status": {
-        "keys": {
-          "status": "no_quote",
-          "checked_at": "2026-12-23T09:51:14.995797+00:00",
-          "next_retry_at": "2026-12-24T09:51:14.995797+00:00"
-        }
-      },
-      "original_price": 19.0,
-      "discount": 20,
-      "release_date": "2026 年 12 月 10 日",
-      "genres": [
-        "休闲",
-        "独立"
-      ],
-      "tags": [
-        "Steam 热门特惠"
-      ],
-      "why": "来自 Steam 热销特惠列表，不按个人喜好筛选",
-      "popularity_rank": 13,
-      "review": "Steam 评价未在本榜单单独核实",
-      "negative_review_analysis": null,
-      "key_reference_min": null,
-      "key_status": "暂无有效散 Key 参考价"
-    },
-    {
       "appid": 2483190,
       "name": "极限竞速：地平线 6",
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2483190/4b9a052f98890bffe6af6ae6b60eab8e382a49b5/header_alt_assets_7.jpg?t=1797379308",
@@ -634,6 +578,56 @@
         "竞速",
         "模拟",
         "体育"
+      ],
+      "tags": [
+        "Steam 热门特惠"
+      ],
+      "why": "来自 Steam 热销特惠列表，不按个人喜好筛选",
+      "popularity_rank": 13,
+      "review": "Steam 评价未在本榜单单独核实",
+      "negative_review_analysis": null
+    },
+    {
+      "appid": 4435490,
+      "name": "Call of Duty®: Modern Warfare® 4",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4435490/79d905167ca63114aea0e52cf12111c3c3f5b81e/header_schinese.jpg?t=1797360964",
+      "url": "https://store.steampowered.com/app/4435490/?cc=cn&l=schinese",
+      "category": "hot",
+      "price": 208.6,
+      "steam_subids": [
+        1743482,
+        1641553,
+        1743485,
+        777136,
+        777139,
+        777142,
+        777145,
+        777148
+      ],
+      "key_offers": [
+        {
+          "platform": "SteamCiCi",
+          "price": 329.0,
+          "status": "历史挂售最低参考价｜非实时库存",
+          "last_hanging_time": null,
+          "url": "https://steamcici.com/index",
+          "kind": "historical_listing",
+          "subid": "1641553",
+          "checked_at": "2026-12-22T08:46:38.923420+00:00"
+        }
+      ],
+      "enrichment_status": {
+        "keys": {
+          "status": "success",
+          "checked_at": "2026-12-22T08:46:38.923420+00:00",
+          "next_retry_at": "2026-12-25T08:46:38.923420+00:00"
+        }
+      },
+      "original_price": 298.0,
+      "discount": 30,
+      "release_date": "2026 年 10 月 22 日",
+      "genres": [
+        "动作"
       ],
       "tags": [
         "Steam 热门特惠"
@@ -699,46 +693,30 @@
       "negative_review_analysis": null
     },
     {
-      "appid": 4080220,
-      "name": "EA SPORTS FC™ 27",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4080220/ff6a3779f1ca83aae8ad3878454f6c11008ea24d/header.jpg?t=1797596813",
-      "url": "https://store.steampowered.com/app/4080220/?cc=cn&l=schinese",
+      "appid": 3764200,
+      "name": "Resident Evil Requiem",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3764200/ce5437442768e38eb575f205ab9397d0264017b0/header.jpg?t=1797984636",
+      "url": "https://store.steampowered.com/app/3764200/?cc=cn&l=schinese",
       "category": "hot",
-      "price": 99.2,
+      "price": 198.36,
       "steam_subids": [
-        1430460,
-        1614928,
-        1508824,
-        1508795,
-        1508804,
-        1508799,
-        1508797,
-        1508801
+        1324561,
+        2013274
       ],
-      "key_offers": [
-        {
-          "platform": "SteamPY",
-          "price": 180.0,
-          "status": "CDKey接口参考价｜库存、地区及版本需打开商品页确认",
-          "url": "https://steampy.com/cdkDetail?name=cn&gameId=9001092942074400481280",
-          "kind": "reference",
-          "subid": 1430460,
-          "checked_at": "2026-12-22T21:54:36.413100+00:00"
-        }
-      ],
+      "key_offers": [],
       "enrichment_status": {
         "keys": {
-          "status": "success",
-          "checked_at": "2026-12-22T21:54:36.413100+00:00",
-          "next_retry_at": "2026-12-25T21:54:36.413100+00:00"
+          "status": "no_quote",
+          "checked_at": "2026-12-23T14:46:43.473975+00:00",
+          "next_retry_at": "2026-12-24T14:46:43.473975+00:00"
         }
       },
-      "original_price": 248.0,
-      "discount": 60,
-      "release_date": "2026 年 9 月 24 日",
+      "original_price": 348.0,
+      "discount": 43,
+      "release_date": "2026 年 2 月 26 日",
       "genres": [
-        "模拟",
-        "体育"
+        "动作",
+        "冒险"
       ],
       "tags": [
         "Steam 热门特惠"
@@ -747,8 +725,8 @@
       "popularity_rank": 16,
       "review": "Steam 评价未在本榜单单独核实",
       "negative_review_analysis": null,
-      "key_reference_min": 180.0,
-      "key_status": "参考报价，不代表实时库存"
+      "key_reference_min": null,
+      "key_status": "暂无有效散 Key 参考价"
     },
     {
       "appid": 1174180,
@@ -793,9 +771,7 @@
       "why": "来自 Steam 热销特惠列表，不按个人喜好筛选",
       "popularity_rank": 17,
       "review": "Steam 评价未在本榜单单独核实",
-      "negative_review_analysis": null,
-      "key_reference_min": 67.6,
-      "key_status": "参考报价，不代表实时库存"
+      "negative_review_analysis": null
     },
     {
       "appid": 648800,
@@ -852,34 +828,6 @@
       "negative_review_analysis": null
     },
     {
-      "appid": 4356430,
-      "name": "《NBA 2K27》",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4356430/9152438fde7de9f4c20b4fd9072ba69f844dacab/header.jpg?t=1796237638",
-      "url": "https://store.steampowered.com/app/4356430/?cc=cn&l=schinese",
-      "category": "hot",
-      "price": 119.2,
-      "steam_subids": [
-        1687530,
-        1687538,
-        1894841
-      ],
-      "key_offers": [],
-      "enrichment_status": {},
-      "original_price": 298.0,
-      "discount": 60,
-      "release_date": "2026 年 9 月 3 日",
-      "genres": [
-        "体育"
-      ],
-      "tags": [
-        "Steam 热门特惠"
-      ],
-      "why": "来自 Steam 热销特惠列表，不按个人喜好筛选",
-      "popularity_rank": 19,
-      "review": "Steam 评价未在本榜单单独核实",
-      "negative_review_analysis": null
-    },
-    {
       "appid": 1551360,
       "name": "极限竞速：地平线 5",
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1551360/header.jpg?t=1788546569",
@@ -923,7 +871,7 @@
         "Steam 热门特惠"
       ],
       "why": "来自 Steam 热销特惠列表，不按个人喜好筛选",
-      "popularity_rank": 20,
+      "popularity_rank": 19,
       "review": "Steam 评价未在本榜单单独核实",
       "negative_review_analysis": null
     },
@@ -962,6 +910,34 @@
         "独立",
         "策略",
         "抢先体验"
+      ],
+      "tags": [
+        "Steam 热门特惠"
+      ],
+      "why": "来自 Steam 热销特惠列表，不按个人喜好筛选",
+      "popularity_rank": 20,
+      "review": "Steam 评价未在本榜单单独核实",
+      "negative_review_analysis": null
+    },
+    {
+      "appid": 4356430,
+      "name": "《NBA 2K27》",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4356430/9152438fde7de9f4c20b4fd9072ba69f844dacab/header.jpg?t=1796237638",
+      "url": "https://store.steampowered.com/app/4356430/?cc=cn&l=schinese",
+      "category": "hot",
+      "price": 119.2,
+      "steam_subids": [
+        1687530,
+        1687538,
+        1894841
+      ],
+      "key_offers": [],
+      "enrichment_status": {},
+      "original_price": 298.0,
+      "discount": 60,
+      "release_date": "2026 年 9 月 3 日",
+      "genres": [
+        "体育"
       ],
       "tags": [
         "Steam 热门特惠"
@@ -1014,63 +990,6 @@
       ],
       "why": "来自 Steam 热销特惠列表，不按个人喜好筛选",
       "popularity_rank": 22,
-      "review": "Steam 评价未在本榜单单独核实",
-      "negative_review_analysis": null,
-      "key_reference_min": 59.94,
-      "key_status": "参考报价，不代表实时库存"
-    },
-    {
-      "appid": 1868140,
-      "name": "潜水员戴夫 DAVE THE DIVER",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1868140/81bdb3bce15d27ca1b4554a642d91096e89be229/header.jpg?t=1791478061",
-      "url": "https://store.steampowered.com/app/1868140/?cc=cn&l=schinese",
-      "category": "hot",
-      "price": 40.0,
-      "steam_subids": [
-        672152
-      ],
-      "key_offers": [
-        {
-          "platform": "SteamPY",
-          "price": 3.0,
-          "status": "CDKey接口参考价｜库存、地区及版本需打开商品页确认",
-          "url": "https://steampy.com/cdkDetail?name=cn&gameId=598041383026036736",
-          "kind": "reference",
-          "subid": 672152,
-          "checked_at": "2026-12-22T01:20:53.411252+00:00"
-        },
-        {
-          "platform": "SteamCiCi",
-          "price": 37.79,
-          "status": "历史挂售最低参考价｜非实时库存",
-          "last_hanging_time": null,
-          "url": "https://steamcici.com/index",
-          "kind": "historical_listing",
-          "subid": "672152",
-          "checked_at": "2026-12-22T01:20:53.411252+00:00"
-        }
-      ],
-      "enrichment_status": {
-        "keys": {
-          "status": "success",
-          "checked_at": "2026-12-22T01:20:53.411252+00:00",
-          "next_retry_at": "2026-12-25T01:20:53.411252+00:00"
-        }
-      },
-      "original_price": 80.0,
-      "discount": 50,
-      "release_date": "2023 年 6 月 28 日",
-      "genres": [
-        "冒险",
-        "休闲",
-        "角色扮演",
-        "模拟"
-      ],
-      "tags": [
-        "Steam 热门特惠"
-      ],
-      "why": "来自 Steam 热销特惠列表，不按个人喜好筛选",
-      "popularity_rank": 23,
       "review": "Steam 评价未在本榜单单独核实",
       "negative_review_analysis": null
     },
@@ -1127,9 +1046,102 @@
         "Steam 热门特惠"
       ],
       "why": "来自 Steam 热销特惠列表，不按个人喜好筛选",
+      "popularity_rank": 23,
+      "review": "Steam 评价未在本榜单单独核实",
+      "negative_review_analysis": null
+    },
+    {
+      "appid": 3932890,
+      "name": "Escape from Tarkov",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3932890/4e3ee96a0776b20386d03290a7ad524d34d32d0e/header.jpg?t=1797599382",
+      "url": "https://store.steampowered.com/app/3932890/?cc=cn&l=schinese",
+      "category": "hot",
+      "price": 149.99,
+      "steam_subids": [
+        1381724
+      ],
+      "key_offers": [
+        {
+          "platform": "SteamCiCi",
+          "price": 140.0,
+          "status": "历史挂售最低参考价｜非实时库存",
+          "last_hanging_time": null,
+          "url": "https://steamcici.com/index",
+          "kind": "historical_listing",
+          "subid": "1381724",
+          "checked_at": "2026-12-22T01:20:53.411252+00:00"
+        }
+      ],
+      "enrichment_status": {
+        "keys": {
+          "status": "success",
+          "checked_at": "2026-12-22T01:20:53.411252+00:00",
+          "next_retry_at": "2026-12-25T01:20:53.411252+00:00"
+        }
+      },
+      "original_price": 199.99,
+      "discount": 25,
+      "release_date": "2025 年 11 月 15 日",
+      "genres": [
+        "动作",
+        "大型多人在线",
+        "角色扮演",
+        "模拟"
+      ],
+      "tags": [
+        "Steam 热门特惠"
+      ],
+      "why": "来自 Steam 热销特惠列表，不按个人喜好筛选",
       "popularity_rank": 24,
       "review": "Steam 评价未在本榜单单独核实",
       "negative_review_analysis": null
+    },
+    {
+      "appid": 381210,
+      "name": "黎明杀机",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/381210/header.jpg?t=1797955144",
+      "url": "https://store.steampowered.com/app/381210/?cc=cn&l=schinese",
+      "category": "hot",
+      "price": 37.5,
+      "steam_subids": [
+        71374,
+        198307,
+        1100714
+      ],
+      "key_offers": [
+        {
+          "platform": "SteamCiCi",
+          "price": 35.01,
+          "status": "历史挂售最低参考价｜非实时库存",
+          "last_hanging_time": null,
+          "url": "https://steamcici.com/index",
+          "kind": "historical_listing",
+          "subid": "71374",
+          "checked_at": "2026-12-23T14:46:43.473975+00:00"
+        }
+      ],
+      "enrichment_status": {
+        "keys": {
+          "status": "success",
+          "checked_at": "2026-12-23T14:46:43.473975+00:00",
+          "next_retry_at": "2026-12-26T14:46:43.473975+00:00"
+        }
+      },
+      "original_price": 93.75,
+      "discount": 60,
+      "release_date": "2016 年 6 月 14 日",
+      "genres": [
+        "动作"
+      ],
+      "tags": [
+        "Steam 热门特惠"
+      ],
+      "why": "来自 Steam 热销特惠列表，不按个人喜好筛选",
+      "popularity_rank": 25,
+      "review": "Steam 评价未在本榜单单独核实",
+      "negative_review_analysis": null,
+      "key_reference_min": 35.01,
+      "key_status": "参考报价，不代表实时库存"
     },
     {
       "appid": 322330,
@@ -1176,7 +1188,62 @@
         "Steam 热门特惠"
       ],
       "why": "来自 Steam 热销特惠列表，不按个人喜好筛选",
-      "popularity_rank": 25,
+      "popularity_rank": 26,
+      "review": "Steam 评价未在本榜单单独核实",
+      "negative_review_analysis": null
+    },
+    {
+      "appid": 1868140,
+      "name": "潜水员戴夫 DAVE THE DIVER",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1868140/81bdb3bce15d27ca1b4554a642d91096e89be229/header.jpg?t=1791478061",
+      "url": "https://store.steampowered.com/app/1868140/?cc=cn&l=schinese",
+      "category": "hot",
+      "price": 40.0,
+      "steam_subids": [
+        672152
+      ],
+      "key_offers": [
+        {
+          "platform": "SteamPY",
+          "price": 3.0,
+          "status": "CDKey接口参考价｜库存、地区及版本需打开商品页确认",
+          "url": "https://steampy.com/cdkDetail?name=cn&gameId=598041383026036736",
+          "kind": "reference",
+          "subid": 672152,
+          "checked_at": "2026-12-22T01:20:53.411252+00:00"
+        },
+        {
+          "platform": "SteamCiCi",
+          "price": 37.79,
+          "status": "历史挂售最低参考价｜非实时库存",
+          "last_hanging_time": null,
+          "url": "https://steamcici.com/index",
+          "kind": "historical_listing",
+          "subid": "672152",
+          "checked_at": "2026-12-22T01:20:53.411252+00:00"
+        }
+      ],
+      "enrichment_status": {
+        "keys": {
+          "status": "success",
+          "checked_at": "2026-12-22T01:20:53.411252+00:00",
+          "next_retry_at": "2026-12-25T01:20:53.411252+00:00"
+        }
+      },
+      "original_price": 80.0,
+      "discount": 50,
+      "release_date": "2023 年 6 月 28 日",
+      "genres": [
+        "冒险",
+        "休闲",
+        "角色扮演",
+        "模拟"
+      ],
+      "tags": [
+        "Steam 热门特惠"
+      ],
+      "why": "来自 Steam 热销特惠列表，不按个人喜好筛选",
+      "popularity_rank": 27,
       "review": "Steam 评价未在本榜单单独核实",
       "negative_review_analysis": null
     },
@@ -1222,53 +1289,7 @@
         "Steam 热门特惠"
       ],
       "why": "来自 Steam 热销特惠列表，不按个人喜好筛选",
-      "popularity_rank": 26,
-      "review": "Steam 评价未在本榜单单独核实",
-      "negative_review_analysis": null
-    },
-    {
-      "appid": 3932890,
-      "name": "Escape from Tarkov",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3932890/4e3ee96a0776b20386d03290a7ad524d34d32d0e/header.jpg?t=1797599382",
-      "url": "https://store.steampowered.com/app/3932890/?cc=cn&l=schinese",
-      "category": "hot",
-      "price": 149.99,
-      "steam_subids": [
-        1381724
-      ],
-      "key_offers": [
-        {
-          "platform": "SteamCiCi",
-          "price": 140.0,
-          "status": "历史挂售最低参考价｜非实时库存",
-          "last_hanging_time": null,
-          "url": "https://steamcici.com/index",
-          "kind": "historical_listing",
-          "subid": "1381724",
-          "checked_at": "2026-12-22T01:20:53.411252+00:00"
-        }
-      ],
-      "enrichment_status": {
-        "keys": {
-          "status": "success",
-          "checked_at": "2026-12-22T01:20:53.411252+00:00",
-          "next_retry_at": "2026-12-25T01:20:53.411252+00:00"
-        }
-      },
-      "original_price": 199.99,
-      "discount": 25,
-      "release_date": "2025 年 11 月 15 日",
-      "genres": [
-        "动作",
-        "大型多人在线",
-        "角色扮演",
-        "模拟"
-      ],
-      "tags": [
-        "Steam 热门特惠"
-      ],
-      "why": "来自 Steam 热销特惠列表，不按个人喜好筛选",
-      "popularity_rank": 27,
+      "popularity_rank": 28,
       "review": "Steam 评价未在本榜单单独核实",
       "negative_review_analysis": null
     },
@@ -1314,92 +1335,51 @@
         "Steam 热门特惠"
       ],
       "why": "来自 Steam 热销特惠列表，不按个人喜好筛选",
-      "popularity_rank": 28,
-      "review": "Steam 评价未在本榜单单独核实",
-      "negative_review_analysis": null
-    },
-    {
-      "appid": 281990,
-      "name": "Stellaris",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/281990/header.jpg?t=1797529649",
-      "url": "https://store.steampowered.com/app/281990/?cc=cn&l=schinese",
-      "category": "hot",
-      "price": 19.8,
-      "steam_subids": [
-        38760,
-        1583399
-      ],
-      "key_offers": [
-        {
-          "platform": "SteamCiCi",
-          "price": 40.0,
-          "status": "历史挂售最低参考价｜非实时库存",
-          "last_hanging_time": null,
-          "url": "https://steamcici.com/index",
-          "kind": "historical_listing",
-          "subid": "38760",
-          "checked_at": "2026-12-22T08:46:38.923420+00:00"
-        }
-      ],
-      "enrichment_status": {
-        "keys": {
-          "status": "success",
-          "checked_at": "2026-12-22T08:46:38.923420+00:00",
-          "next_retry_at": "2026-12-25T08:46:38.923420+00:00"
-        }
-      },
-      "original_price": 198.0,
-      "discount": 90,
-      "release_date": "2016 年 5 月 9 日",
-      "genres": [
-        "模拟",
-        "策略"
-      ],
-      "tags": [
-        "Steam 热门特惠"
-      ],
-      "why": "来自 Steam 热销特惠列表，不按个人喜好筛选",
       "popularity_rank": 29,
       "review": "Steam 评价未在本榜单单独核实",
       "negative_review_analysis": null
     },
     {
-      "appid": 477160,
-      "name": "人类一败涂地 / Human Fall Flat",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/477160/72ebb13093999896293a91a0ad3f9ce2501f1818/header_alt_assets_27_schinese.jpg?t=1796319927",
-      "url": "https://store.steampowered.com/app/477160/?cc=cn&l=schinese",
+      "appid": 4080220,
+      "name": "EA SPORTS FC™ 27",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4080220/ff6a3779f1ca83aae8ad3878454f6c11008ea24d/header.jpg?t=1797596813",
+      "url": "https://store.steampowered.com/app/4080220/?cc=cn&l=schinese",
       "category": "hot",
-      "price": 17.4,
+      "price": 99.2,
       "steam_subids": [
-        106330
+        1430460,
+        1614928,
+        1508824,
+        1508795,
+        1508804,
+        1508799,
+        1508797,
+        1508801
       ],
       "key_offers": [
         {
-          "platform": "SteamCiCi",
-          "price": 14.0,
-          "status": "历史挂售最低参考价｜非实时库存",
-          "last_hanging_time": null,
-          "url": "https://steamcici.com/index",
-          "kind": "historical_listing",
-          "subid": "106330",
-          "checked_at": "2026-12-22T14:54:24.010239+00:00"
+          "platform": "SteamPY",
+          "price": 180.0,
+          "status": "CDKey接口参考价｜库存、地区及版本需打开商品页确认",
+          "url": "https://steampy.com/cdkDetail?name=cn&gameId=9001092942074400481280",
+          "kind": "reference",
+          "subid": 1430460,
+          "checked_at": "2026-12-22T21:54:36.413100+00:00"
         }
       ],
       "enrichment_status": {
         "keys": {
           "status": "success",
-          "checked_at": "2026-12-22T14:54:24.010239+00:00",
-          "next_retry_at": "2026-12-25T14:54:24.010239+00:00"
+          "checked_at": "2026-12-22T21:54:36.413100+00:00",
+          "next_retry_at": "2026-12-25T21:54:36.413100+00:00"
         }
       },
-      "original_price": 58.0,
-      "discount": 70,
-      "release_date": "2016 年 7 月 22 日",
+      "original_price": 248.0,
+      "discount": 60,
+      "release_date": "2026 年 9 月 24 日",
       "genres": [
-        "冒险",
-        "休闲",
-        "独立",
-        "模拟"
+        "模拟",
+        "体育"
       ],
       "tags": [
         "Steam 热门特惠"
@@ -1407,9 +1387,7 @@
       "why": "来自 Steam 热销特惠列表，不按个人喜好筛选",
       "popularity_rank": 30,
       "review": "Steam 评价未在本榜单单独核实",
-      "negative_review_analysis": null,
-      "key_reference_min": 14.0,
-      "key_status": "参考报价，不代表实时库存"
+      "negative_review_analysis": null
     }
   ]
 }
