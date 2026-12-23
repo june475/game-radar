@@ -1,10 +1,8 @@
 {
   "meta": {
-    "updated_at_cn": "2026-12-22 22:13",
+    "updated_at_cn": "2026-12-23 21:58",
     "version": "V4 review-context discovery",
-    "note": "尝鲜榜不设价格或好评率硬门槛；查看近期简中差评关键词，区别争议类型。分析是辅助证据，不代表玩家差评全部属实或无效。",
-    "last_enrichment_utc": "2026-12-23T10:29:27.922770+00:00",
-    "last_key_enrichment_utc": "2026-12-23T09:51:14.995797+00:00"
+    "note": "尝鲜榜不设价格或好评率硬门槛；查看近期简中差评关键词，区别争议类型。分析是辅助证据，不代表玩家差评全部属实或无效。"
   },
   "counts": {
     "deal": 30,
@@ -75,7 +73,7 @@
           "url": "https://steampy.com/cdkDetail?name=cn&gameId=9000962837489659215872",
           "kind": "reference",
           "subid": 1131297,
-          "checked_at": "2026-12-22T16:40:55.624797+00:00"
+          "checked_at": "2026-12-23T13:57:24.994539+00:00"
         }
       ],
       "dlc_count": 1,
@@ -125,7 +123,7 @@
           "next_retry_at": "2026-12-25T16:40:55.624797+00:00"
         }
       },
-      "key_status": "参考报价，不代表实时库存",
+      "key_status": "未核实实时在售",
       "key_reference_min": 13.12,
       "tracked_low": 31.5,
       "region_history_low": null
@@ -613,7 +611,7 @@
           "url": "https://steampy.com/cdkDetail?name=cn&gameId=267445761086590976",
           "kind": "reference",
           "subid": 356877,
-          "checked_at": "2026-12-23T02:14:17.279298+00:00"
+          "checked_at": "2026-12-23T13:57:34.357038+00:00"
         }
       ],
       "enrichment_status": {
@@ -641,7 +639,7 @@
           "details": "no verified CNY historical record"
         }
       },
-      "key_status": "参考报价，不代表实时库存",
+      "key_status": "未核实实时在售",
       "key_reference_min": 8.0,
       "tracked_low": 2.5,
       "region_history_low": null
@@ -706,7 +704,7 @@
           "url": "https://steampy.com/cdkDetail?name=cn&gameId=827493343251402752",
           "kind": "reference",
           "subid": 982596,
-          "checked_at": "2026-12-22T16:40:55.624797+00:00"
+          "checked_at": "2026-12-23T13:57:36.341360+00:00"
         },
         {
           "platform": "SteamCiCi",
@@ -716,11 +714,11 @@
           "url": "https://steamcici.com/index",
           "kind": "historical_listing",
           "subid": "982596",
-          "checked_at": "2026-12-22T16:40:55.624797+00:00"
+          "checked_at": "2026-12-23T13:57:37.314245+00:00"
         }
       ],
       "key_reference_min": 3.7,
-      "key_status": "参考报价，不代表实时库存",
+      "key_status": "未核实实时在售",
       "tracked_low": 9.72,
       "region_history_low": null,
       "enrichment_status": {
@@ -833,7 +831,7 @@
           "url": "https://steampy.com/cdkDetail?name=cn&gameId=9001009263693971316736",
           "kind": "reference",
           "subid": 1386440,
-          "checked_at": "2026-12-22T14:11:48.729646+00:00"
+          "checked_at": "2026-12-23T13:57:38.232153+00:00"
         },
         {
           "platform": "SteamCiCi",
@@ -843,7 +841,7 @@
           "url": "https://steamcici.com/index",
           "kind": "historical_listing",
           "subid": "1386440",
-          "checked_at": "2026-12-22T14:11:49.791504+00:00"
+          "checked_at": "2026-12-23T13:57:39.152934+00:00"
         }
       ],
       "enrichment_status": {
@@ -958,7 +956,7 @@
           "url": "https://steampy.com/cdkDetail?name=cn&gameId=693826538860187648",
           "kind": "reference",
           "subid": 621304,
-          "checked_at": "2026-12-23T02:14:17.279298+00:00"
+          "checked_at": "2026-12-23T13:57:40.105857+00:00"
         }
       ],
       "dlc_count": 1,
@@ -1009,7 +1007,7 @@
         }
       },
       "key_reference_min": 9.89,
-      "key_status": "参考报价，不代表实时库存",
+      "key_status": "未核实实时在售",
       "tracked_low": 34.99,
       "region_history_low": null
     },
@@ -1074,7 +1072,7 @@
           "url": "https://steampy.com/cdkDetail?name=cn&gameId=839230757950984192",
           "kind": "reference",
           "subid": 1114635,
-          "checked_at": "2026-12-22T14:11:52.814347+00:00"
+          "checked_at": "2026-12-23T13:57:41.854519+00:00"
         }
       ],
       "dlc_count": 1,
@@ -1189,7 +1187,7 @@
           "url": "https://steampy.com/cdkDetail?name=cn&gameId=276565410386546688",
           "kind": "reference",
           "subid": 89892,
-          "checked_at": "2026-12-22T16:40:55.624797+00:00"
+          "checked_at": "2026-12-23T13:57:43.438898+00:00"
         }
       ],
       "dlc_count": 1,
@@ -1239,7 +1237,7 @@
           "next_retry_at": "2026-12-25T16:40:55.624797+00:00"
         }
       },
-      "key_status": "参考报价，不代表实时库存",
+      "key_status": "未核实实时在售",
       "key_reference_min": 39.0,
       "tracked_low": 44.0,
       "region_history_low": null
@@ -1307,7 +1305,7 @@
           "url": "https://steamcici.com/index",
           "kind": "historical_listing",
           "subid": "1309674",
-          "checked_at": "2026-12-22T14:11:57.750448+00:00"
+          "checked_at": "2026-12-23T13:57:46.079352+00:00"
         }
       ],
       "dlc_count": 1,
@@ -1422,7 +1420,7 @@
           "url": "https://steampy.com/cdkDetail?name=cn&gameId=9000927002213954961409",
           "kind": "reference",
           "subid": 661914,
-          "checked_at": "2026-12-22T14:11:58.889630+00:00"
+          "checked_at": "2026-12-23T13:57:46.962839+00:00"
         }
       ],
       "enrichment_status": {
@@ -1579,7 +1577,7 @@
           "next_retry_at": "2026-12-24T09:51:14.995797+00:00"
         }
       },
-      "key_status": "暂无有效散 Key 参考价",
+      "key_status": "未核实实时在售",
       "key_reference_min": null,
       "tracked_low": 8.8,
       "region_history_low": null
@@ -1847,7 +1845,7 @@
       "steam_deck": null,
       "key_offers": [],
       "key_reference_min": null,
-      "key_status": "暂无有效散 Key 参考价",
+      "key_status": "未核实实时在售",
       "tracked_low": 2.5,
       "region_history_low": null,
       "enrichment_status": {
@@ -1936,7 +1934,7 @@
           "url": "https://steampy.com/cdkDetail?name=cn&gameId=267262806590492672",
           "kind": "reference",
           "subid": 30674,
-          "checked_at": "2026-12-22T16:40:55.624797+00:00"
+          "checked_at": "2026-12-23T13:57:55.398209+00:00"
         },
         {
           "platform": "SteamCiCi",
@@ -1946,10 +1944,10 @@
           "url": "https://steamcici.com/index",
           "kind": "historical_listing",
           "subid": "30674",
-          "checked_at": "2026-12-22T16:40:55.624797+00:00"
+          "checked_at": "2026-12-23T13:57:56.342179+00:00"
         }
       ],
-      "key_status": "参考报价，不代表实时库存",
+      "key_status": "未核实实时在售",
       "key_reference_min": 1.99,
       "tracked_low": 13.25,
       "region_history_low": null,
@@ -2165,7 +2163,7 @@
           "url": "https://steampy.com/cdkDetail?name=cn&gameId=328253133400576000",
           "kind": "reference",
           "subid": 397406,
-          "checked_at": "2026-12-22T14:12:12.523365+00:00"
+          "checked_at": "2026-12-23T13:57:58.787331+00:00"
         }
       ],
       "dlc_count": 0,
@@ -2382,7 +2380,7 @@
           "url": "https://steampy.com/cdkDetail?name=cn&gameId=434996625748791296",
           "kind": "reference",
           "subid": 484328,
-          "checked_at": "2026-12-22T16:40:55.624797+00:00"
+          "checked_at": "2026-12-23T13:58:02.054899+00:00"
         }
       ],
       "dlc_count": 1,
@@ -2432,7 +2430,7 @@
           "details": "1 DLC IDs"
         }
       },
-      "key_status": "参考报价，不代表实时库存",
+      "key_status": "未核实实时在售",
       "key_reference_min": 58.0,
       "tracked_low": 19.14,
       "region_history_low": null
@@ -2498,7 +2496,7 @@
           "url": "https://steamcici.com/index",
           "kind": "historical_listing",
           "subid": "186685",
-          "checked_at": "2026-12-22T21:54:36.413100+00:00"
+          "checked_at": "2026-12-23T13:58:04.617622+00:00"
         }
       ],
       "dlc_count": 0,
@@ -2546,7 +2544,7 @@
           "next_retry_at": "2026-12-25T21:54:36.413100+00:00"
         }
       },
-      "key_status": "参考报价，不代表实时库存",
+      "key_status": "未核实实时在售",
       "key_reference_min": 1.0,
       "tracked_low": 19.99,
       "region_history_low": null
@@ -2712,7 +2710,7 @@
           "url": "https://steampy.com/cdkDetail?name=cn&gameId=686076231254282240",
           "kind": "reference",
           "subid": 744774,
-          "checked_at": "2026-12-22T14:12:23.286501+00:00"
+          "checked_at": "2026-12-23T13:58:07.079748+00:00"
         },
         {
           "platform": "SteamCiCi",
@@ -2722,7 +2720,7 @@
           "url": "https://steamcici.com/index",
           "kind": "historical_listing",
           "subid": "744774",
-          "checked_at": "2026-12-22T14:12:24.258034+00:00"
+          "checked_at": "2026-12-23T13:58:08.000888+00:00"
         }
       ],
       "dlc_count": 1,
@@ -2945,7 +2943,7 @@
           "url": "https://steamcici.com/index",
           "kind": "historical_listing",
           "subid": "593768",
-          "checked_at": "2026-12-22T21:54:36.413100+00:00"
+          "checked_at": "2026-12-23T13:58:11.387205+00:00"
         }
       ],
       "dlc_count": 1,
@@ -2995,7 +2993,7 @@
           "next_retry_at": "2026-12-25T21:54:36.413100+00:00"
         }
       },
-      "key_status": "参考报价，不代表实时库存",
+      "key_status": "未核实实时在售",
       "key_reference_min": 21.15,
       "tracked_low": 22.75,
       "region_history_low": null
@@ -3059,7 +3057,7 @@
           "url": "https://steampy.com/cdkDetail?name=cn&gameId=9000944551447860436992",
           "kind": "reference",
           "subid": 715907,
-          "checked_at": "2026-12-22T14:12:29.302810+00:00"
+          "checked_at": "2026-12-23T13:58:12.311751+00:00"
         }
       ],
       "dlc_count": 2,
@@ -3354,8 +3352,7 @@
       },
       "key_status": "参考报价，不代表实时库存",
       "key_reference_min": 20.0,
-      "tracked_low": 33.75,
-      "region_history_low": null
+      "tracked_low": 33.75
     },
     {
       "appid": 5173820,
@@ -3792,6 +3789,62 @@
       "dlc_appids": []
     },
     {
+      "appid": 5645610,
+      "name": "经典魔塔合集",
+      "name_en": null,
+      "steam_subids": [
+        1945208
+      ],
+      "release_date": "2026 年 12 月 22 日",
+      "coming_soon": false,
+      "price": 5.94,
+      "original_price": 9.9,
+      "discount": 40,
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5645610/5dadc43fb9443db285fcce2fe1827324806dac64/header.jpg?t=1797943250",
+      "url": "https://store.steampowered.com/app/5645610/?cc=cn&l=schinese",
+      "review": "Steam 评价数据暂不可用",
+      "review_pct": null,
+      "review_count": 0,
+      "review_scope": "不可用",
+      "recommend_score": 7.0,
+      "taste_score": 7.6,
+      "quality_score": 0.0,
+      "price_score": 6.7,
+      "genres": [
+        "冒险",
+        "角色扮演",
+        "策略"
+      ],
+      "tags": [
+        "站内新低",
+        "-40%",
+        "冒险",
+        "角色扮演",
+        "策略"
+      ],
+      "preference_tags": [],
+      "flags": [
+        "new"
+      ],
+      "category": "new",
+      "discovery_score": null,
+      "watchlisted": false,
+      "why": "匹配你的偏好：冒险 / 角色扮演 / 策略 / 单人",
+      "mobile": null,
+      "epic_status": "未核实（历史库未匹配）",
+      "epic_giveaway": null,
+      "epic_source": "https://github.com/renshuki/efgtracker",
+      "dlc_status": "未自动核实",
+      "key_price": null,
+      "key_source": null,
+      "steam_historical_low": null,
+      "steam_historical_low_source": null,
+      "steam_deck": null,
+      "key_offers": [],
+      "key_reference_min": null,
+      "tracked_low": 5.94
+    },
+    {
       "appid": 5517700,
       "name": "Micro Reinos",
       "name_en": null,
@@ -3976,6 +4029,65 @@
       "region_history_low": null,
       "dlc_count": 0,
       "dlc_appids": []
+    },
+    {
+      "appid": 5638130,
+      "name": "The Last Four Days",
+      "name_en": null,
+      "steam_subids": [
+        1942754
+      ],
+      "release_date": "2026 年 12 月 22 日",
+      "coming_soon": false,
+      "price": 7.8,
+      "original_price": 13.0,
+      "discount": 40,
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5638130/d80341d7e33dad62b2bbd65ace2a21961580e92f/header.jpg?t=1797928637",
+      "url": "https://store.steampowered.com/app/5638130/?cc=cn&l=schinese",
+      "review": "Steam 评价数据暂不可用",
+      "review_pct": null,
+      "review_count": 0,
+      "review_scope": "不可用",
+      "recommend_score": 7.0,
+      "taste_score": 7.6,
+      "quality_score": 0.0,
+      "price_score": 6.7,
+      "genres": [
+        "动作",
+        "冒险",
+        "独立",
+        "角色扮演",
+        "策略",
+        "抢先体验"
+      ],
+      "tags": [
+        "站内新低",
+        "-40%",
+        "动作",
+        "冒险",
+        "独立"
+      ],
+      "preference_tags": [],
+      "flags": [
+        "new"
+      ],
+      "category": "new",
+      "discovery_score": null,
+      "watchlisted": false,
+      "why": "匹配你的偏好：冒险 / 角色扮演 / 策略 / 单人",
+      "mobile": null,
+      "epic_status": "未核实（历史库未匹配）",
+      "epic_giveaway": null,
+      "epic_source": "https://github.com/renshuki/efgtracker",
+      "dlc_status": "未自动核实",
+      "key_price": null,
+      "key_source": null,
+      "steam_historical_low": null,
+      "steam_historical_low_source": null,
+      "steam_deck": null,
+      "key_offers": [],
+      "key_reference_min": null,
+      "tracked_low": 7.8
     },
     {
       "appid": 2818110,
@@ -6309,217 +6421,6 @@
       "dlc_appids": []
     },
     {
-      "appid": 770470,
-      "name": "Modern Life",
-      "name_en": null,
-      "steam_subids": [
-        229854
-      ],
-      "release_date": "2026 年 12 月 9 日",
-      "coming_soon": false,
-      "price": 17.1,
-      "original_price": 19.0,
-      "discount": 10,
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/770470/720047ab2e17586352c66e6f6f6b501ad9a5516e/header.jpg?t=1796837451",
-      "url": "https://store.steampowered.com/app/770470/?cc=cn&l=schinese",
-      "review": "Steam 评价数据暂不可用",
-      "review_pct": null,
-      "review_count": 0,
-      "review_scope": "不可用",
-      "recommend_score": 6.8,
-      "taste_score": 7.6,
-      "quality_score": 0.0,
-      "price_score": 5.7,
-      "genres": [
-        "冒险",
-        "角色扮演",
-        "模拟",
-        "策略"
-      ],
-      "tags": [
-        "站内新低",
-        "-10%",
-        "冒险",
-        "角色扮演",
-        "模拟"
-      ],
-      "preference_tags": [],
-      "flags": [
-        "new"
-      ],
-      "category": "new",
-      "discovery_score": null,
-      "watchlisted": false,
-      "why": "匹配你的偏好：冒险 / 角色扮演 / 策略 / 单人",
-      "mobile": null,
-      "epic_status": "历史库未匹配（未核实）",
-      "epic_giveaway": null,
-      "epic_source": "https://github.com/renshuki/efgtracker",
-      "dlc_status": "Steam 商店关联 DLC 数量；不代表值得购买",
-      "key_price": null,
-      "key_source": null,
-      "steam_historical_low": null,
-      "steam_historical_low_source": null,
-      "steam_deck": null,
-      "key_offers": [],
-      "key_reference_min": null,
-      "tracked_low": 17.1,
-      "enrichment_status": {
-        "reviews": {
-          "status": "no_data",
-          "checked_at": "2026-12-22T10:30:41.561762+00:00",
-          "next_retry_at": "2026-12-24T10:30:41.561762+00:00",
-          "details": "negative reviews unavailable"
-        },
-        "deck": {
-          "status": "unverified",
-          "checked_at": "2026-12-21T06:00:17.564883+00:00",
-          "next_retry_at": "2026-12-22T06:00:17.564883+00:00",
-          "details": "official grade unavailable"
-        },
-        "history": {
-          "status": "unverified",
-          "checked_at": "2026-12-23T06:24:13.432746+00:00",
-          "next_retry_at": "2026-12-24T06:24:13.432746+00:00",
-          "details": "no verified CNY historical record"
-        },
-        "epic": {
-          "status": "unverified",
-          "checked_at": "2026-12-10T14:50:59.952039+00:00",
-          "next_retry_at": "2026-12-11T14:50:59.952039+00:00",
-          "details": "incomplete third-party archive"
-        },
-        "mobile": {
-          "status": "unverified",
-          "checked_at": "2026-12-10T15:59:45.394158+00:00",
-          "next_retry_at": "2026-12-11T15:59:45.394158+00:00",
-          "details": "no verified official port record"
-        },
-        "dlc": {
-          "status": "success",
-          "checked_at": "2026-12-10T17:20:43.645051+00:00",
-          "next_retry_at": "2026-12-24T17:20:43.645051+00:00",
-          "details": "0 DLC IDs"
-        },
-        "keys": {
-          "status": "no_quote",
-          "checked_at": "2026-12-23T09:51:14.995797+00:00",
-          "next_retry_at": "2026-12-24T09:51:14.995797+00:00"
-        }
-      },
-      "dlc_count": 0,
-      "dlc_appids": [],
-      "key_status": "暂无有效散 Key 参考价",
-      "region_history_low": null
-    },
-    {
-      "appid": 5013290,
-      "name": "挂机之王：组队刷宝",
-      "name_en": null,
-      "steam_subids": [
-        1738733
-      ],
-      "release_date": "2026 年 11 月 15 日",
-      "coming_soon": false,
-      "price": 17.6,
-      "original_price": 22.0,
-      "discount": 20,
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5013290/2ff65e576ce3d2036910f3bd44fab1b8d3a7edcc/header.jpg?t=1794801478",
-      "url": "https://store.steampowered.com/app/5013290/?cc=cn&l=schinese",
-      "review": "Steam 评价数据暂不可用",
-      "review_pct": null,
-      "review_count": 0,
-      "review_scope": "不可用",
-      "recommend_score": 6.8,
-      "taste_score": 7.6,
-      "quality_score": 0.0,
-      "price_score": 5.7,
-      "genres": [
-        "冒险",
-        "休闲",
-        "独立",
-        "角色扮演",
-        "策略"
-      ],
-      "tags": [
-        "站内新低",
-        "-20%",
-        "冒险",
-        "休闲",
-        "独立"
-      ],
-      "preference_tags": [],
-      "flags": [
-        "new"
-      ],
-      "category": "new",
-      "discovery_score": null,
-      "watchlisted": false,
-      "why": "匹配你的偏好：冒险 / 角色扮演 / 策略 / 单人",
-      "mobile": null,
-      "epic_status": "历史库未匹配（未核实）",
-      "epic_giveaway": null,
-      "epic_source": "https://github.com/renshuki/efgtracker",
-      "dlc_status": "Steam 商店关联 DLC 数量；不代表值得购买",
-      "key_price": null,
-      "key_source": null,
-      "steam_historical_low": null,
-      "steam_historical_low_source": null,
-      "steam_deck": null,
-      "key_offers": [],
-      "key_reference_min": null,
-      "key_status": "暂无有效散 Key 参考价",
-      "tracked_low": 17.6,
-      "region_history_low": null,
-      "enrichment_status": {
-        "reviews": {
-          "status": "no_data",
-          "checked_at": "2026-11-18T19:22:00.040422+00:00",
-          "next_retry_at": "2026-11-20T19:22:00.040422+00:00",
-          "details": "negative reviews unavailable"
-        },
-        "deck": {
-          "status": "unverified",
-          "checked_at": "2026-11-16T15:33:32.978284+00:00",
-          "next_retry_at": "2026-11-17T15:33:32.978284+00:00",
-          "details": "official grade unavailable"
-        },
-        "history": {
-          "status": "unverified",
-          "checked_at": "2026-11-16T17:40:03.301187+00:00",
-          "next_retry_at": "2026-11-17T17:40:03.301187+00:00",
-          "details": "no verified CNY historical record"
-        },
-        "keys": {
-          "status": "no_quote",
-          "checked_at": "2026-12-21T08:47:18.296306+00:00",
-          "next_retry_at": "2026-12-22T08:47:18.296306+00:00"
-        },
-        "epic": {
-          "status": "unverified",
-          "checked_at": "2026-12-19T05:43:05.174599+00:00",
-          "next_retry_at": "2026-12-20T05:43:05.174599+00:00",
-          "details": "incomplete third-party archive"
-        },
-        "mobile": {
-          "status": "unverified",
-          "checked_at": "2026-12-19T07:00:30.632767+00:00",
-          "next_retry_at": "2026-12-20T07:00:30.632767+00:00",
-          "details": "no verified official port record"
-        },
-        "dlc": {
-          "status": "success",
-          "checked_at": "2026-12-19T08:41:37.072588+00:00",
-          "next_retry_at": "2027-01-02T08:41:37.072588+00:00",
-          "details": "1 DLC IDs"
-        }
-      },
-      "dlc_count": 1,
-      "dlc_appids": [
-        5013320
-      ]
-    },
-    {
       "appid": 1371980,
       "name": "《恶意不息》",
       "name_en": null,
@@ -6651,19 +6552,19 @@
       "tracked_low": 97.3
     },
     {
-      "appid": 2207070,
-      "name": "Social Credit Simulator",
+      "appid": 815830,
+      "name": "Space Escape!",
       "name_en": null,
       "steam_subids": [
-        790395
+        249684
       ],
-      "release_date": "2022 年 11 月 23 日",
+      "release_date": "2018 年 3 月 26 日",
       "coming_soon": false,
       "price": 2.5,
       "original_price": 25.0,
       "discount": 90,
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2207070/b6ef3c6f3444ffbb7cbc430436a4728810f84a46/header.jpg?t=1797182009",
-      "url": "https://store.steampowered.com/app/2207070/?cc=cn&l=schinese",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/815830/header.jpg?t=1527434219",
+      "url": "https://store.steampowered.com/app/815830/?cc=cn&l=schinese",
       "review": "Steam 评价数据暂不可用",
       "review_pct": null,
       "review_count": 0,
@@ -6673,263 +6574,10 @@
       "quality_score": 0.0,
       "price_score": 7.5,
       "genres": [
-        "休闲",
-        "模拟"
-      ],
-      "tags": [
-        "-90%",
-        "休闲",
-        "模拟"
-      ],
-      "preference_tags": [],
-      "flags": [
-        "explore"
-      ],
-      "category": "explore",
-      "discovery_score": 5.97,
-      "watchlisted": false,
-      "why": "跨类型发现：结合价格、玩家评价及差评样本综合考虑",
-      "mobile": null,
-      "epic_status": "未核实（历史库未匹配）",
-      "epic_giveaway": null,
-      "epic_source": "https://github.com/renshuki/efgtracker",
-      "dlc_status": "未自动核实",
-      "key_price": null,
-      "key_source": null,
-      "steam_historical_low": null,
-      "steam_historical_low_source": null,
-      "steam_deck": null,
-      "negative_review_analysis": {
-        "sample_size": 0,
-        "categories": [],
-        "main_issue": null,
-        "confidence": "限流或预算不足",
-        "note": "未获取新差评"
-      },
-      "key_offers": [
-        {
-          "platform": "SteamPY",
-          "price": 0.56,
-          "status": "CDKey接口参考价｜库存、地区及版本需打开商品页确认",
-          "url": "https://steampy.com/cdkDetail?name=cn&gameId=9000956419501225615360",
-          "kind": "reference",
-          "subid": 790395,
-          "checked_at": "2026-12-22T16:40:55.624797+00:00"
-        }
-      ],
-      "key_reference_min": 0.56,
-      "tracked_low": 2.5,
-      "key_status": "参考报价，不代表实时库存",
-      "enrichment_status": {
-        "keys": {
-          "status": "success",
-          "checked_at": "2026-12-22T16:40:55.624797+00:00",
-          "next_retry_at": "2026-12-25T16:40:55.624797+00:00"
-        }
-      }
-    },
-    {
-      "appid": 1779990,
-      "name": "My Furry Detective 🐾",
-      "name_en": null,
-      "steam_subids": [
-        638958
-      ],
-      "release_date": "2021 年 12 月 3 日",
-      "coming_soon": false,
-      "price": 2.5,
-      "original_price": 25.0,
-      "discount": 90,
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1779990/header.jpg?t=1727009641",
-      "url": "https://store.steampowered.com/app/1779990/?cc=cn&l=schinese",
-      "review": "Steam 评价数据暂不可用",
-      "review_pct": null,
-      "review_count": 0,
-      "review_scope": "不可用",
-      "recommend_score": 5.0,
-      "taste_score": 2.8,
-      "quality_score": 0.0,
-      "price_score": 7.5,
-      "genres": [
-        "冒险",
-        "休闲",
-        "独立"
-      ],
-      "tags": [
-        "-90%",
-        "冒险",
-        "休闲",
-        "独立"
-      ],
-      "preference_tags": [],
-      "flags": [
-        "explore"
-      ],
-      "category": "explore",
-      "discovery_score": 5.97,
-      "watchlisted": false,
-      "why": "跨类型发现：结合价格、玩家评价及差评样本综合考虑",
-      "mobile": null,
-      "epic_status": "未核实（历史库未匹配）",
-      "epic_giveaway": null,
-      "epic_source": "https://github.com/renshuki/efgtracker",
-      "dlc_status": "未自动核实",
-      "key_price": null,
-      "key_source": null,
-      "steam_historical_low": null,
-      "steam_historical_low_source": null,
-      "steam_deck": null,
-      "negative_review_analysis": {
-        "sample_size": 0,
-        "categories": [],
-        "main_issue": null,
-        "confidence": "限流或预算不足",
-        "note": "未获取新差评"
-      },
-      "key_offers": [],
-      "key_reference_min": null,
-      "tracked_low": 2.5,
-      "key_status": "暂无有效散 Key 参考价",
-      "enrichment_status": {
-        "keys": {
-          "status": "no_quote",
-          "checked_at": "2026-12-22T21:54:36.413100+00:00",
-          "next_retry_at": "2026-12-23T21:54:36.413100+00:00"
-        },
-        "reviews": {
-          "status": "no_data",
-          "checked_at": "2026-12-23T10:29:27.922770+00:00",
-          "next_retry_at": "2026-12-25T10:29:27.922770+00:00",
-          "details": "negative reviews unavailable"
-        }
-      }
-    },
-    {
-      "appid": 625940,
-      "name": "Tomato Jones 2",
-      "name_en": null,
-      "steam_subids": [
-        169000
-      ],
-      "release_date": "2017 年 5 月 12 日",
-      "coming_soon": false,
-      "price": 2.5,
-      "original_price": 25.0,
-      "discount": 90,
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/625940/header.jpg?t=1727007266",
-      "url": "https://store.steampowered.com/app/625940/?cc=cn&l=schinese",
-      "review": "Steam 评价数据暂不可用",
-      "review_pct": null,
-      "review_count": 0,
-      "review_scope": "不可用",
-      "recommend_score": 5.0,
-      "taste_score": 2.8,
-      "quality_score": 0.0,
-      "price_score": 7.5,
-      "genres": [
         "动作",
-        "冒险",
         "休闲",
         "独立",
         "模拟"
-      ],
-      "tags": [
-        "-90%",
-        "动作",
-        "冒险",
-        "休闲"
-      ],
-      "preference_tags": [],
-      "flags": [
-        "explore"
-      ],
-      "category": "explore",
-      "discovery_score": 5.97,
-      "watchlisted": false,
-      "why": "跨类型发现：结合价格、玩家评价及差评样本综合考虑",
-      "mobile": null,
-      "epic_status": "未核实（历史库未匹配）",
-      "epic_giveaway": null,
-      "epic_source": "https://github.com/renshuki/efgtracker",
-      "dlc_status": "未自动核实",
-      "key_price": null,
-      "key_source": null,
-      "steam_historical_low": null,
-      "steam_historical_low_source": null,
-      "steam_deck": null,
-      "negative_review_analysis": {
-        "sample_size": 0,
-        "categories": [],
-        "main_issue": null,
-        "confidence": "限流或预算不足",
-        "note": "未获取新差评"
-      },
-      "key_offers": [
-        {
-          "platform": "SteamPY",
-          "price": 1.0,
-          "status": "CDKey接口参考价｜库存、地区及版本需打开商品页确认",
-          "url": "https://steampy.com/cdkDetail?name=cn&gameId=267394061281792000",
-          "kind": "reference",
-          "subid": 169000,
-          "checked_at": "2026-12-22T21:54:36.413100+00:00"
-        }
-      ],
-      "key_reference_min": 1.0,
-      "tracked_low": 2.5,
-      "enrichment_status": {
-        "history": {
-          "status": "unverified",
-          "checked_at": "2026-12-22T21:37:52.695658+00:00",
-          "next_retry_at": "2026-12-23T21:37:52.695658+00:00",
-          "details": "no verified CNY historical record"
-        },
-        "keys": {
-          "status": "success",
-          "checked_at": "2026-12-22T21:54:36.413100+00:00",
-          "next_retry_at": "2026-12-25T21:54:36.413100+00:00"
-        },
-        "reviews": {
-          "status": "no_data",
-          "checked_at": "2026-12-23T01:29:10.226803+00:00",
-          "next_retry_at": "2026-12-25T01:29:10.226803+00:00",
-          "details": "negative reviews unavailable"
-        },
-        "deck": {
-          "status": "unverified",
-          "checked_at": "2026-12-23T06:23:09.892986+00:00",
-          "next_retry_at": "2026-12-24T06:23:09.892986+00:00",
-          "details": "official grade unavailable"
-        }
-      },
-      "key_status": "参考报价，不代表实时库存"
-    },
-    {
-      "appid": 2439120,
-      "name": "DROPSOL",
-      "name_en": null,
-      "steam_subids": [
-        877724
-      ],
-      "release_date": "2023 年 6 月 10 日",
-      "coming_soon": false,
-      "price": 2.5,
-      "original_price": 25.0,
-      "discount": 90,
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2439120/e535f66e365bad8dc95b275b68b8d4691ab379cf/header.jpg?t=1781995100",
-      "url": "https://store.steampowered.com/app/2439120/?cc=cn&l=schinese",
-      "review": "Steam 评价数据暂不可用",
-      "review_pct": null,
-      "review_count": 0,
-      "review_scope": "不可用",
-      "recommend_score": 4.6,
-      "taste_score": 1.8,
-      "quality_score": 0.0,
-      "price_score": 7.5,
-      "genres": [
-        "动作",
-        "休闲",
-        "独立"
       ],
       "tags": [
         "-90%",
@@ -6967,343 +6615,19 @@
       "tracked_low": 2.5
     },
     {
-      "appid": 509220,
-      "name": "Save Jesus",
+      "appid": 608380,
+      "name": "SFERA",
       "name_en": null,
       "steam_subids": [
-        117838
+        161538
       ],
-      "release_date": "2016 年 8 月 4 日",
+      "release_date": "2025 年 6 月 30 日",
       "coming_soon": false,
       "price": 2.5,
       "original_price": 25.0,
       "discount": 90,
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/509220/header.jpg?t=1754224821",
-      "url": "https://store.steampowered.com/app/509220/?cc=cn&l=schinese",
-      "review": "Steam 评价数据暂不可用",
-      "review_pct": null,
-      "review_count": 0,
-      "review_scope": "不可用",
-      "recommend_score": 4.6,
-      "taste_score": 1.8,
-      "quality_score": 0.0,
-      "price_score": 7.5,
-      "genres": [
-        "休闲",
-        "独立"
-      ],
-      "tags": [
-        "-90%",
-        "休闲",
-        "独立"
-      ],
-      "preference_tags": [],
-      "flags": [
-        "explore"
-      ],
-      "category": "explore",
-      "discovery_score": 5.97,
-      "watchlisted": false,
-      "why": "跨类型发现：结合价格、玩家评价及差评样本综合考虑",
-      "mobile": null,
-      "epic_status": "未核实（历史库未匹配）",
-      "epic_giveaway": null,
-      "epic_source": "https://github.com/renshuki/efgtracker",
-      "dlc_status": "未自动核实",
-      "key_price": null,
-      "key_source": null,
-      "steam_historical_low": null,
-      "steam_historical_low_source": null,
-      "steam_deck": null,
-      "negative_review_analysis": {
-        "sample_size": 0,
-        "categories": [],
-        "main_issue": null,
-        "confidence": "限流或预算不足",
-        "note": "未获取新差评"
-      },
-      "key_offers": [],
-      "key_reference_min": null,
-      "tracked_low": 2.5,
-      "enrichment_status": {
-        "deck": {
-          "status": "unverified",
-          "checked_at": "2026-12-22T14:28:28.798359+00:00",
-          "next_retry_at": "2026-12-23T14:28:28.798359+00:00",
-          "details": "official grade unavailable"
-        },
-        "history": {
-          "status": "unverified",
-          "checked_at": "2026-12-22T16:03:04.084234+00:00",
-          "next_retry_at": "2026-12-23T16:03:04.084234+00:00",
-          "details": "no verified CNY historical record"
-        },
-        "reviews": {
-          "status": "no_data",
-          "checked_at": "2026-12-22T19:28:34.585732+00:00",
-          "next_retry_at": "2026-12-24T19:28:34.585732+00:00",
-          "details": "negative reviews unavailable"
-        }
-      }
-    },
-    {
-      "appid": 553610,
-      "name": "ArsonVille",
-      "name_en": null,
-      "steam_subids": [
-        137662
-      ],
-      "release_date": "2016 年 11 月 24 日",
-      "coming_soon": false,
-      "price": 2.5,
-      "original_price": 25.0,
-      "discount": 90,
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/553610/header.jpg?t=1784050665",
-      "url": "https://store.steampowered.com/app/553610/?cc=cn&l=schinese",
-      "review": "Steam 评价数据暂不可用",
-      "review_pct": null,
-      "review_count": 0,
-      "review_scope": "不可用",
-      "recommend_score": 5.6,
-      "taste_score": 4.1,
-      "quality_score": 0.0,
-      "price_score": 7.5,
-      "genres": [
-        "休闲",
-        "独立",
-        "模拟",
-        "策略"
-      ],
-      "tags": [
-        "-90%",
-        "休闲",
-        "独立",
-        "模拟"
-      ],
-      "preference_tags": [],
-      "flags": [
-        "explore"
-      ],
-      "category": "explore",
-      "discovery_score": 5.97,
-      "watchlisted": false,
-      "why": "跨类型发现：结合价格、玩家评价及差评样本综合考虑",
-      "mobile": null,
-      "epic_status": "未核实（历史库未匹配）",
-      "epic_giveaway": null,
-      "epic_source": "https://github.com/renshuki/efgtracker",
-      "dlc_status": "未自动核实",
-      "key_price": null,
-      "key_source": null,
-      "steam_historical_low": null,
-      "steam_historical_low_source": null,
-      "steam_deck": null,
-      "negative_review_analysis": {
-        "sample_size": 0,
-        "categories": [],
-        "main_issue": null,
-        "confidence": "限流或预算不足",
-        "note": "未获取新差评"
-      },
-      "key_offers": [],
-      "key_reference_min": null,
-      "tracked_low": 2.5,
-      "enrichment_status": {
-        "history": {
-          "status": "unverified",
-          "checked_at": "2026-12-22T16:03:04.084234+00:00",
-          "next_retry_at": "2026-12-23T16:03:04.084234+00:00",
-          "details": "no verified CNY historical record"
-        },
-        "reviews": {
-          "status": "no_data",
-          "checked_at": "2026-12-22T19:28:34.585732+00:00",
-          "next_retry_at": "2026-12-24T19:28:34.585732+00:00",
-          "details": "negative reviews unavailable"
-        },
-        "deck": {
-          "status": "unverified",
-          "checked_at": "2026-12-22T23:26:08.319879+00:00",
-          "next_retry_at": "2026-12-23T23:26:08.319879+00:00",
-          "details": "official grade unavailable"
-        }
-      }
-    },
-    {
-      "appid": 498660,
-      "name": "Mind Spheres",
-      "name_en": null,
-      "steam_subids": [
-        114054
-      ],
-      "release_date": "2016 年 7 月 8 日",
-      "coming_soon": false,
-      "price": 2.5,
-      "original_price": 25.0,
-      "discount": 90,
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/498660/header.jpg?t=1637951892",
-      "url": "https://store.steampowered.com/app/498660/?cc=cn&l=schinese",
-      "review": "Steam 评价数据暂不可用",
-      "review_pct": null,
-      "review_count": 0,
-      "review_scope": "不可用",
-      "recommend_score": 4.6,
-      "taste_score": 1.8,
-      "quality_score": 0.0,
-      "price_score": 7.5,
-      "genres": [
-        "休闲",
-        "独立",
-        "体育"
-      ],
-      "tags": [
-        "-90%",
-        "休闲",
-        "独立",
-        "体育"
-      ],
-      "preference_tags": [],
-      "flags": [
-        "explore"
-      ],
-      "category": "explore",
-      "discovery_score": 5.97,
-      "watchlisted": false,
-      "why": "跨类型发现：结合价格、玩家评价及差评样本综合考虑",
-      "mobile": null,
-      "epic_status": "未核实（历史库未匹配）",
-      "epic_giveaway": null,
-      "epic_source": "https://github.com/renshuki/efgtracker",
-      "dlc_status": "未自动核实",
-      "key_price": null,
-      "key_source": null,
-      "steam_historical_low": null,
-      "steam_historical_low_source": null,
-      "steam_deck": null,
-      "negative_review_analysis": {
-        "sample_size": 0,
-        "categories": [],
-        "main_issue": null,
-        "confidence": "限流或预算不足",
-        "note": "未获取新差评"
-      },
-      "key_offers": [],
-      "key_reference_min": null,
-      "tracked_low": 2.5,
-      "enrichment_status": {
-        "deck": {
-          "status": "unverified",
-          "checked_at": "2026-12-22T14:28:28.798359+00:00",
-          "next_retry_at": "2026-12-23T14:28:28.798359+00:00",
-          "details": "official grade unavailable"
-        },
-        "history": {
-          "status": "unverified",
-          "checked_at": "2026-12-22T16:03:04.084234+00:00",
-          "next_retry_at": "2026-12-23T16:03:04.084234+00:00",
-          "details": "no verified CNY historical record"
-        },
-        "reviews": {
-          "status": "no_data",
-          "checked_at": "2026-12-22T19:28:34.585732+00:00",
-          "next_retry_at": "2026-12-24T19:28:34.585732+00:00",
-          "details": "negative reviews unavailable"
-        }
-      }
-    },
-    {
-      "appid": 485610,
-      "name": "足球在线：球3D",
-      "name_en": null,
-      "steam_subids": [
-        475059,
-        475523
-      ],
-      "release_date": "2017 年 3 月 31 日",
-      "coming_soon": false,
-      "price": 2.5,
-      "original_price": 5.0,
-      "discount": 50,
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/485610/473d58529c6aac75b18f6a6c3b91886ef939087d/header_schinese.jpg?t=1797071146",
-      "url": "https://store.steampowered.com/app/485610/?cc=cn&l=schinese",
-      "review": "Steam 评价数据暂不可用",
-      "review_pct": null,
-      "review_count": 0,
-      "review_scope": "不可用",
-      "recommend_score": 3.7,
-      "taste_score": 0.0,
-      "quality_score": 0.0,
-      "price_score": 7.0,
-      "genres": [
-        "体育"
-      ],
-      "tags": [
-        "-50%",
-        "体育"
-      ],
-      "preference_tags": [],
-      "flags": [
-        "explore"
-      ],
-      "category": "explore",
-      "discovery_score": 5.97,
-      "watchlisted": false,
-      "why": "跨类型发现：结合价格、玩家评价及差评样本综合考虑",
-      "mobile": null,
-      "epic_status": "未核实（历史库未匹配）",
-      "epic_giveaway": null,
-      "epic_source": "https://github.com/renshuki/efgtracker",
-      "dlc_status": "未自动核实",
-      "key_price": null,
-      "key_source": null,
-      "steam_historical_low": null,
-      "steam_historical_low_source": null,
-      "steam_deck": null,
-      "negative_review_analysis": {
-        "sample_size": 0,
-        "categories": [],
-        "main_issue": null,
-        "confidence": "限流或预算不足",
-        "note": "未获取新差评"
-      },
-      "key_offers": [],
-      "key_reference_min": null,
-      "tracked_low": 2.5,
-      "enrichment_status": {
-        "deck": {
-          "status": "unverified",
-          "checked_at": "2026-12-22T14:28:28.798359+00:00",
-          "next_retry_at": "2026-12-23T14:28:28.798359+00:00",
-          "details": "official grade unavailable"
-        },
-        "history": {
-          "status": "unverified",
-          "checked_at": "2026-12-22T16:03:04.084234+00:00",
-          "next_retry_at": "2026-12-23T16:03:04.084234+00:00",
-          "details": "no verified CNY historical record"
-        },
-        "reviews": {
-          "status": "no_data",
-          "checked_at": "2026-12-22T19:28:34.585732+00:00",
-          "next_retry_at": "2026-12-24T19:28:34.585732+00:00",
-          "details": "negative reviews unavailable"
-        }
-      }
-    },
-    {
-      "appid": 586430,
-      "name": "Spheroids",
-      "name_en": null,
-      "steam_subids": [
-        151533
-      ],
-      "release_date": "2017 年 2 月 13 日",
-      "coming_soon": false,
-      "price": 2.5,
-      "original_price": 25.0,
-      "discount": 90,
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/586430/header.jpg?t=1768119072",
-      "url": "https://store.steampowered.com/app/586430/?cc=cn&l=schinese",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/608380/header.jpg?t=1791119353",
+      "url": "https://store.steampowered.com/app/608380/?cc=cn&l=schinese",
       "review": "Steam 评价数据暂不可用",
       "review_pct": null,
       "review_count": 0,
@@ -7350,58 +6674,38 @@
       },
       "key_offers": [],
       "key_reference_min": null,
-      "tracked_low": 2.5,
-      "enrichment_status": {
-        "history": {
-          "status": "unverified",
-          "checked_at": "2026-12-22T16:03:04.084234+00:00",
-          "next_retry_at": "2026-12-23T16:03:04.084234+00:00",
-          "details": "no verified CNY historical record"
-        },
-        "reviews": {
-          "status": "no_data",
-          "checked_at": "2026-12-22T19:28:34.585732+00:00",
-          "next_retry_at": "2026-12-24T19:28:34.585732+00:00",
-          "details": "negative reviews unavailable"
-        },
-        "deck": {
-          "status": "unverified",
-          "checked_at": "2026-12-22T23:26:08.319879+00:00",
-          "next_retry_at": "2026-12-23T23:26:08.319879+00:00",
-          "details": "official grade unavailable"
-        }
-      }
+      "tracked_low": 2.5
     },
     {
-      "appid": 615080,
-      "name": "Runaway Train",
+      "appid": 1493400,
+      "name": "Jack's Labyrinth",
       "name_en": null,
       "steam_subids": [
-        164857
+        526445
       ],
-      "release_date": "2017 年 7 月 14 日",
+      "release_date": "2020 年 12 月 21 日",
       "coming_soon": false,
       "price": 2.5,
       "original_price": 25.0,
       "discount": 90,
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/615080/header.jpg?t=1791281863",
-      "url": "https://store.steampowered.com/app/615080/?cc=cn&l=schinese",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1493400/header.jpg?t=1762255179",
+      "url": "https://store.steampowered.com/app/1493400/?cc=cn&l=schinese",
       "review": "Steam 评价数据暂不可用",
       "review_pct": null,
       "review_count": 0,
       "review_scope": "不可用",
-      "recommend_score": 4.6,
-      "taste_score": 1.8,
+      "recommend_score": 5.0,
+      "taste_score": 2.8,
       "quality_score": 0.0,
       "price_score": 7.5,
       "genres": [
-        "休闲",
-        "独立"
+        "冒险",
+        "休闲"
       ],
       "tags": [
         "-90%",
-        "休闲",
-        "独立"
+        "冒险",
+        "休闲"
       ],
       "preference_tags": [],
       "flags": [
@@ -7428,78 +6732,42 @@
         "confidence": "限流或预算不足",
         "note": "未获取新差评"
       },
-      "key_offers": [
-        {
-          "platform": "SteamPY",
-          "price": 3.49,
-          "status": "CDKey接口参考价｜库存、地区及版本需打开商品页确认",
-          "url": "https://steampy.com/cdkDetail?name=cn&gameId=267517313513689088",
-          "kind": "reference",
-          "subid": 164857,
-          "checked_at": "2026-12-23T02:14:17.279298+00:00"
-        }
-      ],
-      "key_reference_min": 3.49,
-      "tracked_low": 2.5,
-      "enrichment_status": {
-        "history": {
-          "status": "unverified",
-          "checked_at": "2026-12-22T21:37:52.695658+00:00",
-          "next_retry_at": "2026-12-23T21:37:52.695658+00:00",
-          "details": "no verified CNY historical record"
-        },
-        "deck": {
-          "status": "unverified",
-          "checked_at": "2026-12-22T23:26:08.319879+00:00",
-          "next_retry_at": "2026-12-23T23:26:08.319879+00:00",
-          "details": "official grade unavailable"
-        },
-        "reviews": {
-          "status": "no_data",
-          "checked_at": "2026-12-23T01:29:10.226803+00:00",
-          "next_retry_at": "2026-12-25T01:29:10.226803+00:00",
-          "details": "negative reviews unavailable"
-        },
-        "keys": {
-          "status": "success",
-          "checked_at": "2026-12-23T02:14:17.279298+00:00",
-          "next_retry_at": "2026-12-26T02:14:17.279298+00:00"
-        }
-      },
-      "key_status": "参考报价，不代表实时库存"
+      "key_offers": [],
+      "key_reference_min": null,
+      "tracked_low": 2.5
     },
     {
-      "appid": 3764120,
-      "name": "你的牛子",
+      "appid": 1977050,
+      "name": "My Furry Maid 🐾",
       "name_en": null,
       "steam_subids": [
-        1324531
+        713820
       ],
-      "release_date": "2025 年 9 月 19 日",
+      "release_date": "2022 年 11 月 19 日",
       "coming_soon": false,
       "price": 2.5,
-      "original_price": 5.0,
-      "discount": 50,
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3764120/58e82d8a6dd67c9bf9afcef7f94442123c1ff999/header.jpg?t=1758369167",
-      "url": "https://store.steampowered.com/app/3764120/?cc=cn&l=schinese",
+      "original_price": 25.0,
+      "discount": 90,
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1977050/header.jpg?t=1792153960",
+      "url": "https://store.steampowered.com/app/1977050/?cc=cn&l=schinese",
       "review": "Steam 评价数据暂不可用",
       "review_pct": null,
       "review_count": 0,
       "review_scope": "不可用",
-      "recommend_score": 5.6,
-      "taste_score": 4.3,
+      "recommend_score": 5.0,
+      "taste_score": 2.8,
       "quality_score": 0.0,
-      "price_score": 7.0,
+      "price_score": 7.5,
       "genres": [
-        "独立",
-        "角色扮演",
-        "模拟"
+        "冒险",
+        "休闲",
+        "独立"
       ],
       "tags": [
-        "-50%",
-        "独立",
-        "角色扮演",
-        "模拟"
+        "-90%",
+        "冒险",
+        "休闲",
+        "独立"
       ],
       "preference_tags": [],
       "flags": [
@@ -7615,6 +6883,207 @@
       "tracked_low": 2.5
     },
     {
+      "appid": 3764120,
+      "name": "你的牛子",
+      "name_en": null,
+      "steam_subids": [
+        1324531
+      ],
+      "release_date": "2025 年 9 月 19 日",
+      "coming_soon": false,
+      "price": 2.5,
+      "original_price": 5.0,
+      "discount": 50,
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3764120/58e82d8a6dd67c9bf9afcef7f94442123c1ff999/header.jpg?t=1758369167",
+      "url": "https://store.steampowered.com/app/3764120/?cc=cn&l=schinese",
+      "review": "Steam 评价数据暂不可用",
+      "review_pct": null,
+      "review_count": 0,
+      "review_scope": "不可用",
+      "recommend_score": 5.6,
+      "taste_score": 4.3,
+      "quality_score": 0.0,
+      "price_score": 7.0,
+      "genres": [
+        "独立",
+        "角色扮演",
+        "模拟"
+      ],
+      "tags": [
+        "-50%",
+        "独立",
+        "角色扮演",
+        "模拟"
+      ],
+      "preference_tags": [],
+      "flags": [
+        "explore"
+      ],
+      "category": "explore",
+      "discovery_score": 5.97,
+      "watchlisted": false,
+      "why": "跨类型发现：结合价格、玩家评价及差评样本综合考虑",
+      "mobile": null,
+      "epic_status": "未核实（历史库未匹配）",
+      "epic_giveaway": null,
+      "epic_source": "https://github.com/renshuki/efgtracker",
+      "dlc_status": "未自动核实",
+      "key_price": null,
+      "key_source": null,
+      "steam_historical_low": null,
+      "steam_historical_low_source": null,
+      "steam_deck": null,
+      "negative_review_analysis": {
+        "sample_size": 0,
+        "categories": [],
+        "main_issue": null,
+        "confidence": "限流或预算不足",
+        "note": "未获取新差评"
+      },
+      "key_offers": [],
+      "key_reference_min": null,
+      "tracked_low": 2.5
+    },
+    {
+      "appid": 900270,
+      "name": "Reventure",
+      "name_en": null,
+      "steam_subids": [
+        288522
+      ],
+      "release_date": "2019 年 6 月 4 日",
+      "coming_soon": false,
+      "price": 2.5,
+      "original_price": 5.0,
+      "discount": 50,
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/900270/header.jpg?t=1726659631",
+      "url": "https://store.steampowered.com/app/900270/?cc=cn&l=schinese",
+      "review": "Steam 评价数据暂不可用",
+      "review_pct": null,
+      "review_count": 0,
+      "review_scope": "不可用",
+      "recommend_score": 4.9,
+      "taste_score": 2.8,
+      "quality_score": 0.0,
+      "price_score": 7.0,
+      "genres": [
+        "冒险",
+        "独立"
+      ],
+      "tags": [
+        "-50%",
+        "冒险",
+        "独立"
+      ],
+      "preference_tags": [],
+      "flags": [
+        "explore"
+      ],
+      "category": "explore",
+      "discovery_score": 5.97,
+      "watchlisted": false,
+      "why": "跨类型发现：结合价格、玩家评价及差评样本综合考虑",
+      "mobile": null,
+      "epic_status": "未核实（历史库未匹配）",
+      "epic_giveaway": null,
+      "epic_source": "https://github.com/renshuki/efgtracker",
+      "dlc_status": "未自动核实",
+      "key_price": null,
+      "key_source": null,
+      "steam_historical_low": null,
+      "steam_historical_low_source": null,
+      "steam_deck": null,
+      "negative_review_analysis": {
+        "sample_size": 0,
+        "categories": [],
+        "main_issue": null,
+        "confidence": "限流或预算不足",
+        "note": "未获取新差评"
+      },
+      "key_offers": [],
+      "key_reference_min": null,
+      "tracked_low": 2.5
+    },
+    {
+      "appid": 485610,
+      "name": "足球在线：球3D",
+      "name_en": null,
+      "steam_subids": [
+        475059,
+        475523
+      ],
+      "release_date": "2017 年 3 月 31 日",
+      "coming_soon": false,
+      "price": 2.5,
+      "original_price": 5.0,
+      "discount": 50,
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/485610/473d58529c6aac75b18f6a6c3b91886ef939087d/header_schinese.jpg?t=1797071146",
+      "url": "https://store.steampowered.com/app/485610/?cc=cn&l=schinese",
+      "review": "Steam 评价数据暂不可用",
+      "review_pct": null,
+      "review_count": 0,
+      "review_scope": "不可用",
+      "recommend_score": 3.7,
+      "taste_score": 0.0,
+      "quality_score": 0.0,
+      "price_score": 7.0,
+      "genres": [
+        "体育"
+      ],
+      "tags": [
+        "-50%",
+        "体育"
+      ],
+      "preference_tags": [],
+      "flags": [
+        "explore"
+      ],
+      "category": "explore",
+      "discovery_score": 5.97,
+      "watchlisted": false,
+      "why": "跨类型发现：结合价格、玩家评价及差评样本综合考虑",
+      "mobile": null,
+      "epic_status": "未核实（历史库未匹配）",
+      "epic_giveaway": null,
+      "epic_source": "https://github.com/renshuki/efgtracker",
+      "dlc_status": "未自动核实",
+      "key_price": null,
+      "key_source": null,
+      "steam_historical_low": null,
+      "steam_historical_low_source": null,
+      "steam_deck": null,
+      "negative_review_analysis": {
+        "sample_size": 0,
+        "categories": [],
+        "main_issue": null,
+        "confidence": "限流或预算不足",
+        "note": "未获取新差评"
+      },
+      "key_offers": [],
+      "enrichment_status": {
+        "deck": {
+          "status": "unverified",
+          "checked_at": "2026-12-22T14:28:28.798359+00:00",
+          "next_retry_at": "2026-12-23T14:28:28.798359+00:00",
+          "details": "official grade unavailable"
+        },
+        "history": {
+          "status": "unverified",
+          "checked_at": "2026-12-22T16:03:04.084234+00:00",
+          "next_retry_at": "2026-12-23T16:03:04.084234+00:00",
+          "details": "no verified CNY historical record"
+        },
+        "reviews": {
+          "status": "no_data",
+          "checked_at": "2026-12-22T19:28:34.585732+00:00",
+          "next_retry_at": "2026-12-24T19:28:34.585732+00:00",
+          "details": "negative reviews unavailable"
+        }
+      },
+      "key_reference_min": null,
+      "tracked_low": 2.5
+    },
+    {
       "appid": 1990790,
       "name": "AstraX",
       "name_en": null,
@@ -7673,8 +7142,6 @@
         "note": "未获取新差评"
       },
       "key_offers": [],
-      "key_reference_min": null,
-      "tracked_low": 2.5,
       "enrichment_status": {
         "reviews": {
           "status": "no_data",
@@ -7682,7 +7149,257 @@
           "next_retry_at": "2026-12-25T10:29:27.922770+00:00",
           "details": "negative reviews unavailable"
         }
-      }
+      },
+      "key_reference_min": null,
+      "tracked_low": 2.5
+    },
+    {
+      "appid": 3015350,
+      "name": "Echoes of Dread",
+      "name_en": null,
+      "steam_subids": [
+        1072445
+      ],
+      "release_date": "2024 年 11 月 15 日",
+      "coming_soon": false,
+      "price": 2.5,
+      "original_price": 25.0,
+      "discount": 90,
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3015350/0e7b900f120e73f5bbe0a81af3a66a631a13e546/header.jpg?t=1793992247",
+      "url": "https://store.steampowered.com/app/3015350/?cc=cn&l=schinese",
+      "review": "Steam 评价数据暂不可用",
+      "review_pct": null,
+      "review_count": 0,
+      "review_scope": "不可用",
+      "recommend_score": 5.0,
+      "taste_score": 2.8,
+      "quality_score": 0.0,
+      "price_score": 7.5,
+      "genres": [
+        "动作",
+        "冒险",
+        "独立"
+      ],
+      "tags": [
+        "-90%",
+        "动作",
+        "冒险",
+        "独立"
+      ],
+      "preference_tags": [],
+      "flags": [
+        "explore"
+      ],
+      "category": "explore",
+      "discovery_score": 5.97,
+      "watchlisted": false,
+      "why": "跨类型发现：结合价格、玩家评价及差评样本综合考虑",
+      "mobile": null,
+      "epic_status": "未核实（历史库未匹配）",
+      "epic_giveaway": null,
+      "epic_source": "https://github.com/renshuki/efgtracker",
+      "dlc_status": "未自动核实",
+      "key_price": null,
+      "key_source": null,
+      "steam_historical_low": null,
+      "steam_historical_low_source": null,
+      "steam_deck": null,
+      "negative_review_analysis": {
+        "sample_size": 0,
+        "categories": [],
+        "main_issue": null,
+        "confidence": "限流或预算不足",
+        "note": "未获取新差评"
+      },
+      "key_offers": [],
+      "key_reference_min": null,
+      "tracked_low": 2.5
+    },
+    {
+      "appid": 948770,
+      "name": "魔塔2018",
+      "name_en": null,
+      "steam_subids": [
+        308719
+      ],
+      "release_date": "2018 年 11 月 9 日",
+      "coming_soon": false,
+      "price": 2.5,
+      "original_price": 10.0,
+      "discount": 75,
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/948770/header.jpg?t=1585034518",
+      "url": "https://store.steampowered.com/app/948770/?cc=cn&l=schinese",
+      "review": "Steam 评价数据暂不可用",
+      "review_pct": null,
+      "review_count": 0,
+      "review_scope": "不可用",
+      "recommend_score": 6.1,
+      "taste_score": 5.1,
+      "quality_score": 0.0,
+      "price_score": 7.5,
+      "genres": [
+        "动作",
+        "冒险",
+        "休闲",
+        "独立",
+        "模拟",
+        "策略"
+      ],
+      "tags": [
+        "-75%",
+        "动作",
+        "冒险",
+        "休闲"
+      ],
+      "preference_tags": [],
+      "flags": [
+        "explore"
+      ],
+      "category": "explore",
+      "discovery_score": 5.97,
+      "watchlisted": false,
+      "why": "跨类型发现：结合价格、玩家评价及差评样本综合考虑",
+      "mobile": null,
+      "epic_status": "未核实（历史库未匹配）",
+      "epic_giveaway": null,
+      "epic_source": "https://github.com/renshuki/efgtracker",
+      "dlc_status": "未自动核实",
+      "key_price": null,
+      "key_source": null,
+      "steam_historical_low": null,
+      "steam_historical_low_source": null,
+      "steam_deck": null,
+      "negative_review_analysis": {
+        "sample_size": 0,
+        "categories": [],
+        "main_issue": null,
+        "confidence": "限流或预算不足",
+        "note": "未获取新差评"
+      },
+      "key_offers": [],
+      "key_reference_min": null,
+      "tracked_low": 2.5
+    },
+    {
+      "appid": 2990,
+      "name": "FlatOut 2",
+      "name_en": null,
+      "steam_subids": [
+        237,
+        12467
+      ],
+      "release_date": "2006 年 12 月 21 日",
+      "coming_soon": false,
+      "price": 7.2,
+      "original_price": 36.0,
+      "discount": 80,
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2990/header.jpg?t=1765237363",
+      "url": "https://store.steampowered.com/app/2990/?cc=cn&l=schinese",
+      "review": "Steam 评价数据暂不可用",
+      "review_pct": null,
+      "review_count": 0,
+      "review_scope": "不可用",
+      "recommend_score": 4.6,
+      "taste_score": 1.8,
+      "quality_score": 0.0,
+      "price_score": 7.5,
+      "genres": [
+        "竞速"
+      ],
+      "tags": [
+        "-80%",
+        "竞速"
+      ],
+      "preference_tags": [],
+      "flags": [
+        "explore"
+      ],
+      "category": "explore",
+      "discovery_score": 5.81,
+      "watchlisted": false,
+      "why": "跨类型发现：结合价格、玩家评价及差评样本综合考虑",
+      "mobile": null,
+      "epic_status": "未核实（历史库未匹配）",
+      "epic_giveaway": null,
+      "epic_source": "https://github.com/renshuki/efgtracker",
+      "dlc_status": "未自动核实",
+      "key_price": null,
+      "key_source": null,
+      "steam_historical_low": null,
+      "steam_historical_low_source": null,
+      "steam_deck": null,
+      "negative_review_analysis": {
+        "sample_size": 0,
+        "categories": [],
+        "main_issue": null,
+        "confidence": "限流或预算不足",
+        "note": "未获取新差评"
+      },
+      "key_offers": [],
+      "key_reference_min": null,
+      "tracked_low": 7.2
+    },
+    {
+      "appid": 1530140,
+      "name": "Aventura Copilului Albastru și Urât",
+      "name_en": null,
+      "steam_subids": [
+        539883
+      ],
+      "release_date": "2021 年 2 月 8 日",
+      "coming_soon": false,
+      "price": 7.37,
+      "original_price": 11.0,
+      "discount": 33,
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1530140/header.jpg?t=1612806045",
+      "url": "https://store.steampowered.com/app/1530140/?cc=cn&l=schinese",
+      "review": "Steam 评价数据暂不可用",
+      "review_pct": null,
+      "review_count": 0,
+      "review_scope": "不可用",
+      "recommend_score": 4.8,
+      "taste_score": 2.8,
+      "quality_score": 0.0,
+      "price_score": 6.4,
+      "genres": [
+        "冒险",
+        "休闲",
+        "独立"
+      ],
+      "tags": [
+        "-33%",
+        "冒险",
+        "休闲",
+        "独立"
+      ],
+      "preference_tags": [],
+      "flags": [
+        "explore"
+      ],
+      "category": "explore",
+      "discovery_score": 5.81,
+      "watchlisted": false,
+      "why": "跨类型发现：结合价格、玩家评价及差评样本综合考虑",
+      "mobile": null,
+      "epic_status": "未核实（历史库未匹配）",
+      "epic_giveaway": null,
+      "epic_source": "https://github.com/renshuki/efgtracker",
+      "dlc_status": "未自动核实",
+      "key_price": null,
+      "key_source": null,
+      "steam_historical_low": null,
+      "steam_historical_low_source": null,
+      "steam_deck": null,
+      "negative_review_analysis": {
+        "sample_size": 0,
+        "categories": [],
+        "main_issue": null,
+        "confidence": "限流或预算不足",
+        "note": "未获取新差评"
+      },
+      "key_offers": [],
+      "key_reference_min": null,
+      "tracked_low": 7.37
     }
   ]
 }
