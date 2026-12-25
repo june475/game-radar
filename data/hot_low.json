@@ -3,7 +3,7 @@
     "updated_at_cn": "2026-12-24 22:45",
     "rank_source": "Steam 商店热销特惠筛选（热度代理，不是实时销量榜）",
     "checked": 30,
-    "last_key_enrichment_utc": "2026-12-25T05:50:34.543857+00:00"
+    "last_key_enrichment_utc": "2026-12-25T13:35:46.507383+00:00"
   },
   "games": [
     {
@@ -163,14 +163,14 @@
           "url": "https://steampy.com/cdkDetail?name=cn&gameId=325949970807001088",
           "kind": "reference",
           "subid": 907539,
-          "checked_at": "2026-12-22T08:46:38.923420+00:00"
+          "checked_at": "2026-12-25T13:35:46.507383+00:00"
         }
       ],
       "enrichment_status": {
         "keys": {
           "status": "success",
-          "checked_at": "2026-12-22T08:46:38.923420+00:00",
-          "next_retry_at": "2026-12-25T08:46:38.923420+00:00"
+          "checked_at": "2026-12-25T13:35:46.507383+00:00",
+          "next_retry_at": "2026-12-28T13:35:46.507383+00:00"
         }
       },
       "original_price": 268.0,
@@ -187,7 +187,9 @@
       "why": "来自 Steam 热销特惠列表，不按个人喜好筛选",
       "popularity_rank": 4,
       "review": "Steam 评价未在本榜单单独核实",
-      "negative_review_analysis": null
+      "negative_review_analysis": null,
+      "key_reference_min": 23.8,
+      "key_status": "参考报价，不代表实时库存"
     },
     {
       "appid": 2001120,
@@ -328,20 +330,20 @@
       "key_offers": [
         {
           "platform": "SteamCiCi",
-          "price": 64.0,
+          "price": 62.6,
           "status": "历史挂售最低参考价｜非实时库存",
           "last_hanging_time": null,
           "url": "https://steamcici.com/index",
           "kind": "historical_listing",
           "subid": "635513",
-          "checked_at": "2026-12-22T08:46:38.923420+00:00"
+          "checked_at": "2026-12-25T13:35:46.507383+00:00"
         }
       ],
       "enrichment_status": {
         "keys": {
           "status": "success",
-          "checked_at": "2026-12-22T08:46:38.923420+00:00",
-          "next_retry_at": "2026-12-25T08:46:38.923420+00:00"
+          "checked_at": "2026-12-25T13:35:46.507383+00:00",
+          "next_retry_at": "2026-12-28T13:35:46.507383+00:00"
         }
       },
       "original_price": 228.0,
@@ -358,7 +360,9 @@
       "why": "来自 Steam 热销特惠列表，不按个人喜好筛选",
       "popularity_rank": 8,
       "review": "Steam 评价未在本榜单单独核实",
-      "negative_review_analysis": null
+      "negative_review_analysis": null,
+      "key_reference_min": 62.6,
+      "key_status": "参考报价，不代表实时库存"
     },
     {
       "appid": 3240220,
@@ -471,14 +475,14 @@
           "url": "https://steampy.com/cdkDetail?name=cn&gameId=9001026939782412050432",
           "kind": "reference",
           "subid": 950527,
-          "checked_at": "2026-12-22T08:46:38.923420+00:00"
+          "checked_at": "2026-12-25T13:35:46.507383+00:00"
         }
       ],
       "enrichment_status": {
         "keys": {
           "status": "success",
-          "checked_at": "2026-12-22T08:46:38.923420+00:00",
-          "next_retry_at": "2026-12-25T08:46:38.923420+00:00"
+          "checked_at": "2026-12-25T13:35:46.507383+00:00",
+          "next_retry_at": "2026-12-28T13:35:46.507383+00:00"
         }
       },
       "original_price": 298.0,
@@ -495,7 +499,9 @@
       "why": "来自 Steam 热销特惠列表，不按个人喜好筛选",
       "popularity_rank": 11,
       "review": "Steam 评价未在本榜单单独核实",
-      "negative_review_analysis": null
+      "negative_review_analysis": null,
+      "key_reference_min": 210.0,
+      "key_status": "参考报价，不代表实时库存"
     },
     {
       "appid": 1478500,
@@ -569,20 +575,20 @@
       "key_offers": [
         {
           "platform": "SteamCiCi",
-          "price": 329.0,
+          "price": 325.0,
           "status": "历史挂售最低参考价｜非实时库存",
           "last_hanging_time": null,
           "url": "https://steamcici.com/index",
           "kind": "historical_listing",
           "subid": "1641553",
-          "checked_at": "2026-12-22T08:46:38.923420+00:00"
+          "checked_at": "2026-12-25T13:35:46.507383+00:00"
         }
       ],
       "enrichment_status": {
         "keys": {
           "status": "success",
-          "checked_at": "2026-12-22T08:46:38.923420+00:00",
-          "next_retry_at": "2026-12-25T08:46:38.923420+00:00"
+          "checked_at": "2026-12-25T13:35:46.507383+00:00",
+          "next_retry_at": "2026-12-28T13:35:46.507383+00:00"
         }
       },
       "original_price": 298.0,
@@ -597,7 +603,9 @@
       "why": "来自 Steam 热销特惠列表，不按个人喜好筛选",
       "popularity_rank": 13,
       "review": "Steam 评价未在本榜单单独核实",
-      "negative_review_analysis": null
+      "negative_review_analysis": null,
+      "key_reference_min": 325.0,
+      "key_status": "参考报价，不代表实时库存"
     },
     {
       "appid": 2358720,
@@ -803,14 +811,14 @@
           "url": "https://steampy.com/cdkDetail?name=cn&gameId=442749278557835264",
           "kind": "reference",
           "subid": 547831,
-          "checked_at": "2026-12-22T08:46:38.923420+00:00"
+          "checked_at": "2026-12-25T13:35:46.507383+00:00"
         }
       ],
       "enrichment_status": {
         "keys": {
           "status": "success",
-          "checked_at": "2026-12-22T08:46:38.923420+00:00",
-          "next_retry_at": "2026-12-25T08:46:38.923420+00:00"
+          "checked_at": "2026-12-25T13:35:46.507383+00:00",
+          "next_retry_at": "2026-12-28T13:35:46.507383+00:00"
         }
       },
       "original_price": 198.0,
@@ -829,7 +837,9 @@
       "why": "来自 Steam 热销特惠列表，不按个人喜好筛选",
       "popularity_rank": 18,
       "review": "Steam 评价未在本榜单单独核实",
-      "negative_review_analysis": null
+      "negative_review_analysis": null,
+      "key_reference_min": 69.0,
+      "key_status": "参考报价，不代表实时库存"
     },
     {
       "appid": 648800,
@@ -905,14 +915,14 @@
           "url": "https://steampy.com/cdkDetail?name=cn&gameId=9001042054056428093440",
           "kind": "reference",
           "subid": 1023134,
-          "checked_at": "2026-12-22T08:46:38.923420+00:00"
+          "checked_at": "2026-12-25T13:35:46.507383+00:00"
         }
       ],
       "enrichment_status": {
         "keys": {
           "status": "success",
-          "checked_at": "2026-12-22T08:46:38.923420+00:00",
-          "next_retry_at": "2026-12-25T08:46:38.923420+00:00"
+          "checked_at": "2026-12-25T13:35:46.507383+00:00",
+          "next_retry_at": "2026-12-28T13:35:46.507383+00:00"
         }
       },
       "original_price": 88.0,
@@ -929,7 +939,9 @@
       "why": "来自 Steam 热销特惠列表，不按个人喜好筛选",
       "popularity_rank": 20,
       "review": "Steam 评价未在本榜单单独核实",
-      "negative_review_analysis": null
+      "negative_review_analysis": null,
+      "key_reference_min": 60.0,
+      "key_status": "参考报价，不代表实时库存"
     },
     {
       "appid": 3764200,
@@ -1376,14 +1388,14 @@
           "url": "https://steampy.com/cdkDetail?name=cn&gameId=496138616574035",
           "kind": "reference",
           "subid": 121418,
-          "checked_at": "2026-12-22T08:46:38.923420+00:00"
+          "checked_at": "2026-12-25T13:35:46.507383+00:00"
         }
       ],
       "enrichment_status": {
         "keys": {
           "status": "success",
-          "checked_at": "2026-12-22T08:46:38.923420+00:00",
-          "next_retry_at": "2026-12-25T08:46:38.923420+00:00"
+          "checked_at": "2026-12-25T13:35:46.507383+00:00",
+          "next_retry_at": "2026-12-28T13:35:46.507383+00:00"
         }
       },
       "original_price": 24.0,
@@ -1403,7 +1415,9 @@
       "why": "来自 Steam 热销特惠列表，不按个人喜好筛选",
       "popularity_rank": 30,
       "review": "Steam 评价未在本榜单单独核实",
-      "negative_review_analysis": null
+      "negative_review_analysis": null,
+      "key_reference_min": 9.0,
+      "key_status": "参考报价，不代表实时库存"
     }
   ]
 }
