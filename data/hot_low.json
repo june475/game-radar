@@ -3,7 +3,7 @@
     "updated_at_cn": "2026-12-26 22:04",
     "rank_source": "Steam 商店热销特惠筛选（热度代理，不是实时销量榜）",
     "checked": 30,
-    "last_key_enrichment_utc": "2026-12-26T14:04:43.474429+00:00"
+    "last_key_enrichment_utc": "2026-12-26T18:01:34.998484+00:00"
   },
   "games": [
     {
@@ -1247,8 +1247,8 @@
       "enrichment_status": {
         "keys": {
           "status": "no_quote",
-          "checked_at": "2026-12-23T14:46:43.473975+00:00",
-          "next_retry_at": "2026-12-24T14:46:43.473975+00:00"
+          "checked_at": "2026-12-26T18:01:34.998484+00:00",
+          "next_retry_at": "2026-12-27T18:01:34.998484+00:00"
         }
       },
       "original_price": 348.0,
@@ -1264,7 +1264,9 @@
       "why": "来自 Steam 热销特惠列表，不按个人喜好筛选",
       "popularity_rank": 27,
       "review": "Steam 评价未在本榜单单独核实",
-      "negative_review_analysis": null
+      "negative_review_analysis": null,
+      "key_reference_min": null,
+      "key_status": "暂无有效散 Key 参考价"
     },
     {
       "appid": 381210,
@@ -1281,20 +1283,20 @@
       "key_offers": [
         {
           "platform": "SteamCiCi",
-          "price": 35.01,
+          "price": 34.88,
           "status": "历史挂售最低参考价｜非实时库存",
           "last_hanging_time": null,
           "url": "https://steamcici.com/index",
           "kind": "historical_listing",
           "subid": "71374",
-          "checked_at": "2026-12-23T14:46:43.473975+00:00"
+          "checked_at": "2026-12-26T18:01:34.998484+00:00"
         }
       ],
       "enrichment_status": {
         "keys": {
           "status": "success",
-          "checked_at": "2026-12-23T14:46:43.473975+00:00",
-          "next_retry_at": "2026-12-26T14:46:43.473975+00:00"
+          "checked_at": "2026-12-26T18:01:34.998484+00:00",
+          "next_retry_at": "2026-12-29T18:01:34.998484+00:00"
         }
       },
       "original_price": 93.75,
@@ -1309,7 +1311,9 @@
       "why": "来自 Steam 热销特惠列表，不按个人喜好筛选",
       "popularity_rank": 28,
       "review": "Steam 评价未在本榜单单独核实",
-      "negative_review_analysis": null
+      "negative_review_analysis": null,
+      "key_reference_min": 34.88,
+      "key_status": "参考报价，不代表实时库存"
     },
     {
       "appid": 4348910,
