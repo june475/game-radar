@@ -3,7 +3,8 @@
     "updated_at_cn": "2026-12-29 00:51",
     "version": "V4 review-context discovery",
     "note": "尝鲜榜不设价格或好评率硬门槛；查看近期简中差评关键词，区别争议类型。分析是辅助证据，不代表玩家差评全部属实或无效。",
-    "last_key_enrichment_utc": "2026-12-28T18:56:22.131007+00:00"
+    "last_key_enrichment_utc": "2026-12-28T18:56:22.131007+00:00",
+    "last_enrichment_utc": "2026-12-28T19:19:34.373241+00:00"
   },
   "counts": {
     "deal": 30,
@@ -2080,8 +2081,8 @@
         },
         "history": {
           "status": "unverified",
-          "checked_at": "2026-12-27T15:31:28.957977+00:00",
-          "next_retry_at": "2026-12-28T15:31:28.957977+00:00",
+          "checked_at": "2026-12-28T19:19:34.373241+00:00",
+          "next_retry_at": "2026-12-29T19:19:34.373241+00:00",
           "details": "no verified CNY historical record"
         },
         "epic": {
@@ -3307,8 +3308,8 @@
         },
         "history": {
           "status": "unverified",
-          "checked_at": "2026-12-27T15:31:28.957977+00:00",
-          "next_retry_at": "2026-12-28T15:31:28.957977+00:00",
+          "checked_at": "2026-12-28T19:19:34.373241+00:00",
+          "next_retry_at": "2026-12-29T19:19:34.373241+00:00",
           "details": "no verified CNY historical record"
         },
         "epic": {
@@ -7127,7 +7128,15 @@
       },
       "key_offers": [],
       "key_reference_min": null,
-      "tracked_low": 2.5
+      "tracked_low": 2.5,
+      "enrichment_status": {
+        "history": {
+          "status": "unverified",
+          "checked_at": "2026-12-28T19:19:34.373241+00:00",
+          "next_retry_at": "2026-12-29T19:19:34.373241+00:00",
+          "details": "no verified CNY historical record"
+        }
+      }
     },
     {
       "appid": 3764120,
@@ -7376,7 +7385,15 @@
       },
       "key_offers": [],
       "key_reference_min": null,
-      "tracked_low": 2.5
+      "tracked_low": 2.5,
+      "enrichment_status": {
+        "history": {
+          "status": "unverified",
+          "checked_at": "2026-12-28T19:19:34.373241+00:00",
+          "next_retry_at": "2026-12-29T19:19:34.373241+00:00",
+          "details": "no verified CNY historical record"
+        }
+      }
     },
     {
       "appid": 1371600,
@@ -7439,7 +7456,15 @@
       },
       "key_offers": [],
       "key_reference_min": null,
-      "tracked_low": 2.5
+      "tracked_low": 2.5,
+      "enrichment_status": {
+        "history": {
+          "status": "unverified",
+          "checked_at": "2026-12-28T19:19:34.373241+00:00",
+          "next_retry_at": "2026-12-29T19:19:34.373241+00:00",
+          "details": "no verified CNY historical record"
+        }
+      }
     },
     {
       "appid": 1860530,
