@@ -3,7 +3,7 @@
     "updated_at_cn": "2026-12-27 21:29",
     "version": "V4 review-context discovery",
     "note": "尝鲜榜不设价格或好评率硬门槛；查看近期简中差评关键词，区别争议类型。分析是辅助证据，不代表玩家差评全部属实或无效。",
-    "last_enrichment_utc": "2026-12-28T10:27:52.047303+00:00",
+    "last_enrichment_utc": "2026-12-28T11:55:46.490180+00:00",
     "last_key_enrichment_utc": "2026-12-28T07:59:58.619263+00:00"
   },
   "counts": {
@@ -1319,8 +1319,8 @@
         },
         "reviews": {
           "status": "no_data",
-          "checked_at": "2026-12-26T10:21:29.200640+00:00",
-          "next_retry_at": "2026-12-28T10:21:29.200640+00:00",
+          "checked_at": "2026-12-28T11:55:46.490180+00:00",
+          "next_retry_at": "2026-12-30T11:55:46.490180+00:00",
           "details": "negative reviews unavailable"
         },
         "epic": {
@@ -2069,8 +2069,8 @@
         },
         "reviews": {
           "status": "no_data",
-          "checked_at": "2026-12-26T10:21:29.200640+00:00",
-          "next_retry_at": "2026-12-28T10:21:29.200640+00:00",
+          "checked_at": "2026-12-28T11:55:46.490180+00:00",
+          "next_retry_at": "2026-12-30T11:55:46.490180+00:00",
           "details": "negative reviews unavailable"
         },
         "deck": {
@@ -3302,8 +3302,8 @@
         },
         "reviews": {
           "status": "no_data",
-          "checked_at": "2026-12-26T10:21:29.200640+00:00",
-          "next_retry_at": "2026-12-28T10:21:29.200640+00:00",
+          "checked_at": "2026-12-28T11:55:46.490180+00:00",
+          "next_retry_at": "2026-12-30T11:55:46.490180+00:00",
           "details": "negative reviews unavailable"
         },
         "history": {
@@ -6642,8 +6642,8 @@
         },
         "reviews": {
           "status": "no_data",
-          "checked_at": "2026-12-26T01:23:25.877790+00:00",
-          "next_retry_at": "2026-12-28T01:23:25.877790+00:00",
+          "checked_at": "2026-12-28T11:55:46.490180+00:00",
+          "next_retry_at": "2026-12-30T11:55:46.490180+00:00",
           "details": "negative reviews unavailable"
         },
         "deck": {
@@ -7762,6 +7762,12 @@
           "checked_at": "2026-12-28T08:52:40.418030+00:00",
           "next_retry_at": "2026-12-29T08:52:40.418030+00:00",
           "details": "no verified official port record"
+        },
+        "reviews": {
+          "status": "no_data",
+          "checked_at": "2026-12-28T11:55:46.490180+00:00",
+          "next_retry_at": "2026-12-30T11:55:46.490180+00:00",
+          "details": "negative reviews unavailable"
         }
       }
     }
