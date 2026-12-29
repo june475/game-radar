@@ -3,7 +3,7 @@
     "updated_at_cn": "2026-12-29 23:42",
     "rank_source": "Steam 商店热销特惠筛选（热度代理，不是实时销量榜）",
     "checked": 30,
-    "last_key_enrichment_utc": "2026-12-29T15:43:23.291505+00:00"
+    "last_key_enrichment_utc": "2026-12-29T18:46:30.860482+00:00"
   },
   "games": [
     {
@@ -395,14 +395,14 @@
           "url": "https://steampy.com/cdkDetail?name=cn&gameId=9001092942074400481280",
           "kind": "reference",
           "subid": 1430460,
-          "checked_at": "2026-12-26T05:43:43.009734+00:00"
+          "checked_at": "2026-12-29T18:46:30.860482+00:00"
         }
       ],
       "enrichment_status": {
         "keys": {
           "status": "success",
-          "checked_at": "2026-12-26T05:43:43.009734+00:00",
-          "next_retry_at": "2026-12-29T05:43:43.009734+00:00"
+          "checked_at": "2026-12-29T18:46:30.860482+00:00",
+          "next_retry_at": "2027-01-01T18:46:30.860482+00:00"
         }
       },
       "original_price": 248.0,
@@ -418,7 +418,9 @@
       "why": "来自 Steam 热销特惠列表，不按个人喜好筛选",
       "popularity_rank": 9,
       "review": "Steam 评价未在本榜单单独核实",
-      "negative_review_analysis": null
+      "negative_review_analysis": null,
+      "key_reference_min": 180.0,
+      "key_status": "参考报价，不代表实时库存"
     },
     {
       "appid": 1091500,
