@@ -3,7 +3,7 @@
     "updated_at_cn": "2026-12-29 23:09",
     "version": "V4 review-context discovery",
     "note": "尝鲜榜不设价格或好评率硬门槛；查看近期简中差评关键词，区别争议类型。分析是辅助证据，不代表玩家差评全部属实或无效。",
-    "last_enrichment_utc": "2026-12-29T17:25:35.227431+00:00",
+    "last_enrichment_utc": "2026-12-29T20:16:56.646515+00:00",
     "last_key_enrichment_utc": "2026-12-29T18:46:30.860482+00:00"
   },
   "counts": {
@@ -6831,6 +6831,12 @@
           "status": "success",
           "checked_at": "2026-12-29T18:46:30.860482+00:00",
           "next_retry_at": "2027-01-01T18:46:30.860482+00:00"
+        },
+        "deck": {
+          "status": "unverified",
+          "checked_at": "2026-12-29T20:16:56.646515+00:00",
+          "next_retry_at": "2026-12-30T20:16:56.646515+00:00",
+          "details": "official grade unavailable"
         }
       },
       "key_status": "参考报价，不代表实时库存"
@@ -7094,6 +7100,12 @@
           "checked_at": "2026-12-29T17:25:35.227431+00:00",
           "next_retry_at": "2026-12-31T17:25:35.227431+00:00",
           "details": "negative reviews unavailable"
+        },
+        "deck": {
+          "status": "unverified",
+          "checked_at": "2026-12-29T20:16:56.646515+00:00",
+          "next_retry_at": "2026-12-30T20:16:56.646515+00:00",
+          "details": "official grade unavailable"
         }
       }
     },
@@ -7351,6 +7363,12 @@
           "checked_at": "2026-12-29T17:25:35.227431+00:00",
           "next_retry_at": "2026-12-31T17:25:35.227431+00:00",
           "details": "negative reviews unavailable"
+        },
+        "deck": {
+          "status": "unverified",
+          "checked_at": "2026-12-29T20:16:56.646515+00:00",
+          "next_retry_at": "2026-12-30T20:16:56.646515+00:00",
+          "details": "official grade unavailable"
         }
       }
     },
@@ -7489,6 +7507,12 @@
           "checked_at": "2026-12-29T17:25:35.227431+00:00",
           "next_retry_at": "2026-12-31T17:25:35.227431+00:00",
           "details": "negative reviews unavailable"
+        },
+        "deck": {
+          "status": "unverified",
+          "checked_at": "2026-12-29T20:16:56.646515+00:00",
+          "next_retry_at": "2026-12-30T20:16:56.646515+00:00",
+          "details": "official grade unavailable"
         }
       }
     },
@@ -7576,6 +7600,12 @@
           "status": "success",
           "checked_at": "2026-12-29T18:46:30.860482+00:00",
           "next_retry_at": "2027-01-01T18:46:30.860482+00:00"
+        },
+        "deck": {
+          "status": "unverified",
+          "checked_at": "2026-12-29T20:16:56.646515+00:00",
+          "next_retry_at": "2026-12-30T20:16:56.646515+00:00",
+          "details": "official grade unavailable"
         }
       },
       "key_status": "参考报价，不代表实时库存"
