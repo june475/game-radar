@@ -3,7 +3,7 @@
     "updated_at_cn": "2026-12-29 01:38",
     "rank_source": "Steam 商店热销特惠筛选（热度代理，不是实时销量榜）",
     "checked": 30,
-    "last_key_enrichment_utc": "2026-12-29T02:20:57.016221+00:00"
+    "last_key_enrichment_utc": "2026-12-29T10:48:14.393768+00:00"
   },
   "games": [
     {
@@ -391,14 +391,14 @@
           "url": "https://steamcici.com/index",
           "kind": "historical_listing",
           "subid": "367653",
-          "checked_at": "2026-12-25T19:46:07.017250+00:00"
+          "checked_at": "2026-12-29T10:48:14.393768+00:00"
         }
       ],
       "enrichment_status": {
         "keys": {
           "status": "success",
-          "checked_at": "2026-12-25T19:46:07.017250+00:00",
-          "next_retry_at": "2026-12-28T19:46:07.017250+00:00"
+          "checked_at": "2026-12-29T10:48:14.393768+00:00",
+          "next_retry_at": "2027-01-01T10:48:14.393768+00:00"
         }
       },
       "original_price": 298.0,
@@ -413,7 +413,9 @@
       "why": "来自 Steam 热销特惠列表，不按个人喜好筛选",
       "popularity_rank": 9,
       "review": "Steam 评价未在本榜单单独核实",
-      "negative_review_analysis": null
+      "negative_review_analysis": null,
+      "key_reference_min": 127.9,
+      "key_status": "参考报价，不代表实时库存"
     },
     {
       "appid": 2483190,
@@ -778,14 +780,14 @@
           "url": "https://steamcici.com/index",
           "kind": "historical_listing",
           "subid": "402134",
-          "checked_at": "2026-12-25T19:46:07.017250+00:00"
+          "checked_at": "2026-12-29T10:48:14.393768+00:00"
         }
       ],
       "enrichment_status": {
         "keys": {
           "status": "success",
-          "checked_at": "2026-12-25T19:46:07.017250+00:00",
-          "next_retry_at": "2026-12-28T19:46:07.017250+00:00"
+          "checked_at": "2026-12-29T10:48:14.393768+00:00",
+          "next_retry_at": "2027-01-01T10:48:14.393768+00:00"
         }
       },
       "original_price": 279.0,
@@ -801,7 +803,9 @@
       "why": "来自 Steam 热销特惠列表，不按个人喜好筛选",
       "popularity_rank": 17,
       "review": "Steam 评价未在本榜单单独核实",
-      "negative_review_analysis": null
+      "negative_review_analysis": null,
+      "key_reference_min": 67.6,
+      "key_status": "参考报价，不代表实时库存"
     },
     {
       "appid": 1551360,
