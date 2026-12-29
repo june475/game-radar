@@ -4,7 +4,7 @@
     "version": "V4 review-context discovery",
     "note": "尝鲜榜不设价格或好评率硬门槛；查看近期简中差评关键词，区别争议类型。分析是辅助证据，不代表玩家差评全部属实或无效。",
     "last_key_enrichment_utc": "2026-12-29T02:20:57.016221+00:00",
-    "last_enrichment_utc": "2026-12-29T07:33:09.548590+00:00"
+    "last_enrichment_utc": "2026-12-29T07:39:35.657722+00:00"
   },
   "counts": {
     "deal": 30,
@@ -3314,8 +3314,8 @@
         },
         "epic": {
           "status": "unverified",
-          "checked_at": "2026-12-28T07:22:52.264251+00:00",
-          "next_retry_at": "2026-12-29T07:22:52.264251+00:00",
+          "checked_at": "2026-12-29T07:39:35.657722+00:00",
+          "next_retry_at": "2026-12-30T07:39:35.657722+00:00",
           "details": "incomplete third-party archive"
         },
         "mobile": {
@@ -6593,7 +6593,7 @@
       "watchlisted": true,
       "why": "你关注的游戏；差评样本不足或原因尚未确认",
       "mobile": null,
-      "epic_status": "未核实（历史库未匹配）",
+      "epic_status": "历史库未匹配（未核实）",
       "epic_giveaway": null,
       "epic_source": "https://github.com/renshuki/efgtracker",
       "dlc_status": "未自动核实",
@@ -6660,8 +6660,8 @@
         },
         "epic": {
           "status": "unverified",
-          "checked_at": "2026-12-28T07:22:52.264251+00:00",
-          "next_retry_at": "2026-12-29T07:22:52.264251+00:00",
+          "checked_at": "2026-12-29T07:39:35.657722+00:00",
+          "next_retry_at": "2026-12-30T07:39:35.657722+00:00",
           "details": "incomplete third-party archive"
         },
         "mobile": {
@@ -7166,7 +7166,7 @@
       "watchlisted": false,
       "why": "跨类型发现：结合价格、玩家评价及差评样本综合考虑",
       "mobile": null,
-      "epic_status": "未核实（历史库未匹配）",
+      "epic_status": "历史库未匹配（未核实）",
       "epic_giveaway": null,
       "epic_source": "https://github.com/renshuki/efgtracker",
       "dlc_status": "未自动核实",
@@ -7203,6 +7203,12 @@
           "checked_at": "2026-12-28T22:50:49.991086+00:00",
           "next_retry_at": "2026-12-29T22:50:49.991086+00:00",
           "details": "official grade unavailable"
+        },
+        "epic": {
+          "status": "unverified",
+          "checked_at": "2026-12-29T07:39:35.657722+00:00",
+          "next_retry_at": "2026-12-30T07:39:35.657722+00:00",
+          "details": "incomplete third-party archive"
         }
       }
     },
@@ -7435,7 +7441,7 @@
       "watchlisted": false,
       "why": "跨类型发现：结合价格、玩家评价及差评样本综合考虑",
       "mobile": null,
-      "epic_status": "未核实（历史库未匹配）",
+      "epic_status": "历史库未匹配（未核实）",
       "epic_giveaway": null,
       "epic_source": "https://github.com/renshuki/efgtracker",
       "dlc_status": "未自动核实",
@@ -7472,6 +7478,12 @@
           "checked_at": "2026-12-28T22:50:49.991086+00:00",
           "next_retry_at": "2026-12-29T22:50:49.991086+00:00",
           "details": "official grade unavailable"
+        },
+        "epic": {
+          "status": "unverified",
+          "checked_at": "2026-12-29T07:39:35.657722+00:00",
+          "next_retry_at": "2026-12-30T07:39:35.657722+00:00",
+          "details": "incomplete third-party archive"
         }
       }
     },
@@ -7518,7 +7530,7 @@
       "watchlisted": false,
       "why": "跨类型发现：结合价格、玩家评价及差评样本综合考虑",
       "mobile": null,
-      "epic_status": "未核实（历史库未匹配）",
+      "epic_status": "历史库未匹配（未核实）",
       "epic_giveaway": null,
       "epic_source": "https://github.com/renshuki/efgtracker",
       "dlc_status": "未自动核实",
@@ -7555,6 +7567,12 @@
           "checked_at": "2026-12-28T22:50:49.991086+00:00",
           "next_retry_at": "2026-12-29T22:50:49.991086+00:00",
           "details": "official grade unavailable"
+        },
+        "epic": {
+          "status": "unverified",
+          "checked_at": "2026-12-29T07:39:35.657722+00:00",
+          "next_retry_at": "2026-12-30T07:39:35.657722+00:00",
+          "details": "incomplete third-party archive"
         }
       }
     },
