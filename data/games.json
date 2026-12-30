@@ -3,7 +3,7 @@
     "updated_at_cn": "2026-12-29 23:09",
     "version": "V4 review-context discovery",
     "note": "尝鲜榜不设价格或好评率硬门槛；查看近期简中差评关键词，区别争议类型。分析是辅助证据，不代表玩家差评全部属实或无效。",
-    "last_enrichment_utc": "2026-12-30T06:52:55.916815+00:00",
+    "last_enrichment_utc": "2026-12-30T06:58:16.744216+00:00",
     "last_key_enrichment_utc": "2026-12-30T00:30:06.754208+00:00"
   },
   "counts": {
@@ -515,8 +515,8 @@
         },
         "deck": {
           "status": "unverified",
-          "checked_at": "2026-12-28T07:10:45.799261+00:00",
-          "next_retry_at": "2026-12-29T07:10:45.799261+00:00",
+          "checked_at": "2026-12-30T06:58:16.744216+00:00",
+          "next_retry_at": "2026-12-31T06:58:16.744216+00:00",
           "details": "official grade unavailable"
         },
         "history": {
@@ -1770,8 +1770,8 @@
         },
         "deck": {
           "status": "unverified",
-          "checked_at": "2026-12-28T07:10:45.799261+00:00",
-          "next_retry_at": "2026-12-29T07:10:45.799261+00:00",
+          "checked_at": "2026-12-30T06:58:16.744216+00:00",
+          "next_retry_at": "2026-12-31T06:58:16.744216+00:00",
           "details": "official grade unavailable"
         },
         "epic": {
@@ -3299,8 +3299,8 @@
       "enrichment_status": {
         "deck": {
           "status": "unverified",
-          "checked_at": "2026-12-28T22:50:49.991086+00:00",
-          "next_retry_at": "2026-12-29T22:50:49.991086+00:00",
+          "checked_at": "2026-12-30T06:58:16.744216+00:00",
+          "next_retry_at": "2026-12-31T06:58:16.744216+00:00",
           "details": "official grade unavailable"
         },
         "reviews": {
@@ -6666,8 +6666,8 @@
         },
         "deck": {
           "status": "unverified",
-          "checked_at": "2026-12-28T22:50:49.991086+00:00",
-          "next_retry_at": "2026-12-29T22:50:49.991086+00:00",
+          "checked_at": "2026-12-30T06:58:16.744216+00:00",
+          "next_retry_at": "2026-12-31T06:58:16.744216+00:00",
           "details": "official grade unavailable"
         },
         "history": {
@@ -7322,6 +7322,12 @@
           "checked_at": "2026-12-29T17:25:35.227431+00:00",
           "next_retry_at": "2026-12-31T17:25:35.227431+00:00",
           "details": "negative reviews unavailable"
+        },
+        "deck": {
+          "status": "unverified",
+          "checked_at": "2026-12-30T06:58:16.744216+00:00",
+          "next_retry_at": "2026-12-31T06:58:16.744216+00:00",
+          "details": "official grade unavailable"
         }
       }
     },
