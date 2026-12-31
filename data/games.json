@@ -3,7 +3,7 @@
     "updated_at_cn": "2026-12-31 22:41",
     "version": "V4 review-context discovery",
     "note": "尝鲜榜不设价格或好评率硬门槛；查看近期简中差评关键词，区别争议类型。分析是辅助证据，不代表玩家差评全部属实或无效。",
-    "last_enrichment_utc": "2026-12-31T17:22:51.437963+00:00",
+    "last_enrichment_utc": "2026-12-31T20:03:54.444181+00:00",
     "last_key_enrichment_utc": "2026-12-31T18:39:21.046725+00:00"
   },
   "counts": {
@@ -1312,8 +1312,8 @@
       "enrichment_status": {
         "deck": {
           "status": "unverified",
-          "checked_at": "2026-12-30T19:48:57.786546+00:00",
-          "next_retry_at": "2026-12-31T19:48:57.786546+00:00",
+          "checked_at": "2026-12-31T20:03:54.444181+00:00",
+          "next_retry_at": "2027-01-01T20:03:54.444181+00:00",
           "details": "official grade unavailable"
         },
         "history": {
@@ -2080,8 +2080,8 @@
         },
         "deck": {
           "status": "unverified",
-          "checked_at": "2026-12-30T19:48:57.786546+00:00",
-          "next_retry_at": "2026-12-31T19:48:57.786546+00:00",
+          "checked_at": "2026-12-31T20:03:54.444181+00:00",
+          "next_retry_at": "2027-01-01T20:03:54.444181+00:00",
           "details": "official grade unavailable"
         },
         "history": {
@@ -6882,6 +6882,12 @@
           "checked_at": "2026-12-31T17:22:51.437963+00:00",
           "next_retry_at": "2027-01-02T17:22:51.437963+00:00",
           "details": "negative reviews unavailable"
+        },
+        "deck": {
+          "status": "unverified",
+          "checked_at": "2026-12-31T20:03:54.444181+00:00",
+          "next_retry_at": "2027-01-01T20:03:54.444181+00:00",
+          "details": "official grade unavailable"
         }
       }
     },
@@ -7024,6 +7030,12 @@
           "checked_at": "2026-12-31T17:22:51.437963+00:00",
           "next_retry_at": "2027-01-02T17:22:51.437963+00:00",
           "details": "negative reviews unavailable"
+        },
+        "deck": {
+          "status": "unverified",
+          "checked_at": "2026-12-31T20:03:54.444181+00:00",
+          "next_retry_at": "2027-01-01T20:03:54.444181+00:00",
+          "details": "official grade unavailable"
         }
       }
     },
@@ -7156,6 +7168,12 @@
           "checked_at": "2026-12-31T16:38:31.670815+00:00",
           "next_retry_at": "2027-01-01T16:38:31.670815+00:00",
           "details": "no verified CNY historical record"
+        },
+        "deck": {
+          "status": "unverified",
+          "checked_at": "2026-12-31T20:03:54.444181+00:00",
+          "next_retry_at": "2027-01-01T20:03:54.444181+00:00",
+          "details": "official grade unavailable"
         }
       }
     },
