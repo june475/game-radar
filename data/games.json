@@ -3,7 +3,7 @@
     "updated_at_cn": "2026-12-30 22:29",
     "version": "V4 review-context discovery",
     "note": "尝鲜榜不设价格或好评率硬门槛；查看近期简中差评关键词，区别争议类型。分析是辅助证据，不代表玩家差评全部属实或无效。",
-    "last_key_enrichment_utc": "2026-12-31T02:34:32.162611+00:00",
+    "last_key_enrichment_utc": "2026-12-31T10:40:15.977548+00:00",
     "last_enrichment_utc": "2026-12-31T09:53:52.964552+00:00"
   },
   "counts": {
@@ -2278,7 +2278,7 @@
           "url": "https://steampy.com/cdkDetail?name=cn&gameId=328253133400576000",
           "kind": "reference",
           "subid": 397406,
-          "checked_at": "2026-12-30T14:28:43.901062+00:00"
+          "checked_at": "2026-12-31T10:40:15.977548+00:00"
         }
       ],
       "dlc_count": 0,
@@ -2322,11 +2322,11 @@
         },
         "keys": {
           "status": "success",
-          "checked_at": "2026-12-27T20:36:57.818006+00:00",
-          "next_retry_at": "2026-12-30T20:36:57.818006+00:00"
+          "checked_at": "2026-12-31T10:40:15.977548+00:00",
+          "next_retry_at": "2027-01-03T10:40:15.977548+00:00"
         }
       },
-      "key_status": "未核实实时在售",
+      "key_status": "参考报价，不代表实时库存",
       "key_reference_min": 5.45,
       "tracked_low": 10.4,
       "region_history_low": null
@@ -3291,7 +3291,7 @@
           "url": "https://steamcici.com/index",
           "kind": "historical_listing",
           "subid": "593144",
-          "checked_at": "2026-12-30T14:28:59.778957+00:00"
+          "checked_at": "2026-12-31T10:40:15.977548+00:00"
         }
       ],
       "dlc_count": 1,
@@ -3337,11 +3337,11 @@
         },
         "keys": {
           "status": "success",
-          "checked_at": "2026-12-27T20:36:57.818006+00:00",
-          "next_retry_at": "2026-12-30T20:36:57.818006+00:00"
+          "checked_at": "2026-12-31T10:40:15.977548+00:00",
+          "next_retry_at": "2027-01-03T10:40:15.977548+00:00"
         }
       },
-      "key_status": "未核实实时在售",
+      "key_status": "参考报价，不代表实时库存",
       "key_reference_min": 32.07,
       "tracked_low": 36.0,
       "region_history_low": null
@@ -3403,7 +3403,7 @@
       "steam_deck": null,
       "key_offers": [],
       "key_reference_min": null,
-      "key_status": "未核实实时在售",
+      "key_status": "暂无有效散 Key 参考价",
       "tracked_low": 22.0,
       "region_history_low": null,
       "enrichment_status": {
@@ -3427,8 +3427,8 @@
         },
         "keys": {
           "status": "no_quote",
-          "checked_at": "2026-12-27T16:04:15.506836+00:00",
-          "next_retry_at": "2026-12-28T16:04:15.506836+00:00"
+          "checked_at": "2026-12-31T10:40:15.977548+00:00",
+          "next_retry_at": "2027-01-01T10:40:15.977548+00:00"
         },
         "epic": {
           "status": "unverified",
@@ -4062,8 +4062,8 @@
         },
         "keys": {
           "status": "no_quote",
-          "checked_at": "2026-12-27T16:04:15.506836+00:00",
-          "next_retry_at": "2026-12-28T16:04:15.506836+00:00"
+          "checked_at": "2026-12-31T10:40:15.977548+00:00",
+          "next_retry_at": "2027-01-01T10:40:15.977548+00:00"
         },
         "epic": {
           "status": "unverified",
@@ -4293,8 +4293,8 @@
         },
         "keys": {
           "status": "no_quote",
-          "checked_at": "2026-12-27T16:04:15.506836+00:00",
-          "next_retry_at": "2026-12-28T16:04:15.506836+00:00"
+          "checked_at": "2026-12-31T10:40:15.977548+00:00",
+          "next_retry_at": "2027-01-01T10:40:15.977548+00:00"
         }
       },
       "key_status": "暂无有效散 Key 参考价",
@@ -6746,7 +6746,15 @@
       },
       "key_offers": [],
       "key_reference_min": null,
-      "tracked_low": 2.5
+      "tracked_low": 2.5,
+      "key_status": "暂无有效散 Key 参考价",
+      "enrichment_status": {
+        "keys": {
+          "status": "no_quote",
+          "checked_at": "2026-12-31T10:40:15.977548+00:00",
+          "next_retry_at": "2027-01-01T10:40:15.977548+00:00"
+        }
+      }
     },
     {
       "appid": 1990790,
@@ -6976,8 +6984,14 @@
           "checked_at": "2026-12-31T06:54:25.039102+00:00",
           "next_retry_at": "2027-01-02T06:54:25.039102+00:00",
           "details": "negative reviews unavailable"
+        },
+        "keys": {
+          "status": "no_quote",
+          "checked_at": "2026-12-31T10:40:15.977548+00:00",
+          "next_retry_at": "2027-01-01T10:40:15.977548+00:00"
         }
-      }
+      },
+      "key_status": "暂无有效散 Key 参考价"
     },
     {
       "appid": 2143980,
