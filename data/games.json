@@ -4,7 +4,7 @@
     "version": "V4 review-context discovery",
     "note": "尝鲜榜不设价格或好评率硬门槛；查看近期简中差评关键词，区别争议类型。分析是辅助证据，不代表玩家差评全部属实或无效。",
     "last_key_enrichment_utc": "2026-12-31T02:34:32.162611+00:00",
-    "last_enrichment_utc": "2026-12-31T07:19:06.117738+00:00"
+    "last_enrichment_utc": "2026-12-31T08:38:00.183372+00:00"
   },
   "counts": {
     "deal": 30,
@@ -1336,8 +1336,8 @@
         },
         "mobile": {
           "status": "unverified",
-          "checked_at": "2026-12-28T08:52:40.418030+00:00",
-          "next_retry_at": "2026-12-29T08:52:40.418030+00:00",
+          "checked_at": "2026-12-31T08:38:00.183372+00:00",
+          "next_retry_at": "2027-01-01T08:38:00.183372+00:00",
           "details": "no verified official port record"
         },
         "dlc": {
@@ -5368,6 +5368,12 @@
           "checked_at": "2026-12-31T07:19:06.117738+00:00",
           "next_retry_at": "2027-01-01T07:19:06.117738+00:00",
           "details": "incomplete third-party archive"
+        },
+        "mobile": {
+          "status": "unverified",
+          "checked_at": "2026-12-31T08:38:00.183372+00:00",
+          "next_retry_at": "2027-01-01T08:38:00.183372+00:00",
+          "details": "no verified official port record"
         }
       }
     },
@@ -6885,6 +6891,12 @@
           "checked_at": "2026-12-30T23:48:45.358288+00:00",
           "next_retry_at": "2027-01-01T23:48:45.358288+00:00",
           "details": "negative reviews unavailable"
+        },
+        "mobile": {
+          "status": "unverified",
+          "checked_at": "2026-12-31T08:38:00.183372+00:00",
+          "next_retry_at": "2027-01-01T08:38:00.183372+00:00",
+          "details": "no verified official port record"
         }
       }
     },
@@ -7412,6 +7424,12 @@
           "checked_at": "2026-12-31T07:19:06.117738+00:00",
           "next_retry_at": "2027-01-01T07:19:06.117738+00:00",
           "details": "incomplete third-party archive"
+        },
+        "mobile": {
+          "status": "unverified",
+          "checked_at": "2026-12-31T08:38:00.183372+00:00",
+          "next_retry_at": "2027-01-01T08:38:00.183372+00:00",
+          "details": "no verified official port record"
         }
       }
     },
@@ -7570,6 +7588,12 @@
           "status": "no_quote",
           "checked_at": "2026-12-30T22:00:40.428289+00:00",
           "next_retry_at": "2026-12-31T22:00:40.428289+00:00"
+        },
+        "mobile": {
+          "status": "unverified",
+          "checked_at": "2026-12-31T08:38:00.183372+00:00",
+          "next_retry_at": "2027-01-01T08:38:00.183372+00:00",
+          "details": "no verified official port record"
         }
       },
       "key_reference_min": null,
