@@ -4,7 +4,7 @@
     "version": "V4 review-context discovery",
     "note": "尝鲜榜不设价格或好评率硬门槛；查看近期简中差评关键词，区别争议类型。分析是辅助证据，不代表玩家差评全部属实或无效。",
     "last_key_enrichment_utc": "2027-01-01T16:37:25.469572+00:00",
-    "last_enrichment_utc": "2027-01-01T16:52:09.392869+00:00"
+    "last_enrichment_utc": "2027-01-01T17:36:43.230533+00:00"
   },
   "counts": {
     "deal": 30,
@@ -2074,8 +2074,8 @@
         },
         "reviews": {
           "status": "no_data",
-          "checked_at": "2026-12-30T17:10:16.229705+00:00",
-          "next_retry_at": "2027-01-01T17:10:16.229705+00:00",
+          "checked_at": "2027-01-01T17:36:43.230533+00:00",
+          "next_retry_at": "2027-01-03T17:36:43.230533+00:00",
           "details": "negative reviews unavailable"
         },
         "deck": {
@@ -3307,8 +3307,8 @@
         },
         "reviews": {
           "status": "no_data",
-          "checked_at": "2026-12-30T17:10:16.229705+00:00",
-          "next_retry_at": "2027-01-01T17:10:16.229705+00:00",
+          "checked_at": "2027-01-01T17:36:43.230533+00:00",
+          "next_retry_at": "2027-01-03T17:36:43.230533+00:00",
           "details": "negative reviews unavailable"
         },
         "history": {
@@ -3844,6 +3844,12 @@
           "checked_at": "2027-01-01T16:52:09.392869+00:00",
           "next_retry_at": "2027-01-02T16:52:09.392869+00:00",
           "details": "no verified CNY historical record"
+        },
+        "reviews": {
+          "status": "no_data",
+          "checked_at": "2027-01-01T17:36:43.230533+00:00",
+          "next_retry_at": "2027-01-03T17:36:43.230533+00:00",
+          "details": "negative reviews unavailable"
         }
       }
     },
@@ -6619,8 +6625,8 @@
         },
         "reviews": {
           "status": "no_data",
-          "checked_at": "2026-12-30T17:10:16.229705+00:00",
-          "next_retry_at": "2027-01-01T17:10:16.229705+00:00",
+          "checked_at": "2027-01-01T17:36:43.230533+00:00",
+          "next_retry_at": "2027-01-03T17:36:43.230533+00:00",
           "details": "negative reviews unavailable"
         },
         "deck": {
@@ -7101,6 +7107,12 @@
           "checked_at": "2027-01-01T16:52:09.392869+00:00",
           "next_retry_at": "2027-01-02T16:52:09.392869+00:00",
           "details": "no verified CNY historical record"
+        },
+        "reviews": {
+          "status": "no_data",
+          "checked_at": "2027-01-01T17:36:43.230533+00:00",
+          "next_retry_at": "2027-01-03T17:36:43.230533+00:00",
+          "details": "negative reviews unavailable"
         }
       }
     },
