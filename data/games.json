@@ -3,7 +3,7 @@
     "updated_at_cn": "2026-12-31 22:41",
     "version": "V4 review-context discovery",
     "note": "尝鲜榜不设价格或好评率硬门槛；查看近期简中差评关键词，区别争议类型。分析是辅助证据，不代表玩家差评全部属实或无效。",
-    "last_enrichment_utc": "2027-01-01T07:37:48.164955+00:00",
+    "last_enrichment_utc": "2027-01-01T08:56:09.651920+00:00",
     "last_key_enrichment_utc": "2027-01-01T08:08:55.529069+00:00"
   },
   "counts": {
@@ -1336,8 +1336,8 @@
         },
         "mobile": {
           "status": "unverified",
-          "checked_at": "2026-12-31T08:38:00.183372+00:00",
-          "next_retry_at": "2027-01-01T08:38:00.183372+00:00",
+          "checked_at": "2027-01-01T08:56:09.651920+00:00",
+          "next_retry_at": "2027-01-02T08:56:09.651920+00:00",
           "details": "no verified official port record"
         },
         "dlc": {
@@ -2098,8 +2098,8 @@
         },
         "mobile": {
           "status": "unverified",
-          "checked_at": "2026-12-30T08:42:14.528055+00:00",
-          "next_retry_at": "2026-12-31T08:42:14.528055+00:00",
+          "checked_at": "2027-01-01T08:56:09.651920+00:00",
+          "next_retry_at": "2027-01-02T08:56:09.651920+00:00",
           "details": "no verified official port record"
         },
         "dlc": {
@@ -3325,8 +3325,8 @@
         },
         "mobile": {
           "status": "unverified",
-          "checked_at": "2026-12-30T08:42:14.528055+00:00",
-          "next_retry_at": "2026-12-31T08:42:14.528055+00:00",
+          "checked_at": "2027-01-01T08:56:09.651920+00:00",
+          "next_retry_at": "2027-01-02T08:56:09.651920+00:00",
           "details": "no verified official port record"
         },
         "dlc": {
@@ -6669,8 +6669,8 @@
         },
         "mobile": {
           "status": "unverified",
-          "checked_at": "2026-12-30T08:42:14.528055+00:00",
-          "next_retry_at": "2026-12-31T08:42:14.528055+00:00",
+          "checked_at": "2027-01-01T08:56:09.651920+00:00",
+          "next_retry_at": "2027-01-02T08:56:09.651920+00:00",
           "details": "no verified official port record"
         },
         "dlc": {
@@ -7064,6 +7064,12 @@
           "checked_at": "2027-01-01T07:37:48.164955+00:00",
           "next_retry_at": "2027-01-02T07:37:48.164955+00:00",
           "details": "incomplete third-party archive"
+        },
+        "mobile": {
+          "status": "unverified",
+          "checked_at": "2027-01-01T08:56:09.651920+00:00",
+          "next_retry_at": "2027-01-02T08:56:09.651920+00:00",
+          "details": "no verified official port record"
         }
       }
     },
