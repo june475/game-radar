@@ -4,7 +4,7 @@
     "version": "V4 review-context discovery",
     "note": "尝鲜榜不设价格或好评率硬门槛；查看近期简中差评关键词，区别争议类型。分析是辅助证据，不代表玩家差评全部属实或无效。",
     "last_enrichment_utc": "2027-01-01T07:37:48.164955+00:00",
-    "last_key_enrichment_utc": "2027-01-01T00:24:09.778096+00:00"
+    "last_key_enrichment_utc": "2027-01-01T08:08:55.529069+00:00"
   },
   "counts": {
     "deal": 30,
@@ -6816,8 +6816,14 @@
           "checked_at": "2026-12-31T23:44:44.427625+00:00",
           "next_retry_at": "2027-01-02T23:44:44.427625+00:00",
           "details": "negative reviews unavailable"
+        },
+        "keys": {
+          "status": "no_quote",
+          "checked_at": "2027-01-01T08:08:55.529069+00:00",
+          "next_retry_at": "2027-01-02T08:08:55.529069+00:00"
         }
-      }
+      },
+      "key_status": "暂无有效散 Key 参考价"
     },
     {
       "appid": 509220,
@@ -7323,7 +7329,15 @@
       },
       "key_offers": [],
       "key_reference_min": null,
-      "tracked_low": 2.5
+      "tracked_low": 2.5,
+      "key_status": "暂无有效散 Key 参考价",
+      "enrichment_status": {
+        "keys": {
+          "status": "no_quote",
+          "checked_at": "2027-01-01T08:08:55.529069+00:00",
+          "next_retry_at": "2027-01-02T08:08:55.529069+00:00"
+        }
+      }
     },
     {
       "appid": 3015350,
